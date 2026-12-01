@@ -250,7 +250,7 @@
   }
 
   /* ---------- READER ---------- */
-  #reader{display:none;height:100dvh;flex-direction:column;position:relative}
+  #reader{display:none;height:100dvh;flex-direction:column;position:relative;touch-action:manipulation}
   #reader.open{display:flex}
 
   .r-top{
@@ -312,8 +312,26 @@
     flex:1;overflow-y:auto;overflow-x:hidden;
     padding:18px 18px 36vh;
     scroll-behavior:smooth;
+    touch-action:pan-y;
+    -webkit-user-select:none;
+    user-select:none;
   }
   @media (prefers-reduced-motion: reduce){ #scroller{scroll-behavior:auto} }
+
+  /* Floating font-scale indicator during pinch / resize */
+  .pinch-hud{
+    position:absolute;
+    bottom:calc(98px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%) scale(.94);
+    z-index:20;pointer-events:none;
+    padding:7px 14px;border-radius:999px;
+    background:var(--surface);border:1px solid var(--gold-border);
+    color:var(--gold);font-size:13px;font-weight:700;
+    letter-spacing:.04em;font-variant-numeric:tabular-nums;
+    box-shadow:0 8px 24px rgba(0,0,0,.32);
+    opacity:0;transition:opacity .18s ease, transform .18s ease;
+    white-space:nowrap;
+  }
+  .pinch-hud.visible{opacity:1;transform:translateX(-50%) scale(1)}
 
   /* Expandable inline Fatiha / Kunut cards */
   .inline-card{
@@ -342,7 +360,7 @@
     display:none;
     padding:14px 15px 6px;
     border-top:1px solid var(--hairline);
-    font-size:24px;line-height:1.5;
+    font-size:max(16px, .82em);line-height:1.5;
   }
   .inline-card.open .inline-body{display:block}
 
@@ -351,16 +369,16 @@
   .surah-head{text-align:center;margin-bottom:16px}
   .surah-title{
     font-family:var(--display);font-weight:600;
-    font-size:22px;letter-spacing:.04em;color:var(--ivory);
+    font-size:max(20px, .72em);letter-spacing:.04em;color:var(--ivory);
   }
   .surah-sub{font-size:13px;color:var(--muted);margin-top:3px}
   .bismillah{
     text-align:center;color:var(--gold);
     margin:12px 0 20px;opacity:.95;
   }
-  .bis-ar{font-family:var(--arabic);font-size:28px;line-height:1.65;direction:rtl}
-  .bis-tr{font-family:var(--display);font-style:italic;font-size:19px;line-height:1.4}
-  .bis-sq{font-size:14px;color:var(--ivory-dim);margin-top:4px;line-height:1.4}
+  .bis-ar{font-family:var(--arabic);font-size:max(20px, .86em);line-height:1.65;direction:rtl}
+  .bis-tr{font-family:var(--display);font-style:italic;font-size:max(15px, .6em);line-height:1.4}
+  .bis-sq{font-size:max(13px, .44em);color:var(--ivory-dim);margin-top:4px;line-height:1.4}
 
   .ayah{
     margin-bottom:.84em;
@@ -500,6 +518,8 @@
 
   <div class="r-tabs" id="rakahTabs"></div>
 
+  <div class="pinch-hud" id="pinchHud" aria-live="polite"></div>
+
   <div id="scroller">
     <div id="readerContent"></div>
     <div class="tap-hint" id="tapHint">Prek tekstin për të zbritur poshtë &#8595;</div>
@@ -619,9 +639,16 @@
   const KUNUT = window.KUNUT;
   const BISMILLAH = window.BISMILLAH;
 
-  const FONT_MIN = 22, FONT_MAX = 76, FONT_STEP = 4;
-  let fontSize = parseInt(store.get("fontSize", "34"), 10);
-  if (isNaN(fontSize) || fontSize < FONT_MIN || fontSize > FONT_MAX) fontSize = 34;
+  const FONT_MIN = 18, FONT_MAX = 84, FONT_DEFAULT = 34, FONT_STEP = 4;
+  let fontSize = parseInt(store.get("fontSize", String(FONT_DEFAULT)), 10);
+  if (isNaN(fontSize) || fontSize < FONT_MIN || fontSize > FONT_MAX) fontSize = FONT_DEFAULT;
+  let exactFontSize = fontSize;
+  let pinchHudTimer = null;
+  let wheelSaveTimer = null;
+  let pinchActive = false;
+  let pinchStartDist = 0;
+  let pinchStartFont = fontSize;
+  let lastPinchEnd = 0;
 
   let modes = { tr: true, ar: false, sq: false };
   try {
@@ -750,6 +777,9 @@
   }
 
   function closeReader() {
+    pinchActive = false;
+    if (pinchHudTimer) { clearTimeout(pinchHudTimer); pinchHudTimer = null; }
+    $("pinchHud").classList.remove("visible");
     readerState = null;
     $("reader").classList.remove("open");
     $("home").classList.remove("hidden");
@@ -934,13 +964,141 @@
     $("tapHint").style.display = (sc.scrollHeight > sc.clientHeight + 40) ? "block" : "none";
   }
 
-  /* ---- Interactions ---- */
-  $("scroller").addEventListener("click", () => {
+  /* ---- Font Scale & Two-Finger Pinch Engine ---- */
+  function showPinchHud(autoHide) {
+    const hud = $("pinchHud");
+    const rounded = Math.round(exactFontSize);
+    const pct = Math.round((rounded / FONT_DEFAULT) * 100);
+    hud.textContent = pct + "% · " + rounded + "px";
+    hud.classList.add("visible");
+    if (pinchHudTimer) { clearTimeout(pinchHudTimer); pinchHudTimer = null; }
+    if (autoHide) {
+      pinchHudTimer = setTimeout(() => hud.classList.remove("visible"), 750);
+    }
+  }
+
+  function applyFontSize(nextSize, opts) {
+    const clamped = Math.max(FONT_MIN, Math.min(FONT_MAX, nextSize));
+    const el = $("ayat");
     const sc = $("scroller");
-    if (sc.scrollHeight <= sc.clientHeight + 20) return;
-    const nearEnd = sc.scrollTop + sc.clientHeight >= sc.scrollHeight - 60;
-    if (nearEnd) sc.scrollTop = 0;
-    else sc.scrollBy({ top: sc.clientHeight * 0.8, behavior: "smooth" });
+    const changed = Math.abs(clamped - exactFontSize) >= 0.05;
+    if (changed) {
+      let ratio = null;
+      if (sc && sc.scrollHeight > sc.clientHeight + 20 && sc.scrollTop > 0) {
+        ratio = (sc.scrollTop + sc.clientHeight * 0.35) / sc.scrollHeight;
+      }
+      exactFontSize = clamped;
+      fontSize = Math.round(clamped);
+      if (el) el.style.fontSize = clamped.toFixed(1) + "px";
+      if (ratio !== null && sc) {
+        const prevBehavior = sc.style.scrollBehavior;
+        sc.style.scrollBehavior = "auto";
+        sc.scrollTop = Math.max(0, ratio * sc.scrollHeight - sc.clientHeight * 0.35);
+        sc.style.scrollBehavior = prevBehavior;
+      }
+      updateHint();
+    }
+    if (!opts || opts.hud !== false) {
+      showPinchHud(!opts || opts.autoHideHud !== false);
+    }
+    if (!opts || opts.persist !== false) {
+      store.set("fontSize", String(Math.round(exactFontSize)));
+    }
+  }
+
+  function touchDist(t1, t2) {
+    return Math.hypot(t1.clientX - t2.clientX, t1.clientY - t2.clientY);
+  }
+
+  const readerEl = $("reader");
+  const scrollerEl = $("scroller");
+
+  readerEl.addEventListener("touchstart", (e) => {
+    if (!readerState) return;
+    if (e.touches.length === 2) {
+      const d = touchDist(e.touches[0], e.touches[1]);
+      if (d > 8) {
+        pinchActive = true;
+        pinchStartDist = d;
+        pinchStartFont = exactFontSize;
+        e.preventDefault();
+        showPinchHud(false);
+      }
+    }
+  }, { passive: false });
+
+  readerEl.addEventListener("touchmove", (e) => {
+    if (!readerState) return;
+    if (pinchActive && e.touches.length === 2) {
+      e.preventDefault();
+      const d = touchDist(e.touches[0], e.touches[1]);
+      if (d > 8 && pinchStartDist > 8) {
+        applyFontSize(pinchStartFont * (d / pinchStartDist), { hud: true, autoHideHud: false, persist: false });
+      }
+    }
+  }, { passive: false });
+
+  function endPinch(e) {
+    if (pinchActive && (!e.touches || e.touches.length < 2)) {
+      pinchActive = false;
+      lastPinchEnd = Date.now();
+      fontSize = Math.round(exactFontSize);
+      store.set("fontSize", String(fontSize));
+      showPinchHud(true);
+      updateHint();
+    }
+  }
+  readerEl.addEventListener("touchend", endPinch, { passive: true });
+  readerEl.addEventListener("touchcancel", endPinch, { passive: true });
+
+  // iOS Safari gesture fallback (prevents native page zoom on 2-finger pinch)
+  let gestureStartFont = fontSize;
+  readerEl.addEventListener("gesturestart", (e) => {
+    if (!readerState) return;
+    e.preventDefault();
+    if (!pinchActive) {
+      gestureStartFont = exactFontSize;
+      showPinchHud(false);
+    }
+  }, { passive: false });
+  readerEl.addEventListener("gesturechange", (e) => {
+    if (!readerState) return;
+    e.preventDefault();
+    if (!pinchActive && typeof e.scale === "number" && e.scale > 0) {
+      applyFontSize(gestureStartFont * e.scale, { hud: true, autoHideHud: false, persist: false });
+    }
+  }, { passive: false });
+  readerEl.addEventListener("gestureend", (e) => {
+    if (!readerState) return;
+    e.preventDefault();
+    if (!pinchActive) {
+      lastPinchEnd = Date.now();
+      fontSize = Math.round(exactFontSize);
+      store.set("fontSize", String(fontSize));
+      showPinchHud(true);
+    }
+  }, { passive: false });
+
+  // Trackpad pinch-to-zoom (Ctrl + wheel)
+  readerEl.addEventListener("wheel", (e) => {
+    if (!readerState || !e.ctrlKey) return;
+    e.preventDefault();
+    const factor = Math.exp(-e.deltaY * 0.005);
+    applyFontSize(exactFontSize * factor, { hud: true, autoHideHud: true, persist: false });
+    clearTimeout(wheelSaveTimer);
+    wheelSaveTimer = setTimeout(() => {
+      fontSize = Math.round(exactFontSize);
+      store.set("fontSize", String(fontSize));
+    }, 200);
+  }, { passive: false });
+
+  /* ---- Interactions ---- */
+  scrollerEl.addEventListener("click", () => {
+    if (pinchActive || Date.now() - lastPinchEnd < 450) return;
+    if (scrollerEl.scrollHeight <= scrollerEl.clientHeight + 20) return;
+    const nearEnd = scrollerEl.scrollTop + scrollerEl.clientHeight >= scrollerEl.scrollHeight - 60;
+    if (nearEnd) scrollerEl.scrollTop = 0;
+    else scrollerEl.scrollBy({ top: scrollerEl.clientHeight * 0.8, behavior: "smooth" });
   });
 
   $("btnSwitch").addEventListener("click", advanceNext);
@@ -957,20 +1115,8 @@
   $("modeAr").addEventListener("click", () => toggleMode("ar"));
   $("modeSq").addEventListener("click", () => toggleMode("sq"));
 
-  $("fontUp").addEventListener("click", () => {
-    fontSize = Math.min(FONT_MAX, fontSize + FONT_STEP);
-    store.set("fontSize", String(fontSize));
-    const el = $("ayat");
-    if (el) el.style.fontSize = fontSize + "px";
-    updateHint();
-  });
-  $("fontDown").addEventListener("click", () => {
-    fontSize = Math.max(FONT_MIN, fontSize - FONT_STEP);
-    store.set("fontSize", String(fontSize));
-    const el = $("ayat");
-    if (el) el.style.fontSize = fontSize + "px";
-    updateHint();
-  });
+  $("fontUp").addEventListener("click", () => applyFontSize(Math.round(exactFontSize) + FONT_STEP));
+  $("fontDown").addEventListener("click", () => applyFontSize(Math.round(exactFontSize) - FONT_STEP));
 
   /* ---- Initial Render ---- */
   renderHome();
