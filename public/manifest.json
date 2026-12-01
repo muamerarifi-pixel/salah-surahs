@@ -1,13 +1,13 @@
 {
-  "name": "Salah Surahs",
-  "short_name": "Salah Surahs",
-  "description": "Salah companion for reading paired Surahs with large high-contrast transliteration text. Screen stays awake while you pray.",
+  "name": "Suret në Namaz",
+  "short_name": "Suret",
+  "description": "Udhëzues praktik për namazin: zgjedh vaktin dhe lexo suret e rekomanduara për Synet, Farz dhe Vitër me tekst të madh e të qartë. Ekrani mbetet ndezur gjatë namazit.",
   "start_url": "./",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#0E1A1D",
   "theme_color": "#0E1A1D",
-  "lang": "en",
+  "lang": "sq",
   "categories": [
     "lifestyle",
     "education",

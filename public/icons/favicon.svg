@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <defs>
+    <linearGradient id="f-bg" x1="48" y1="24" x2="464" y2="488" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#193338"/>
+      <stop offset="50%" stop-color="#0E1A1D"/>
+      <stop offset="100%" stop-color="#050B0D"/>
+    </linearGradient>
+    <linearGradient id="f-gold" x1="140" y1="92" x2="372" y2="398" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF5D6"/>
+      <stop offset="40%" stop-color="#F1D38A"/>
+      <stop offset="100%" stop-color="#C89B42"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#f-bg)"/>
+  <path d="M 256 92 C 300 130, 350 166, 350 232 L 350 336 L 320 336 L 320 232 C 320 184, 288 156, 256 128 C 224 156, 192 184, 192 232 L 192 336 L 162 336 L 162 232 C 162 166, 212 130, 256 92 Z" fill="url(#f-gold)"/>
+  <circle cx="256" cy="198" r="16" fill="url(#f-gold)"/>
+  <circle cx="263" cy="193" r="12.5" fill="#0E1A1D"/>
+  <path d="M 253 292 C 220 270, 166 266, 124 280 C 118 282, 114 288, 114 295 L 114 380 C 114 386, 120 390, 126 388 C 168 375, 220 379, 253 400 Z" fill="url(#f-gold)"/>
+  <path d="M 259 292 C 292 270, 346 266, 388 280 C 394 282, 398 288, 398 295 L 398 380 C 398 386, 392 390, 386 388 C 344 375, 292 379, 259 400 Z" fill="#E1B963"/>
+</svg>

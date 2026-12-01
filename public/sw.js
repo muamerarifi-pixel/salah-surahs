@@ -1,7 +1,9 @@
-const CACHE_NAME = 'salah-surahs-v4';
+const CACHE_NAME = 'salah-surahs-v5';
 const ASSETS = [
   './',
+  './data.js',
   './manifest.json',
+  './icons/favicon.svg',
   './icons/icon-72.png',
   './icons/icon-96.png',
   './icons/icon-128.png',
@@ -59,27 +61,23 @@ self.addEventListener('fetch', (event) => {
 
 self.addEventListener('fetch', (event) => {
   const req = event.request;
-  // Only handle GET
   if (req.method !== 'GET') return;
 
   const url = new URL(req.url);
 
-  // Same-origin: cache-first
   if (url.origin === self.location.origin) {
     event.respondWith(
       caches.match(req).then((cached) => {
         if (cached) return cached;
         return fetch(req).then((response) => {
-          // Cache successful responses
           if (response && response.status === 200 && response.type === 'basic') {
             const clone = response.clone();
             caches.open(CACHE_NAME).then((cache) => cache.put(req, clone));
           }
           return response;
         }).catch(() => {
-          // Offline fallback to index for navigation
           if (req.mode === 'navigate') {
-            return caches.match('./index.html');
+            return caches.match('./');
           }
         });
       })

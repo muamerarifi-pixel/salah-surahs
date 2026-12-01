@@ -1,9 +1,9 @@
-# Salah Surahs
+# Suret në Namaz
 
-Paired surahs for the two rakahs, in large high-contrast transliteration to read during prayer; the screen stays awake.
+Udhëzues praktik në shqip për namazin (medhhebi Hanefi): zgjedh vaktin (Sabahu, Dreka, Ikindia, Akshami, Jacia & Vitri) dhe shih menjëherë suret e rekomanduara për çdo pjesë (Synet, Farz, Vitër) dhe çdo rekat. Lexues me shkronja të mëdha e kontrast të lartë (Transliterim, Arabisht dhe Përkthim Shqip), me ekran që mbetet ndezur gjatë namazit.
 
 **Live:** https://salah-surahs.muamer-arifi.workers.dev
 
-- The app is in `public/` (one `index.html`, `manifest.json`, `sw.js` for offline use, and the icons).
-- Cloudflare Workers Builds deploys every push to `main` (`npx wrangler deploy`, see `wrangler.jsonc`).
-- Moved from Netlify (https://illustrious-bunny-e28684.netlify.app), copied file for file.
+- Aplikacioni gjendet në `public/` (`index.html`, `data.js`, `manifest.json`, `sw.js` dhe ikonat në `public/icons/`).
+- Punon 100% offline dhe përdor Takvimin zyrtar të BIK (Kosovë) për të theksuar automatikisht vaktin aktual.
+- Publikohet në Cloudflare Workers përmes `wrangler.jsonc`.
