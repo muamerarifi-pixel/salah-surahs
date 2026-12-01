@@ -1,7 +1,7 @@
 {
   "name": "Suret në Namaz",
   "short_name": "Suret",
-  "description": "Udhëzues praktik para namazit: zgjedh vaktin dhe shih suret e rekomanduara për Synet, Farz dhe Vitër, me rishikim në Transliterim, Arabisht dhe Shqip.",
+  "description": "Udhëzues praktik para namazit: zgjedh vaktin dhe shih suret e rekomanduara për Synet, Farz dhe Vitër, me Texhvid me ngjyra, fonetikë shqipe dhe audio nga Sheikh Al-Husary.",
   "start_url": "./",
   "display": "standalone",
   "orientation": "portrait",

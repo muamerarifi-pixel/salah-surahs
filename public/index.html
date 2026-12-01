@@ -17,8 +17,8 @@
 
 <!-- PWA / App meta -->
 <meta name="theme-color" content="#0E1A1D" id="metaThemeColor">
-<meta name="background-color" content="#0E1A1D">
-<meta name="description" content="Udhëzues praktik para namazit: zgjedh vaktin dhe shih suret e rekomanduara për Synet, Farz dhe Vitër, me rishikim në Transliterim, Arabisht dhe Shqip.">
+<meta name="background-color" content="#090B0D">
+<meta name="description" content="Udhëzues praktik para namazit: zgjedh vaktin dhe shih suret e rekomanduara për Synet, Farz dhe Vitër, me Texhvid me ngjyra, fonetikë shqipe dhe audio nga Sheikh Al-Husary.">
 <meta name="application-name" content="Suret në Namaz">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -65,6 +65,11 @@
     --hairline:rgba(243,237,221,.13);
     --hairline-soft:rgba(243,237,221,.07);
     --card-shadow:none;
+    --tj-heavy:#64B5FF;
+    --tj-qalqalah:#FF6E6E;
+    --tj-ghunnah:#4ADE80;
+    --tj-madd:#D590FF;
+    --tj-silent:#768B8A;
     --display:'Fraunces', Georgia, serif;
     --body:'Atkinson Hyperlegible', 'Segoe UI', system-ui, sans-serif;
     --arabic:'Amiri', Georgia, serif;
@@ -92,6 +97,11 @@
     --hairline:rgba(15,30,34,.12);
     --hairline-soft:rgba(15,30,34,.07);
     --card-shadow:0 2px 10px rgba(15,30,34,.05);
+    --tj-heavy:#125EA8;
+    --tj-qalqalah:#C52828;
+    --tj-ghunnah:#157F3D;
+    --tj-madd:#8726B5;
+    --tj-silent:#8C9A9E;
   }
 
   *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -289,7 +299,7 @@
   }
   .r-font{display:flex;gap:5px;flex:none}
   .r-font button{
-    min-width:42px;min-height:36px;border-radius:9px;
+    min-width:40px;min-height:36px;border-radius:9px;
     background:var(--surface);border:1px solid var(--hairline);color:var(--ivory);
     font-size:15px;font-weight:700;
   }
@@ -297,7 +307,7 @@
   /* Dynamic rakah tabs */
   .r-tabs{flex:none;display:flex;border-bottom:1px solid var(--hairline);background:var(--bg)}
   .r-tab{
-    flex:1;min-width:0;padding:9px 4px;min-height:50px;
+    flex:1;min-width:0;padding:8px 4px;min-height:48px;
     color:var(--muted);font-size:13px;font-weight:700;
     border-bottom:3px solid transparent;
     display:flex;flex-direction:column;align-items:center;justify-content:center;
@@ -307,10 +317,28 @@
   .r-tab.active{color:var(--ivory);border-bottom-color:var(--gold)}
   .r-tab.active .t-rakah{color:var(--gold)}
 
+  /* Compact Audio (Al-Husary) + Tajweed Toolbar */
+  .r-tools{
+    flex:none;display:flex;align-items:center;justify-content:space-between;gap:6px;
+    padding:6px 10px;background:var(--bg);border-bottom:1px solid var(--hairline);
+  }
+  .audio-group, .tj-group{display:flex;align-items:center;gap:5px}
+  .tool-btn{
+    min-height:34px;padding:0 10px;border-radius:9px;
+    background:var(--surface);border:1px solid var(--hairline);
+    color:var(--ivory-dim);font-size:12px;font-weight:700;
+    display:inline-flex;align-items:center;gap:5px;white-space:nowrap;
+  }
+  .tool-btn:active{background:var(--surface-2)}
+  .tool-btn.active{color:var(--gold);background:var(--gold-soft);border-color:var(--gold-border)}
+  .tool-btn.play-main{color:var(--gold);border-color:var(--gold-border);background:var(--gold-soft)}
+  .tool-btn.playing{background:var(--cta-bg);color:var(--cta-fg);border-color:var(--cta-bg)}
+  .tool-btn.icon-only{padding:0 9px;min-width:34px;justify-content:center}
+
   /* Scrollable content */
   #scroller{
     flex:1;overflow-y:auto;overflow-x:hidden;
-    padding:18px 18px 36vh;
+    padding:16px 16px 36vh;
     scroll-behavior:smooth;
     touch-action:pan-y;
     -webkit-user-select:none;
@@ -332,6 +360,13 @@
     white-space:nowrap;
   }
   .pinch-hud.visible{opacity:1;transform:translateX(-50%) scale(1)}
+
+  /* Tajweed Colors (active when #reader has .tajweed-on) */
+  #reader.tajweed-on .tj-heavy{color:var(--tj-heavy);font-weight:700}
+  #reader.tajweed-on .tj-qalqalah{color:var(--tj-qalqalah);font-weight:700}
+  #reader.tajweed-on .tj-ghunnah{color:var(--tj-ghunnah);font-weight:700}
+  #reader.tajweed-on .tj-madd{color:var(--tj-madd);font-weight:700}
+  #reader.tajweed-on .tj-silent{color:var(--tj-silent)}
 
   /* Expandable inline Fatiha / Kunut cards */
   .inline-card{
@@ -358,7 +393,7 @@
   .inline-card.open .it-chev{transform:rotate(180deg)}
   .inline-body{
     display:none;
-    padding:14px 15px 6px;
+    padding:14px 14px 6px;
     border-top:1px solid var(--hairline);
     font-size:max(16px, .82em);line-height:1.5;
   }
@@ -366,7 +401,7 @@
 
   /* Surah reader typography */
   #ayat{font-size:34px;line-height:1.52;font-weight:400;overflow-wrap:anywhere}
-  .surah-head{text-align:center;margin-bottom:16px}
+  .surah-head{text-align:center;margin-bottom:14px}
   .surah-title{
     font-family:var(--display);font-weight:600;
     font-size:max(20px, .72em);letter-spacing:.04em;color:var(--ivory);
@@ -374,22 +409,49 @@
   .surah-sub{font-size:13px;color:var(--muted);margin-top:3px}
   .bismillah{
     text-align:center;color:var(--gold);
-    margin:12px 0 20px;opacity:.95;
+    margin:10px 0 18px;opacity:.95;
   }
   .bis-ar{font-family:var(--arabic);font-size:max(20px, .86em);line-height:1.65;direction:rtl}
   .bis-tr{font-family:var(--display);font-style:italic;font-size:max(15px, .6em);line-height:1.4}
   .bis-sq{font-size:max(13px, .44em);color:var(--ivory-dim);margin-top:4px;line-height:1.4}
 
   .ayah{
-    margin-bottom:.84em;
-    padding-bottom:.62em;
-    border-bottom:1px solid var(--hairline-soft);
+    position:relative;
+    margin-bottom:.78em;
+    padding:10px 10px 12px;
+    border-radius:12px;
+    border:1px solid transparent;
+    border-bottom-color:var(--hairline-soft);
+    transition:background .18s, border-color .18s;
   }
-  .ayah:last-child{border-bottom:none}
+  .ayah:last-child{border-bottom-color:transparent}
+  .ayah.playing{
+    background:var(--gold-soft);
+    border-color:var(--gold-border);
+  }
+  .ayah-top{
+    display:flex;align-items:center;justify-content:space-between;gap:8px;
+    margin-bottom:6px;
+  }
+  .ayah-badge{
+    display:inline-flex;align-items:center;justify-content:center;
+    min-width:26px;height:26px;padding:0 7px;border-radius:999px;
+    border:1px solid var(--gold-border);color:var(--gold);
+    font-size:12px;font-weight:700;font-family:var(--body);
+  }
+  .ayah-play{
+    min-width:34px;height:30px;padding:0 10px;border-radius:999px;
+    background:var(--surface);border:1px solid var(--hairline);
+    color:var(--gold);font-size:12px;font-weight:700;
+    display:inline-flex;align-items:center;justify-content:center;gap:4px;
+  }
+  .ayah.playing .ayah-play{
+    background:var(--cta-bg);color:var(--cta-fg);border-color:var(--cta-bg);
+  }
   .ayah-ar{
     font-family:var(--arabic);
     direction:rtl;text-align:right;
-    font-size:1.08em;line-height:1.92;
+    font-size:1.12em;line-height:1.95;
     color:var(--ivory);
     margin-bottom:.25em;
     overflow-wrap:anywhere;
@@ -405,15 +467,6 @@
     margin-top:.32em;
     overflow-wrap:anywhere;
   }
-  .ayah-mark{
-    display:inline-flex;align-items:center;justify-content:center;
-    width:1.18em;height:1.18em;border-radius:50%;
-    border:1.5px solid var(--gold);color:var(--gold);
-    font-size:13px;font-weight:700;
-    vertical-align:middle;margin-left:.38em;margin-right:.15em;
-    font-family:var(--body);
-  }
-  .ayah-ar .ayah-mark{margin-left:0;margin-right:.38em}
 
   /* Fatiha-only calm card for Farz R3 & R4 */
   .fatiha-only-box{
@@ -430,8 +483,8 @@
   .fob-desc{font-size:15px;color:var(--ivory-dim);line-height:1.5}
 
   .tap-hint{
-    text-align:center;color:var(--muted);font-size:13.5px;
-    padding-top:20px;
+    text-align:center;color:var(--muted);font-size:13px;
+    padding-top:16px;
   }
 
   /* Bottom gold CTA */
@@ -441,15 +494,68 @@
     background:var(--bg);border-top:1px solid var(--hairline);
   }
   .r-switch button{
-    width:100%;min-height:68px;border-radius:15px;
+    width:100%;min-height:66px;border-radius:15px;
     background:var(--cta-bg);color:var(--cta-fg);
-    font-size:19px;font-weight:700;
+    font-size:18.5px;font-weight:700;
     display:flex;align-items:center;justify-content:center;gap:10px;
     padding:10px 16px;
   }
   .r-switch button:active{filter:brightness(1.06)}
-  .r-switch .sw-sub{display:block;font-size:11.5px;font-weight:400;letter-spacing:.14em;text-transform:uppercase;opacity:.78;margin-bottom:2px}
+  .r-switch .sw-sub{display:block;font-size:11px;font-weight:400;letter-spacing:.14em;text-transform:uppercase;opacity:.78;margin-bottom:2px}
   .sw-inner{text-align:center;line-height:1.25}
+
+  /* ---------- TAJWEED LEGEND MODAL ---------- */
+  .modal-backdrop{
+    display:none;position:fixed;inset:0;z-index:50;
+    background:rgba(0,0,0,.62);
+    align-items:flex-end;justify-content:center;
+    padding:14px;
+  }
+  .modal-backdrop.open{display:flex}
+  .modal-sheet{
+    width:100%;max-width:540px;max-height:86dvh;overflow-y:auto;
+    background:var(--bg);border:1px solid var(--hairline);
+    border-radius:20px;padding:18px 16px 22px;
+    box-shadow:0 20px 50px rgba(0,0,0,.45);
+  }
+  .modal-head{
+    display:flex;align-items:center;justify-content:space-between;gap:10px;
+    padding-bottom:12px;border-bottom:1px solid var(--hairline);margin-bottom:14px;
+  }
+  .modal-title{font-family:var(--display);font-size:20px;font-weight:600}
+  .modal-close{
+    width:36px;height:36px;border-radius:10px;
+    background:var(--surface);border:1px solid var(--hairline);
+    font-size:16px;font-weight:700;color:var(--ivory);
+  }
+  .leg-sec-title{
+    font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--gold);margin:14px 0 8px;
+  }
+  .leg-sec-title:first-of-type{margin-top:0}
+  .leg-list{display:flex;flex-direction:column;gap:8px}
+  .leg-item{
+    display:flex;align-items:flex-start;gap:10px;
+    background:var(--surface);border:1px solid var(--hairline);
+    border-radius:12px;padding:10px 12px;
+  }
+  .leg-dot{
+    flex:none;width:14px;height:14px;border-radius:50%;margin-top:3px;
+  }
+  .leg-copy{flex:1;font-size:13px;line-height:1.45;color:var(--ivory-dim)}
+  .leg-copy strong{color:var(--ivory);display:block;margin-bottom:2px}
+  .leg-ex{color:var(--ivory);font-weight:700}
+  .letter-grid{
+    display:grid;grid-template-columns:repeat(2, minmax(0, 1fr));gap:7px;
+  }
+  .letter-chip{
+    background:var(--surface);border:1px solid var(--hairline);
+    border-radius:10px;padding:8px 10px;font-size:12.5px;line-height:1.38;
+    color:var(--ivory-dim);
+  }
+  .letter-chip strong{color:var(--ivory);font-size:14px}
+  .letter-chip .lc-ar{font-family:var(--arabic);font-size:17px;float:right;color:var(--gold)}
+  .leg-foot{margin-top:12px;font-size:12px;color:var(--muted);text-align:center;line-height:1.45}
 </style>
 </head>
 <body>
@@ -494,10 +600,10 @@
 
   <div class="parts-list" id="partsList"></div>
 
-  <p class="home-foot">Prek çdo pjesë ose rekat për t'i rishikuar suret para namazit.</p>
+  <p class="home-foot">Prek çdo pjesë ose rekat për t'i rishikuar suret para namazit, me Texhvid dhe audio nga Sheikh Al-Husary.</p>
 </main>
 
-<section id="reader">
+<section id="reader" class="tajweed-on">
   <div class="r-top">
     <button class="r-back" id="btnBack">&#8592; Namazet</button>
     <div class="r-pairname" id="partLabel"></div>
@@ -518,6 +624,18 @@
 
   <div class="r-tabs" id="rakahTabs"></div>
 
+  <div class="r-tools">
+    <div class="audio-group" id="audioGroup">
+      <button class="tool-btn play-main" id="btnAudioPlay" aria-label="Dëgjo Sheikh Al-Husary">&#9654; Dëgjo</button>
+      <button class="tool-btn icon-only" id="btnAudioLoop" aria-label="Përsërit ajetin" title="Përsërit ajetin (Loop)">&#8635;</button>
+      <button class="tool-btn" id="btnAudioSpeed" aria-label="Shpejtësia e recitimit" title="Shpejtësia e recitimit">1&times;</button>
+    </div>
+    <div class="tj-group">
+      <button class="tool-btn active" id="btnTajweed" aria-label="Ngjyrat e Texhvidit">Texhvid</button>
+      <button class="tool-btn icon-only" id="btnLegend" aria-label="Legjenda e Texhvidit dhe shkronjave" title="Legjenda e Texhvidit">?</button>
+    </div>
+  </div>
+
   <div class="pinch-hud" id="pinchHud" aria-live="polite"></div>
 
   <div id="scroller">
@@ -529,6 +647,69 @@
     <button id="btnSwitch"><span class="sw-inner" id="switchInner"></span></button>
   </div>
 </section>
+
+<!-- Tajweed & Pronunciation Legend Modal -->
+<div class="modal-backdrop" id="legendModal" role="dialog" aria-modal="true" aria-labelledby="legendTitle">
+  <div class="modal-sheet" id="legendSheet">
+    <div class="modal-head">
+      <h2 class="modal-title" id="legendTitle">Texhvidi &amp; Shkronjat</h2>
+      <button class="modal-close" id="btnLegendClose" aria-label="Mbyll">&#10005;</button>
+    </div>
+
+    <div class="leg-sec-title">5 Ngjyrat e Texhvidit</div>
+    <div class="leg-list">
+      <div class="leg-item">
+        <span class="leg-dot" style="background:var(--tj-heavy)"></span>
+        <div class="leg-copy">
+          <strong>Shkronjat e forta (Tefhim)</strong>
+          Shqiptohen me zë të trashë e gojë plot (<span class="leg-ex">a</span> e thellë, jo <span class="leg-ex">e</span>): <span class="leg-ex">ṣ, ḍ, ṭ, ẓ, k (ق), kh, gh</span>, <span class="leg-ex">r</span> e trashë dhe <span class="leg-ex">ll</span> te <em>Allāh</em>.
+        </div>
+      </div>
+      <div class="leg-item">
+        <span class="leg-dot" style="background:var(--tj-qalqalah)"></span>
+        <div class="leg-copy">
+          <strong>Kalkale (Jehonë / Dridhje)</strong>
+          Shkronjat <span class="leg-ex">k (ق), ṭ, b, xh, d</span> me sukun ose në fund të ajetit lëshojnë një dridhje të lehtë: <em>Eḥa<span style="color:var(--tj-qalqalah)">d</span>, Fele<span style="color:var(--tj-qalqalah)">k</span>, Ueka<span style="color:var(--tj-qalqalah)">b</span></em>.
+        </div>
+      </div>
+      <div class="leg-item">
+        <span class="leg-dot" style="background:var(--tj-ghunnah)"></span>
+        <div class="leg-copy">
+          <strong>Gunne / Ihfa (Zë hundor 2 lëvizje)</strong>
+          Zëri mbahet 2 lëvizje përmes hundës te <em>n/m</em> me teshdid ose para shkronjave të Ihfasë: <em>I<span style="color:var(--tj-ghunnah)">nn</span>ā, Thu<span style="color:var(--tj-ghunnah)">mm</span>e, mi<span style="color:var(--tj-ghunnah)">n sh</span>erri</em>.
+        </div>
+      </div>
+      <div class="leg-item">
+        <span class="leg-dot" style="background:var(--tj-madd)"></span>
+        <div class="leg-copy">
+          <strong>Medd i gjatë (4–6 lëvizje)</strong>
+          Zgjatje e detyrueshme më e gjatë se zakonisht: <em>Inn<span style="color:var(--tj-madd)">ā</span> e‘ṭajnā, Idhā xh<span style="color:var(--tj-madd)">ā</span>'e, leḍ-ḍ<span style="color:var(--tj-madd)">ā</span>llīn</em>.
+        </div>
+      </div>
+      <div class="leg-item">
+        <span class="leg-dot" style="background:var(--tj-silent)"></span>
+        <div class="leg-copy">
+          <strong>Shkronjë e heshtur / Shkrirje</strong>
+          Shkrihet me shkronjën pasuese ose nuk shqiptohet kur lidhet fjala: <em>jeku<span style="color:var(--tj-silent)">l</span>-lehū, ‘abe<span style="color:var(--tj-silent)">d</span>tum</em>.
+        </div>
+      </div>
+    </div>
+
+    <div class="leg-sec-title">Shkronjat kryesore në Fonetikën Shqipe</div>
+    <div class="letter-grid">
+      <div class="letter-chip"><span class="lc-ar">ص / س</span><strong style="color:var(--tj-heavy)">ṣ</strong> = S e trashë<br><strong>s</strong> = S e butë</div>
+      <div class="letter-chip"><span class="lc-ar">ض / د</span><strong style="color:var(--tj-heavy)">ḍ</strong> = D e trashë<br><strong>d</strong> = D e butë</div>
+      <div class="letter-chip"><span class="lc-ar">ط / ت</span><strong style="color:var(--tj-heavy)">ṭ</strong> = T e trashë<br><strong>t</strong> = T e butë</div>
+      <div class="letter-chip"><span class="lc-ar">ظ / ذ</span><strong style="color:var(--tj-heavy)">ẓ</strong> = DH e trashë<br><strong>dh</strong> = DH e butë</div>
+      <div class="letter-chip"><span class="lc-ar">ق / ك</span><strong style="color:var(--tj-heavy)">k</strong> (blu) = K e fytit<br><strong>k</strong> = K e zakonshme</div>
+      <div class="letter-chip"><span class="lc-ar">خ / ح / هـ</span><strong style="color:var(--tj-heavy)">kh</strong> = H e ashpër<br><strong>ḥ</strong> = H e thellë · <strong>h</strong> = e lehtë</div>
+      <div class="letter-chip"><span class="lc-ar">غ / ع</span><strong style="color:var(--tj-heavy)">gh</strong> = G e fytit<br><strong>‘</strong> = Ajn nga fyti</div>
+      <div class="letter-chip"><span class="lc-ar">ج / ي / و</span><strong>xh</strong> = xh · <strong>j</strong> = j<br><strong>u</strong> = u (buzore) · <strong>ā ī ū</strong> = 2x</div>
+    </div>
+
+    <p class="leg-foot">Recitimi: <strong>Sheikh Mahmoud Khalil Al-Husary</strong>. Pasi dëgjon një ajet një herë, audioja ruhet automatikisht për dëgjim offline.</p>
+  </div>
+</div>
 
 <script src="data.js"></script>
 <script>
@@ -638,6 +819,7 @@
   const SURAHS = window.SURAHS;
   const KUNUT = window.KUNUT;
   const BISMILLAH = window.BISMILLAH;
+  const AUDIO_BASE = window.AUDIO_BASE;
 
   const FONT_MIN = 18, FONT_MAX = 84, FONT_DEFAULT = 34, FONT_STEP = 4;
   let fontSize = parseInt(store.get("fontSize", String(FONT_DEFAULT)), 10);
@@ -658,12 +840,92 @@
     }
   } catch (e) {}
 
+  let tajweedOn = store.get("tajweed", "1") !== "0";
+  let audioLoop = store.get("audioLoop", "0") === "1";
+  let audioRate = store.get("audioRate", "1") === "0.85" ? 0.85 : 1;
+
   let nowInfo = kosovoNow();
   let vaktTimes = todayTimes(nowInfo);
   let activeDetect = detectActivePrayer(nowInfo, vaktTimes);
 
   let selectedPrayerIdx = Math.max(0, PRAYERS.findIndex((p) => p.id === activeDetect.id));
   let readerState = null;
+
+  /* ---- Al-Husary Audio Engine ---- */
+  const audioEl = typeof Audio !== "undefined" ? new Audio() : null;
+  if (audioEl) audioEl.preload = "none";
+  let audioState = null; // { surahKey, idx, playing, loopTimer }
+
+  function updateAudioUI() {
+    const playBtn = $("btnAudioPlay");
+    const isPlaying = !!(audioState && audioState.playing);
+    playBtn.innerHTML = isPlaying ? "&#9646;&#9646; Ndal" : "&#9654; Dëgjo";
+    playBtn.classList.toggle("playing", isPlaying);
+
+    $("btnAudioLoop").classList.toggle("active", audioLoop);
+    $("btnAudioSpeed").innerHTML = audioRate === 0.85 ? "0.85&times;" : "1&times;";
+    $("btnAudioSpeed").classList.toggle("active", audioRate === 0.85);
+
+    document.querySelectorAll(".ayah.playing").forEach((el) => el.classList.remove("playing"));
+    document.querySelectorAll(".ayah-play").forEach((b) => { b.innerHTML = "&#9654;"; });
+
+    if (audioState && audioState.playing) {
+      const sel = '.ayah[data-surah="' + audioState.surahKey + '"][data-idx="' + audioState.idx + '"]';
+      const activeEl = document.querySelector(sel);
+      if (activeEl) {
+        activeEl.classList.add("playing");
+        const pb = activeEl.querySelector(".ayah-play");
+        if (pb) pb.innerHTML = "&#9632;";
+        try { activeEl.scrollIntoView({ behavior: "smooth", block: "center" }); } catch (e) {}
+      }
+    }
+  }
+
+  function stopAudio() {
+    if (audioState && audioState.loopTimer) clearTimeout(audioState.loopTimer);
+    audioState = null;
+    if (audioEl) {
+      try { audioEl.pause(); audioEl.removeAttribute("src"); audioEl.load(); } catch (e) {}
+    }
+    updateAudioUI();
+  }
+
+  function playAyah(surahKey, idx) {
+    if (!audioEl) return;
+    const s = SURAHS[String(surahKey)];
+    if (!s || !s.audio || idx < 0 || idx >= s.audio.length) {
+      stopAudio();
+      return;
+    }
+    if (audioState && audioState.loopTimer) clearTimeout(audioState.loopTimer);
+    audioState = { surahKey: String(surahKey), idx, playing: true, loopTimer: null };
+    audioEl.src = AUDIO_BASE + s.audio[idx] + ".mp3";
+    audioEl.playbackRate = audioRate;
+    updateAudioUI();
+    audioEl.play().catch(() => {
+      stopAudio();
+    });
+  }
+
+  if (audioEl) {
+    audioEl.addEventListener("ended", () => {
+      if (!audioState || !audioState.playing) return;
+      const cur = audioState;
+      const s = SURAHS[cur.surahKey];
+      if (audioLoop) {
+        cur.loopTimer = setTimeout(() => {
+          if (audioState === cur && cur.playing) playAyah(cur.surahKey, cur.idx);
+        }, 450);
+      } else if (s && cur.idx + 1 < s.audio.length) {
+        playAyah(cur.surahKey, cur.idx + 1);
+      } else {
+        stopAudio();
+      }
+    });
+    audioEl.addEventListener("error", () => {
+      stopAudio();
+    });
+  }
 
   /* ---- Wake Lock ---- */
   let wakeLock = null;
@@ -763,6 +1025,7 @@
 
   /* ---- Reader Rendering ---- */
   function openReader(prayerIdx, partIdx, rakahIdx) {
+    stopAudio();
     readerState = {
       prayerIdx,
       partIdx,
@@ -777,9 +1040,11 @@
   }
 
   function closeReader() {
+    stopAudio();
     pinchActive = false;
     if (pinchHudTimer) { clearTimeout(pinchHudTimer); pinchHudTimer = null; }
     $("pinchHud").classList.remove("visible");
+    $("legendModal").classList.remove("open");
     readerState = null;
     $("reader").classList.remove("open");
     $("home").classList.remove("hidden");
@@ -787,21 +1052,29 @@
     renderHome();
   }
 
-  function renderVersesBlock(obj, isSurahWithBismillah) {
+  function renderVersesBlock(obj, isSurahWithBismillah, surahKey) {
     let html = "";
     if (isSurahWithBismillah) {
       html += '<div class="bismillah">';
-      if (modes.ar) html += '<div class="bis-ar">' + BISMILLAH.ar + '</div>';
-      if (modes.tr) html += '<div class="bis-tr">' + BISMILLAH.tr + '</div>';
+      if (modes.ar) html += '<div class="bis-ar">' + (BISMILLAH.arTj || BISMILLAH.ar) + '</div>';
+      if (modes.tr) html += '<div class="bis-tr">' + (BISMILLAH.trTj || BISMILLAH.tr) + '</div>';
       if (modes.sq) html += '<div class="bis-sq">' + BISMILLAH.sq + '</div>';
       html += '</div>';
     }
+    const hasAudio = !!(surahKey && obj.audio && obj.audio.length === obj.tr.length);
     for (let i = 0; i < obj.tr.length; i++) {
-      const badge = '<span class="ayah-mark">' + (i + 1) + '</span>';
-      html += '<div class="ayah">';
-      if (modes.ar) html += '<div class="ayah-ar">' + obj.ar[i] + (modes.tr ? '' : badge) + '</div>';
-      if (modes.tr) html += '<div class="ayah-tr">' + obj.tr[i] + badge + '</div>';
-      if (modes.sq) html += '<div class="ayah-sq">' + obj.sq[i] + (!modes.tr && !modes.ar ? badge : '') + '</div>';
+      const arHtml = (obj.arTj && obj.arTj[i]) || obj.ar[i];
+      const trHtml = (obj.trTj && obj.trTj[i]) || obj.tr[i];
+      const dataAttrs = hasAudio ? ' data-surah="' + surahKey + '" data-idx="' + i + '"' : '';
+      html += '<div class="ayah"' + dataAttrs + '>';
+      html += '<div class="ayah-top"><span class="ayah-badge">' + (i + 1) + '</span>';
+      if (hasAudio) {
+        html += '<button class="ayah-play" type="button" data-play-surah="' + surahKey + '" data-play-idx="' + i + '" aria-label="Dëgjo ajetin ' + (i + 1) + '">&#9654;</button>';
+      }
+      html += '</div>';
+      if (modes.ar) html += '<div class="ayah-ar">' + arHtml + '</div>';
+      if (modes.tr) html += '<div class="ayah-tr">' + trHtml + '</div>';
+      if (modes.sq) html += '<div class="ayah-sq">' + obj.sq[i] + '</div>';
       html += '</div>';
     }
     return html;
@@ -819,6 +1092,13 @@
     );
   }
 
+  function getActiveSurahKey() {
+    if (!readerState) return "1";
+    const part = PRAYERS[readerState.prayerIdx].parts[readerState.partIdx];
+    const rk = part.rakahs[readerState.rakahIdx];
+    return rk.fatihaOnly ? "1" : String(rk.surah);
+  }
+
   function renderReader() {
     const prayer = PRAYERS[readerState.prayerIdx];
     const part = prayer.parts[readerState.partIdx];
@@ -829,6 +1109,9 @@
     $("modeTr").classList.toggle("active", modes.tr);
     $("modeAr").classList.toggle("active", modes.ar);
     $("modeSq").classList.toggle("active", modes.sq);
+
+    $("reader").classList.toggle("tajweed-on", tajweedOn);
+    $("btnTajweed").classList.toggle("active", tajweedOn);
 
     // Dynamic rakah tabs
     const tabsEl = $("rakahTabs");
@@ -841,6 +1124,7 @@
         '<span class="t-rakah">Rekati ' + (idx + 1) + '</span>' +
         '<span class="t-name">' + subName + '</span>';
       btn.addEventListener("click", () => {
+        stopAudio();
         readerState.rakahIdx = idx;
         readerState.fatihaOpen = false;
         readerState.kunutOpen = false;
@@ -851,7 +1135,7 @@
 
     const contentEl = $("readerContent");
     const fatiha = SURAHS["1"];
-    let html = '<div id="ayat" style="font-size:' + fontSize + 'px">';
+    let html = '<div id="ayat" style="font-size:' + exactFontSize.toFixed(1) + 'px">';
 
     if (rk.fatihaOnly) {
       html +=
@@ -863,7 +1147,7 @@
       html += renderInlineCard(
         "fatihaCard",
         '<span class="it-accent">El-Fatiha</span> · Prek për ta lexuar',
-        renderVersesBlock(fatiha, false),
+        renderVersesBlock(fatiha, false, "1"),
         readerState.fatihaOpen,
         ""
       );
@@ -872,7 +1156,7 @@
       html += renderInlineCard(
         "fatihaCard",
         '<span class="it-accent">El-Fatiha</span> (para sures) · Prek për tekstin',
-        renderVersesBlock(fatiha, false),
+        renderVersesBlock(fatiha, false, "1"),
         readerState.fatihaOpen,
         ""
       );
@@ -881,13 +1165,13 @@
           '<div class="surah-title">' + s.name + '</div>' +
           '<div class="surah-sub">' + s.sqName + ' · ' + s.tr.length + ' ajete</div>' +
         '</div>';
-      html += renderVersesBlock(s, true);
+      html += renderVersesBlock(s, true, String(rk.surah));
 
       if (rk.kunut) {
         html += renderInlineCard(
           "kunutCard",
           '<span class="it-accent">+ Duaja e Kunutit</span> (pas tekbirit, para rukusë)',
-          renderVersesBlock(KUNUT, false),
+          renderVersesBlock(KUNUT, false, null),
           readerState.kunutOpen,
           "kunut-card"
         );
@@ -897,6 +1181,7 @@
     html += '</div>';
     contentEl.innerHTML = html;
 
+    // Bind inline expandables
     const fatihaBtn = contentEl.querySelector('[data-toggle="fatihaCard"]');
     if (fatihaBtn) {
       fatihaBtn.addEventListener("click", (e) => {
@@ -915,6 +1200,20 @@
         updateHint();
       });
     }
+
+    // Bind per-ayah Al-Husary play buttons
+    contentEl.querySelectorAll(".ayah-play").forEach((btn) => {
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const sk = btn.getAttribute("data-play-surah");
+        const idx = parseInt(btn.getAttribute("data-play-idx"), 10);
+        if (audioState && audioState.playing && audioState.surahKey === sk && audioState.idx === idx) {
+          stopAudio();
+        } else {
+          playAyah(sk, idx);
+        }
+      });
+    });
 
     const hasNextRakah = readerState.rakahIdx < part.rakahs.length - 1;
     const hasNextPart = readerState.partIdx < prayer.parts.length - 1;
@@ -936,11 +1235,13 @@
     }
 
     $("scroller").scrollTop = 0;
+    updateAudioUI();
     updateHint();
   }
 
   function advanceNext() {
     if (!readerState) return;
+    stopAudio();
     const prayer = PRAYERS[readerState.prayerIdx];
     const part = prayer.parts[readerState.partIdx];
     if (readerState.rakahIdx < part.rakahs.length - 1) {
@@ -1051,7 +1352,7 @@
   readerEl.addEventListener("touchend", endPinch, { passive: true });
   readerEl.addEventListener("touchcancel", endPinch, { passive: true });
 
-  // iOS Safari gesture fallback (prevents native page zoom on 2-finger pinch)
+  // iOS Safari gesture fallback
   let gestureStartFont = fontSize;
   readerEl.addEventListener("gesturestart", (e) => {
     if (!readerState) return;
@@ -1092,7 +1393,51 @@
     }, 200);
   }, { passive: false });
 
-  /* ---- Interactions ---- */
+  /* ---- Toolbar & Reader Interactions ---- */
+  $("btnAudioPlay").addEventListener("click", () => {
+    if (audioState && audioState.playing) {
+      stopAudio();
+    } else {
+      const sk = getActiveSurahKey();
+      if (sk === "1" && readerState && !readerState.fatihaOpen) {
+        readerState.fatihaOpen = true;
+        const fc = $("fatihaCard");
+        if (fc) fc.classList.add("open");
+      }
+      playAyah(sk, 0);
+    }
+  });
+
+  $("btnAudioLoop").addEventListener("click", () => {
+    audioLoop = !audioLoop;
+    store.set("audioLoop", audioLoop ? "1" : "0");
+    updateAudioUI();
+  });
+
+  $("btnAudioSpeed").addEventListener("click", () => {
+    audioRate = audioRate === 1 ? 0.85 : 1;
+    store.set("audioRate", String(audioRate));
+    if (audioEl) audioEl.playbackRate = audioRate;
+    updateAudioUI();
+  });
+
+  $("btnTajweed").addEventListener("click", () => {
+    tajweedOn = !tajweedOn;
+    store.set("tajweed", tajweedOn ? "1" : "0");
+    $("reader").classList.toggle("tajweed-on", tajweedOn);
+    $("btnTajweed").classList.toggle("active", tajweedOn);
+  });
+
+  $("btnLegend").addEventListener("click", () => {
+    $("legendModal").classList.add("open");
+  });
+  $("btnLegendClose").addEventListener("click", () => {
+    $("legendModal").classList.remove("open");
+  });
+  $("legendModal").addEventListener("click", (e) => {
+    if (e.target === $("legendModal")) $("legendModal").classList.remove("open");
+  });
+
   scrollerEl.addEventListener("click", () => {
     if (pinchActive || Date.now() - lastPinchEnd < 450) return;
     if (scrollerEl.scrollHeight <= scrollerEl.clientHeight + 20) return;

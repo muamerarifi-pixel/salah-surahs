@@ -1,4 +1,5 @@
-const CACHE_NAME = 'salah-surahs-v8';
+const CACHE_NAME = 'salah-surahs-v9';
+const AUDIO_CACHE = 'salah-audio-v1';
 const ASSETS = [
   './',
   './data.js',
@@ -28,20 +29,18 @@ self.addEventListener('install', (event) => {
   );
 });
 
-// Activate: clean old caches
+// Activate: clean old app caches while preserving cached offline audio
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys().then((keys) =>
       Promise.all(
-        keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k))
+        keys.filter((k) => k !== CACHE_NAME && k !== AUDIO_CACHE).map((k) => caches.delete(k))
       )
     ).then(() => self.clients.claim())
   );
 });
 
-// Fetch: cache-first for same-origin, network fallback
-// Pages are served from the app shell at './'. A response that came through a redirect must never be
-// handed to a page load: Android refuses it ("This site can't be reached"). Cloudflare redirects /index.html to /.
+// Navigation handler with Cloudflare redirect unwrapping for Android PWA reliability
 const unredirect = async (r) => (r && r.redirected ? new Response(await r.blob(), { status: r.status, statusText: r.statusText, headers: r.headers }) : r);
 self.addEventListener('fetch', (event) => {
   const req = event.request;
@@ -59,11 +58,31 @@ self.addEventListener('fetch', (event) => {
   })());
 });
 
+// Same-origin static assets + Al-Husary CDN offline audio caching
 self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
 
   const url = new URL(req.url);
+
+  // Cache Al-Husary audio files on first play so they work offline afterwards
+  if (url.hostname === 'cdn.islamic.network' && url.pathname.endsWith('.mp3')) {
+    event.respondWith((async () => {
+      const cache = await caches.open(AUDIO_CACHE);
+      const cached = await cache.match(req.url);
+      if (cached) return cached;
+      try {
+        const res = await fetch(req);
+        if (res && (res.ok || res.type === 'opaque')) {
+          cache.put(req.url, res.clone()).catch(() => {});
+        }
+        return res;
+      } catch (e) {
+        return new Response('Offline audio unavailable', { status: 503 });
+      }
+    })());
+    return;
+  }
 
   if (url.origin === self.location.origin) {
     event.respondWith(

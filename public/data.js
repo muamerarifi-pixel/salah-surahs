@@ -1,23 +1,36 @@
-// Auto-generated verified Quran, Dua, Takvim, and Hanafi Prayer data for Suret në Namaz
+// Verified Quran (Uthmani + Tajweed), Albanian Phonetic Transliteration, Al-Husary Audio IDs, Takvim & Hanafi Prayer Data
+window.AUDIO_BASE = "https://cdn.islamic.network/quran/audio/128/ar.husary/";
 window.BISMILLAH = {
-  tr: "Bismillāhir-Raḥmānir-Raḥīm",
-  ar: "بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ",
-  sq: "Me emrin e Allahut, të Gjithëmëshirshmit, Mëshirëplotit"
+  "tr": "Bismillāhir-raḥmānir-raḥīm",
+  "trTj": "Bismillāhi<span class=\"tj-heavy\">r</span>-<span class=\"tj-heavy\">r</span>aḥmāni<span class=\"tj-heavy\">r</span>-<span class=\"tj-heavy\">r</span>aḥīm",
+  "ar": "بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ",
+  "arTj": "بِسْمِ <span class=\"tj-silent\">ٱ</span>للَّهِ <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span><span class=\"tj-heavy\">رَّ</span>حْمَـٰنِ <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span><span class=\"tj-heavy\">رَّ</span>حِيمِ",
+  "sq": "Me emrin e Allahut, të Gjithëmëshirshmit, Mëshirëplotit",
+  "audio": 1
 };
 window.SURAHS = {
   "1": {
     "num": 1,
-    "name": "Al-Fatihah",
+    "name": "El-Fatiha",
     "sqName": "Hapja",
     "arabicName": "الفاتحة",
     "tr": [
-      "Bismillāhir-Raḥmānir-Raḥīm.",
-      "Al-ḥamdu lillāhi rabbil-‘ālamīn.",
-      "Ar-raḥmānir-raḥīm.",
-      "Māliki yawmid-dīn.",
-      "Iyyāka na‘budu wa iyyāka nasta‘īn.",
-      "Ihdinaṣ-ṣirāṭal-mustaqīm.",
-      "Ṣirāṭal-ladhīna an‘amta ‘alayhim ghayril-maghḍūbi ‘alayhim wa laḍ-ḍāllīn."
+      "Bismillāhir-raḥmānir-raḥīm.",
+      "El-ḥemdu lillāhi rabbil-‘ālemīn.",
+      "Er-raḥmānir-raḥīm.",
+      "Māliki jeumid-dīn.",
+      "Ijjāke ne‘budu ue ijjāke neste‘īn.",
+      "Ihdineṣ-ṣirāṭal-mustekīm.",
+      "Ṣirāṭal-ledhīne en‘amte ‘alejhim ghajril-meghḍūbi ‘alejhim ue leḍ-ḍāllīn."
+    ],
+    "trTj": [
+      "Bismillāhi<span class=\"tj-heavy\">r</span>-<span class=\"tj-heavy\">r</span>aḥmāni<span class=\"tj-heavy\">r</span>-<span class=\"tj-heavy\">r</span>aḥīm.",
+      "El-ḥemdu lillāhi <span class=\"tj-heavy\">r</span>abbil-‘ālemīn.",
+      "E<span class=\"tj-heavy\">r</span>-<span class=\"tj-heavy\">r</span>aḥmāni<span class=\"tj-heavy\">r</span>-<span class=\"tj-heavy\">r</span>aḥīm.",
+      "Māliki jeumid-dīn.",
+      "Ijjāke ne‘budu ue ijjāke neste‘īn.",
+      "Ihdine<span class=\"tj-heavy\">ṣ</span>-<span class=\"tj-heavy\">ṣ</span>i<span class=\"tj-heavy\">r</span>ā<span class=\"tj-heavy\">ṭ</span>al-muste<span class=\"tj-heavy\">k</span>īm.",
+      "<span class=\"tj-heavy\">Ṣ</span>i<span class=\"tj-heavy\">r</span>ā<span class=\"tj-heavy\">ṭ</span>al-ledhīne en‘amte ‘alejhim <span class=\"tj-heavy\">gh</span>ajril-me<span class=\"tj-heavy\">gh</span><span class=\"tj-heavy\">ḍ</span>ūbi ‘alejhim ue le<span class=\"tj-heavy\">ḍ</span>-<span class=\"tj-heavy\">ḍ</span><span class=\"tj-madd\">ā</span>llīn."
     ],
     "ar": [
       "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
@@ -28,6 +41,15 @@ window.SURAHS = {
       "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
       "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ"
     ],
+    "arTj": [
+      "بِسْمِ <span class=\"tj-silent\">ٱ</span>للَّهِ <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span><span class=\"tj-heavy\">رَّ</span>حْمَـٰنِ <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span><span class=\"tj-heavy\">رَّ</span>حِيمِ",
+      "ٱلْحَمْدُ لِلَّهِ <span class=\"tj-heavy\">رَ</span>بِّ <span class=\"tj-silent\">ٱ</span>لْعَـٰلَمِينَ",
+      "ٱ<span class=\"tj-silent\">ل</span><span class=\"tj-heavy\">رَّ</span>حْمَـٰنِ <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span><span class=\"tj-heavy\">رَّ</span>حِيمِ",
+      "مَـٰلِكِ يَوْمِ <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span>دِّينِ",
+      "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+      "ٱهْدِنَا <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span><span class=\"tj-heavy\">صِّ</span>رَٲ<span class=\"tj-heavy\">طَ</span> <span class=\"tj-silent\">ٱ</span>لْمُسْتَ<span class=\"tj-heavy\">ق</span>ِيمَ",
+      "<span class=\"tj-heavy\">صِ</span>رَٲ<span class=\"tj-heavy\">طَ</span> <span class=\"tj-silent\">ٱ</span>لَّذِينَ أَنْعَمْتَ عَلَيْهِمْ <span class=\"tj-heavy\">غَ</span>يْرِ <span class=\"tj-silent\">ٱ</span>لْمَ<span class=\"tj-heavy\">غْ</span><span class=\"tj-heavy\">ضُ</span>وبِ عَلَيْهِمْ وَلَا <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span><span class=\"tj-heavy\">ضّ</span><span class=\"tj-madd\">َا</span>ٓلِّينَ"
+    ],
     "sq": [
       "Me emrin e All-llahut, Mëshiruesit, Mëshirëbërësit!",
       "Falënderimi i takon All-llahut, Zotit të botërave!",
@@ -36,6 +58,15 @@ window.SURAHS = {
       "Ty të adhurojmë dhe prej Teje ndihmë kërkojmë!",
       "Udhëzona në rrugën e drejtë!",
       "Në rrugën e atyre ndaj të cilëve ke bekimin, e jo në të atyre që je i hidhëruar, dhe që kanë humbur!"
+    ],
+    "audio": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
     ]
   },
   "91": {
@@ -44,21 +75,38 @@ window.SURAHS = {
     "sqName": "Dielli",
     "arabicName": "الشمس",
     "tr": [
-      "Wash-shamsi wa ḍuḥāhā.",
-      "Wal-qamari idhā talāhā.",
-      "Wan-nahāri idhā jallāhā.",
-      "Wal-layli idhā yaghshāhā.",
-      "Was-samā'i wa mā banāhā.",
-      "Wal-arḍi wa mā ṭaḥāhā.",
-      "Wa nafsin wa mā sawwāhā.",
-      "Fa'alhamahā fujūrahā wa taqwāhā.",
-      "Qad aflaḥa man zakkāhā.",
-      "Wa qad khāba man dassāhā.",
-      "Kadhdhabat thamūdu biṭaghwāhā.",
-      "Idhinba‘atha ashqāhā.",
-      "Faqāla lahum rasūlullāhi nāqatallāhi wa suqyāhā.",
-      "Fakadhdhabūhu fa‘aqarūhā fadamdama ‘alayhim rabbuhum bidhanbihim fasawwāhā.",
-      "Wa lā yakhāfu ‘uqbāhā."
+      "Uesh-shemsi ue ḍuḥāhā.",
+      "Uel-kameri idhā telāhā.",
+      "Uen-nehāri idhā xhellāhā.",
+      "Uel-lejli idhā jeghshāhā.",
+      "Ues-semā'i ue mā benāhā.",
+      "Uel-erḍi ue mā ṭaḥāhā.",
+      "Ue nefsiu-ue mā seuuāhā.",
+      "Fe'elhemehā fuxhūrahā ue tekuāhā.",
+      "Kad efleḥa men zekkāhā.",
+      "Ue kad khābe men dessāhā.",
+      "Kedhdhebet themūdu biṭaghuāhā.",
+      "Idhimbe‘athe eshkāhā.",
+      "Fekāle lehum rasūlullāhi nākatallāhi ue sukjāhā.",
+      "Fekedhdhebūhu fe‘akarūhā fedemdeme ‘alejhim rabbuhum bidhembihim feseuuāhā.",
+      "Ue lā jekhāfu ‘ukbāhā."
+    ],
+    "trTj": [
+      "Uesh-shemsi ue <span class=\"tj-heavy\">ḍ</span>uḥāhā.",
+      "Uel-<span class=\"tj-heavy\">k</span>ameri idhā telāhā.",
+      "Uen-<span class=\"tj-ghunnah\">n</span>ehāri idhā xhellāhā.",
+      "Uel-lejli idhā je<span class=\"tj-heavy\">gh</span>shāhā.",
+      "Ues-sem<span class=\"tj-madd\">ā</span>'i ue mā benāhā.",
+      "Uel-e<span class=\"tj-heavy\">r</span><span class=\"tj-heavy\">ḍ</span>i ue mā <span class=\"tj-heavy\">ṭ</span>aḥāhā.",
+      "Ue nefsi<span class=\"tj-ghunnah\">u-ue</span> mā seuuāhā.",
+      "Fe'elhemehā fuxhū<span class=\"tj-heavy\">r</span>ahā ue te<span class=\"tj-qalqalah\">k</span>uāhā.",
+      "<span class=\"tj-heavy\">K</span>a<span class=\"tj-qalqalah\">d</span> efleḥa me<span class=\"tj-ghunnah\">n z</span>ekkāhā.",
+      "Ue <span class=\"tj-heavy\">k</span>a<span class=\"tj-qalqalah\">d</span> <span class=\"tj-heavy\">kh</span>ābe me<span class=\"tj-ghunnah\">n d</span>essāhā.",
+      "Kedhdhebet themūdu bi<span class=\"tj-heavy\">ṭ</span>a<span class=\"tj-heavy\">gh</span>uāhā.",
+      "Idhi<span class=\"tj-ghunnah\">mb</span>e‘athe esh<span class=\"tj-heavy\">k</span>āhā.",
+      "Fe<span class=\"tj-heavy\">k</span>āle lehum <span class=\"tj-heavy\">r</span>asūlu<span class=\"tj-heavy\">ll</span>āhi nā<span class=\"tj-heavy\">k</span>ata<span class=\"tj-heavy\">ll</span>āhi ue su<span class=\"tj-qalqalah\">k</span>jāhā.",
+      "Fekedhdhebūhu fe‘a<span class=\"tj-heavy\">k</span>a<span class=\"tj-heavy\">r</span>ūhā fedemdeme ‘alejhim <span class=\"tj-heavy\">r</span>abbuh<span class=\"tj-ghunnah\">um b</span>idhe<span class=\"tj-ghunnah\">mb</span>ihim feseuuāhā.",
+      "Ue lā je<span class=\"tj-heavy\">kh</span>āfu ‘u<span class=\"tj-qalqalah\">k</span>bāhā."
     ],
     "ar": [
       "وَٱلشَّمْسِ وَضُحَىٰهَا",
@@ -77,6 +125,23 @@ window.SURAHS = {
       "فَكَذَّبُوهُ فَعَقَرُوهَا فَدَمْدَمَ عَلَيْهِمْ رَبُّهُم بِذَنۢبِهِمْ فَسَوَّىٰهَا",
       "وَلَا يَخَافُ عُقْبَٰهَا"
     ],
+    "arTj": [
+      "وَ<span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span>شَّمْسِ وَ<span class=\"tj-heavy\">ضُ</span>حَـٰهَا",
+      "وَ<span class=\"tj-silent\">ٱ</span>لْ<span class=\"tj-heavy\">قَ</span>مَرِ إِذَا تَلَـٰهَا",
+      "وَ<span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span><span class=\"tj-ghunnah\">نّ</span>َهَارِ إِذَا جَلَّـٰهَا",
+      "وَ<span class=\"tj-silent\">ٱ</span>لَّيْلِ إِذَا يَ<span class=\"tj-heavy\">غْ</span>شَـٰهَا",
+      "وَ<span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span>سَّم<span class=\"tj-madd\">َا</span>ٓءِ وَمَا بَنَـٰهَا",
+      "وَ<span class=\"tj-silent\">ٱ</span>لْأَ<span class=\"tj-heavy\">رْ</span><span class=\"tj-heavy\">ضِ</span> وَمَا <span class=\"tj-heavy\">طَ</span>حَـٰهَا",
+      "وَنَفْ<span class=\"tj-ghunnah\">سٍ و</span>َمَا سَوَّٮٰهَا",
+      "فَأَلْهَمَهَا فُجُو<span class=\"tj-heavy\">رَ</span>هَا وَتَ<span class=\"tj-qalqalah\">قْ</span>وَٮٰهَا",
+      "<span class=\"tj-heavy\">قَ</span><span class=\"tj-qalqalah\">دْ</span> أَفْلَحَ مَ<span class=\"tj-ghunnah\">ن ز</span>َكَّـٰهَا",
+      "وَ<span class=\"tj-heavy\">قَ</span><span class=\"tj-qalqalah\">دْ</span> <span class=\"tj-heavy\">خَ</span>ابَ مَ<span class=\"tj-ghunnah\">ن د</span>َسَّـٰهَا",
+      "كَذَّبَتْ ثَمُودُ بِ<span class=\"tj-heavy\">طَ</span><span class=\"tj-heavy\">غْ</span>وَٮٰهَآ",
+      "إِذِ <span class=\"tj-silent\">ٱ</span><span class=\"tj-ghunnah\">نۢب</span>َعَثَ أَشْ<span class=\"tj-heavy\">قَ</span>ـٰهَا",
+      "فَ<span class=\"tj-heavy\">قَ</span>الَ لَهُمْ <span class=\"tj-heavy\">رَ</span>سُولُ <span class=\"tj-silent\">ٱ</span><span class=\"tj-heavy\">للَّ</span>هِ نَا<span class=\"tj-heavy\">قَ</span>ةَ <span class=\"tj-silent\">ٱ</span><span class=\"tj-heavy\">للَّ</span>هِ وَسُ<span class=\"tj-qalqalah\">قْ</span>يَـٰهَا",
+      "فَكَذَّبُوهُ فَعَ<span class=\"tj-heavy\">قَ</span><span class=\"tj-heavy\">رُ</span>وهَا فَدَمْدَمَ عَلَيْهِمْ <span class=\"tj-heavy\">رَ</span>بُّه<span class=\"tj-ghunnah\">ُم ب</span>ِذَ<span class=\"tj-ghunnah\">نۢب</span>ِهِمْ فَسَوَّٮٰهَا",
+      "وَلَا يَ<span class=\"tj-heavy\">خَ</span>افُ عُ<span class=\"tj-qalqalah\">قْ</span>بَـٰهَا"
+    ],
     "sq": [
       "Pasha diellin dhe dritën e tij!",
       "Pasha hënën kur vjen pas tij!",
@@ -93,6 +158,23 @@ window.SURAHS = {
       "e Pejgamberi atyre u pat thënë: “Kinie kujdes devenë e All-llahut dhe ndaj pengimit të saj që të pijë ujë.",
       "Ata nuk i besuan atij dhe atë (devenë) e therrën dhe Zoti i tyre për shkak të mëkatit të tyre ua rreshtoi ndëshkimet dhe i rrafshoi,",
       "Duke mos iu frikësuar prapavisë së atij (ndëshkimi)."
+    ],
+    "audio": [
+      6044,
+      6045,
+      6046,
+      6047,
+      6048,
+      6049,
+      6050,
+      6051,
+      6052,
+      6053,
+      6054,
+      6055,
+      6056,
+      6057,
+      6058
     ]
   },
   "94": {
@@ -101,14 +183,24 @@ window.SURAHS = {
     "sqName": "Zgjerimi",
     "arabicName": "الشرح",
     "tr": [
-      "Alam nashraḥ laka ṣadrak.",
-      "Wa waḍa‘nā ‘anka wizrak.",
-      "Al-ladhī anqaḍa ẓahrak.",
-      "Wa rafa‘nā laka dhikrak.",
-      "Fa'inna ma‘al-‘usri yusrā.",
-      "Inna ma‘al-‘usri yusrā.",
-      "Fa'idhā faraghta fanṣab.",
-      "Wa ilā rabbika farghab."
+      "Elem neshraḥ leke ṣadrak.",
+      "Ue ueḍa‘nā ‘anke uizrak.",
+      "El-ledhī enkaḍa ẓahrak.",
+      "Ue rafa‘nā leke dhikrak.",
+      "Fe'inne me‘al-‘usri jusrā.",
+      "Inne me‘al-‘usri jusrā.",
+      "Fe'idhā feraghte fenṣab.",
+      "Ue ilā rabbike ferghab."
+    ],
+    "trTj": [
+      "Elem nesh<span class=\"tj-heavy\">r</span>aḥ leke <span class=\"tj-heavy\">ṣ</span>a<span class=\"tj-qalqalah\">d</span><span class=\"tj-heavy\">r</span>ak.",
+      "Ue ue<span class=\"tj-heavy\">ḍ</span>a‘nā ‘a<span class=\"tj-ghunnah\">nk</span>e uiz<span class=\"tj-heavy\">r</span>ak.",
+      "El-ledhī e<span class=\"tj-ghunnah\">n</span><span class=\"tj-heavy\">k</span>a<span class=\"tj-heavy\">ḍ</span>a <span class=\"tj-heavy\">ẓ</span>ah<span class=\"tj-heavy\">r</span>ak.",
+      "Ue <span class=\"tj-heavy\">r</span>afa‘nā leke dhik<span class=\"tj-heavy\">r</span>ak.",
+      "Fe'i<span class=\"tj-ghunnah\">nn</span>e me‘al-‘usri jus<span class=\"tj-heavy\">r</span>ā.",
+      "I<span class=\"tj-ghunnah\">nn</span>e me‘al-‘usri jus<span class=\"tj-heavy\">r</span>ā.",
+      "Fe'idhā fe<span class=\"tj-heavy\">r</span>a<span class=\"tj-heavy\">gh</span>te fe<span class=\"tj-ghunnah\">nṣ</span>a<span class=\"tj-qalqalah\">b</span>.",
+      "Ue ilā <span class=\"tj-heavy\">r</span>abbike fe<span class=\"tj-heavy\">r</span><span class=\"tj-heavy\">gh</span>a<span class=\"tj-qalqalah\">b</span>."
     ],
     "ar": [
       "أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ",
@@ -120,6 +212,16 @@ window.SURAHS = {
       "فَإِذَا فَرَغْتَ فَٱنصَبْ",
       "وَإِلَىٰ رَبِّكَ فَٱرْغَب"
     ],
+    "arTj": [
+      "أَلَمْ نَشْ<span class=\"tj-heavy\">رَ</span>حْ لَكَ <span class=\"tj-heavy\">صَ</span><span class=\"tj-qalqalah\">دْ</span><span class=\"tj-heavy\">رَ</span>كَ",
+      "وَوَ<span class=\"tj-heavy\">ضَ</span>عْنَا عَ<span class=\"tj-ghunnah\">نك</span>َ وِزْ<span class=\"tj-heavy\">رَ</span>كَ",
+      "ٱلَّذ<span class=\"tj-madd\">ِىٓ</span> أَ<span class=\"tj-ghunnah\">نق</span>َ<span class=\"tj-heavy\">ضَ</span> <span class=\"tj-heavy\">ظَ</span>هْ<span class=\"tj-heavy\">رَ</span>كَ",
+      "وَ<span class=\"tj-heavy\">رَ</span>فَعْنَا لَكَ ذِكْ<span class=\"tj-heavy\">رَ</span>كَ",
+      "فَإِ<span class=\"tj-ghunnah\">نّ</span>َ مَعَ <span class=\"tj-silent\">ٱ</span>لْعُسْرِ يُسْ<span class=\"tj-heavy\">رً</span>ا",
+      "إِ<span class=\"tj-ghunnah\">نّ</span>َ مَعَ <span class=\"tj-silent\">ٱ</span>لْعُسْرِ يُسْ<span class=\"tj-heavy\">رً</span>ا",
+      "فَإِذَا فَ<span class=\"tj-heavy\">رَ</span><span class=\"tj-heavy\">غْ</span>تَ فَ<span class=\"tj-silent\">ٱ</span><span class=\"tj-ghunnah\">نص</span>َ<span class=\"tj-qalqalah\">بْ</span>",
+      "وَإِلَىٰ <span class=\"tj-heavy\">رَ</span>بِّكَ فَ<span class=\"tj-silent\">ٱ</span><span class=\"tj-heavy\">رْ</span><span class=\"tj-heavy\">غَ</span><span class=\"tj-qalqalah\">ب</span>"
+    ],
     "sq": [
       "A nuk ta hapëm ne gjoksin tënd?",
       "Dhe Ne hoqëm prej teje barrën tënde,",
@@ -129,6 +231,16 @@ window.SURAHS = {
       "Vërtet, pas vështirësisë vjen lehtësimi.",
       "E kur ta kryesh (obligimin), atëbotë mundohu me adhurim (All-llahut).",
       "Dhe, vetëm te Zoti yt përqëndro synimin!"
+    ],
+    "audio": [
+      6091,
+      6092,
+      6093,
+      6094,
+      6095,
+      6096,
+      6097,
+      6098
     ]
   },
   "95": {
@@ -137,14 +249,24 @@ window.SURAHS = {
     "sqName": "Fiku",
     "arabicName": "التين",
     "tr": [
-      "Wat-tīni waz-zaytūn.",
-      "Wa ṭūri sīnīn.",
-      "Wa hādhal-baladil-amīn.",
-      "Laqad khalaqnal-insāna fī aḥsani taqwīm.",
-      "Thumma radadnāhu asfala sāfilīn.",
-      "Illal-ladhīna āmanū wa ‘amiluṣ-ṣāliḥāti falahum ajrun ghayru mamnūn.",
-      "Famā yukadhdhibuka ba‘du bid-dīn.",
-      "Alaysallāhu bi'aḥkamil-ḥākimīn."
+      "Uet-tīni uez-zejtūn.",
+      "Ue ṭūri sīnīn.",
+      "Ue hādhel-beledil-emīn.",
+      "Lekad khaleknel-insāne fī eḥseni tekuīm.",
+      "Thumme radednāhu esfele sāfilīn.",
+      "Illel-ledhīne āmenū ue ‘amiluṣ-ṣāliḥāti felehum exhrun ghajru memnūn.",
+      "Femā jukedhdhibuke be‘du bid-dīn.",
+      "Elejsellāhu bi'eḥkemil-ḥākimīn."
+    ],
+    "trTj": [
+      "Uet-tīni uez-zejtūn.",
+      "Ue <span class=\"tj-heavy\">ṭ</span>ūri sīnīn.",
+      "Ue hādhel-beledil-emīn.",
+      "Le<span class=\"tj-heavy\">k</span>a<span class=\"tj-qalqalah\">d</span> <span class=\"tj-heavy\">kh</span>ale<span class=\"tj-qalqalah\">k</span>nel-i<span class=\"tj-ghunnah\">ns</span>āne fī eḥseni te<span class=\"tj-qalqalah\">k</span>uīm.",
+      "Thu<span class=\"tj-ghunnah\">mm</span>e <span class=\"tj-heavy\">r</span>adednāhu esfele sāfilīn.",
+      "Illel-ledhīne āmenū ue ‘amilu<span class=\"tj-heavy\">ṣ</span>-<span class=\"tj-heavy\">ṣ</span>āliḥāti felehum exhrun <span class=\"tj-heavy\">gh</span>ajru memnūn.",
+      "Femā jukedhdhibuke be‘du bid-dīn.",
+      "Elejse<span class=\"tj-heavy\">ll</span>āhu bi'eḥkemil-ḥākimīn."
     ],
     "ar": [
       "وَٱلتِّينِ وَٱلزَّيْتُونِ",
@@ -156,6 +278,16 @@ window.SURAHS = {
       "فَمَا يُكَذِّبُكَ بَعْدُ بِٱلدِّينِ",
       "أَلَيْسَ ٱللَّهُ بِأَحْكَمِ ٱلْحَٰكِمِينَ"
     ],
+    "arTj": [
+      "وَ<span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span>تِّينِ وَ<span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span>زَّيْتُونِ",
+      "وَ<span class=\"tj-heavy\">طُ</span>ورِ سِينِينَ",
+      "وَهَـٰذَا <span class=\"tj-silent\">ٱ</span>لْبَلَدِ <span class=\"tj-silent\">ٱ</span>لْأَمِينِ",
+      "لَ<span class=\"tj-heavy\">قَ</span><span class=\"tj-qalqalah\">دْ</span> <span class=\"tj-heavy\">خَ</span>لَ<span class=\"tj-qalqalah\">قْ</span>نَا <span class=\"tj-silent\">ٱ</span>لْإِ<span class=\"tj-ghunnah\">نس</span>َـٰنَ ف<span class=\"tj-madd\">ِىٓ</span> أَحْسَنِ تَ<span class=\"tj-qalqalah\">قْ</span>وِيمٍ",
+      "ثُ<span class=\"tj-ghunnah\">مّ</span>َ <span class=\"tj-heavy\">رَ</span>دَ<span class=\"tj-qalqalah\">دْ</span>نَـٰهُ أَسْفَلَ سَـٰفِلِينَ",
+      "إِلَّا <span class=\"tj-silent\">ٱ</span>لَّذِينَ ءَامَنُو<span class=\"tj-silent\">اْ</span> وَعَمِلُو<span class=\"tj-silent\">اْ</span> <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span><span class=\"tj-heavy\">صَّ</span>ـٰلِحَـٰتِ فَلَهُمْ أَ<span class=\"tj-qalqalah\">جْ</span><span class=\"tj-heavy\">رٌ</span> <span class=\"tj-heavy\">غَ</span>يْ<span class=\"tj-heavy\">رُ</span> مَمْنُونٍ",
+      "فَمَا يُكَذِّبُكَ بَعْدُ بِ<span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span>دِّينِ",
+      "أَلَيْسَ <span class=\"tj-silent\">ٱ</span><span class=\"tj-heavy\">للَّ</span>هُ بِأَحْكَمِ <span class=\"tj-silent\">ٱ</span>لْحَـٰكِمِينَ"
+    ],
     "sq": [
       "Pasha fikun dhe ullirin!",
       "Dhe (kodrën) Turi Sina-en!",
@@ -165,6 +297,16 @@ window.SURAHS = {
       "Përveç atyre që besuan dhe bënë vepra të mira; ata kanë shpërblim të pandërprerë.",
       "E pas gjithë kësaj, ç’të shtyri të përgënjeshtrosh ditën e shpërblimit (përgjegjësisë)?",
       "A nuk është All-llahu më i urti gjykuesve?"
+    ],
+    "audio": [
+      6099,
+      6100,
+      6101,
+      6102,
+      6103,
+      6104,
+      6105,
+      6106
     ]
   },
   "97": {
@@ -173,11 +315,18 @@ window.SURAHS = {
     "sqName": "Nata e Kadrit",
     "arabicName": "القدر",
     "tr": [
-      "Innā anzalnāhu fī laylatil-qadr.",
-      "Wa mā adrāka mā laylatul-qadr.",
-      "Laylatul-qadri khayrun min alfi shahr.",
-      "Tanazzalul-malā'ikatu war-rūḥu fīhā bi'idhni rabbihim min kulli amr.",
-      "Salāmun hiya ḥattā maṭla‘il-fajr."
+      "Innā enzelnāhu fī lejletil-kadr.",
+      "Ue mā edrāke mā lejletul-kadr.",
+      "Lejletul-kadri khajrum min elfi shehr.",
+      "Tenezzelul-melā'iketu uer-rūḥu fīhā bi'idhni rabbihim min kulli emr.",
+      "Selāmun hije ḥattā meṭle‘il-fexhr."
+    ],
+    "trTj": [
+      "I<span class=\"tj-ghunnah\">nn</span><span class=\"tj-madd\">ā</span> e<span class=\"tj-ghunnah\">nz</span>elnāhu fī lejletil-<span class=\"tj-heavy\">k</span>a<span class=\"tj-qalqalah\">d</span>r.",
+      "Ue m<span class=\"tj-madd\">ā</span> e<span class=\"tj-qalqalah\">d</span><span class=\"tj-heavy\">r</span>āke mā lejletul-<span class=\"tj-heavy\">k</span>a<span class=\"tj-qalqalah\">d</span>r.",
+      "Lejletul-<span class=\"tj-heavy\">k</span>a<span class=\"tj-qalqalah\">d</span>ri <span class=\"tj-heavy\">kh</span>ajru<span class=\"tj-ghunnah\">m m</span>in elfi shehr.",
+      "Tenezzelul-mel<span class=\"tj-madd\">ā</span>'iketu ue<span class=\"tj-heavy\">r</span>-<span class=\"tj-heavy\">r</span>ūḥu fīhā bi'idhni <span class=\"tj-heavy\">r</span>abbihi<span class=\"tj-ghunnah\">m m</span>i<span class=\"tj-ghunnah\">n k</span>ulli emr.",
+      "Selāmun hije ḥattā me<span class=\"tj-qalqalah\">ṭ</span>le‘il-fexhr."
     ],
     "ar": [
       "إِنَّآ أَنزَلْنَٰهُ فِى لَيْلَةِ ٱلْقَدْرِ",
@@ -186,12 +335,26 @@ window.SURAHS = {
       "تَنَزَّلُ ٱلْمَلَٰٓئِكَةُ وَٱلرُّوحُ فِيهَا بِإِذْنِ رَبِّهِم مِّن كُلِّ أَمْرٍۢ",
       "سَلَٰمٌ هِىَ حَتَّىٰ مَطْلَعِ ٱلْفَجْرِ"
     ],
+    "arTj": [
+      "إِ<span class=\"tj-ghunnah\">نّ</span><span class=\"tj-madd\">َآ</span> أَ<span class=\"tj-ghunnah\">نز</span>َلْنَـٰهُ فِى لَيْلَةِ <span class=\"tj-silent\">ٱ</span>لْ<span class=\"tj-heavy\">قَ</span><span class=\"tj-qalqalah\">دْ</span>رِ",
+      "وَم<span class=\"tj-madd\">َآ</span> أَ<span class=\"tj-qalqalah\">دْ</span><span class=\"tj-heavy\">رَ</span>ٮٰكَ مَا لَيْلَةُ <span class=\"tj-silent\">ٱ</span>لْ<span class=\"tj-heavy\">قَ</span><span class=\"tj-qalqalah\">دْ</span>رِ",
+      "لَيْلَةُ <span class=\"tj-silent\">ٱ</span>لْ<span class=\"tj-heavy\">قَ</span><span class=\"tj-qalqalah\">دْ</span>رِ <span class=\"tj-heavy\">خَ</span>يْ<span class=\"tj-ghunnah\">رٌ م</span>ِّنْ أَلْفِ شَهْرٍ",
+      "تَنَزَّلُ <span class=\"tj-silent\">ٱ</span>لْمَلَ<span class=\"tj-madd\">ـٰٓ</span>ئِكَةُ وَ<span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span><span class=\"tj-heavy\">رُّ</span>وحُ فِيهَا بِإِذْنِ <span class=\"tj-heavy\">رَ</span>بِّه<span class=\"tj-ghunnah\">ِم م</span>ِّ<span class=\"tj-ghunnah\">ن ك</span>ُلِّ أَمْرٍ",
+      "سَلَـٰمٌ هِىَ حَتَّىٰ مَ<span class=\"tj-qalqalah\">طْ</span>لَعِ <span class=\"tj-silent\">ٱ</span>لْفَ<span class=\"tj-qalqalah\">جْ</span>رِ"
+    ],
     "sq": [
       "Ne e zbritëm atë (Kur’anin) në natën e Kadrit.",
       "E ç’të bëri ty të dijsh se ç’është nata e Kadrit?",
       "Nata e Kadrit është më e rëndësishme se një mijë muaj!",
       "Me lejen e Zotit të tyre në (atë natë) të zbresin engjëj dhe shpirti (Xhibrili) për secilën çështje.",
       "Ajo (që përcakton Zoti) është paqe deri në agim të mëngjesit."
+    ],
+    "audio": [
+      6126,
+      6127,
+      6128,
+      6129,
+      6130
     ]
   },
   "99": {
@@ -200,14 +363,24 @@ window.SURAHS = {
     "sqName": "Tërmeti",
     "arabicName": "الزلزلة",
     "tr": [
-      "Idhā zulzilatil-arḍu zilzālahā.",
-      "Wa akhrajatil-arḍu athqālahā.",
-      "Wa qālal-insānu mā lahā.",
-      "Yawma'idhin tuḥaddithu akhbārahā.",
-      "Bi'anna rabbaka awḥā lahā.",
-      "Yawma'idhin yaṣdurun-nāsu ashtātan liyaraw a‘mālahum.",
-      "Faman ya‘mal mithqāla dharratin khayran yarah.",
-      "Wa man ya‘mal mithqāla dharratin sharran yarah."
+      "Idhā zulziletil-erḍu zilzālehā.",
+      "Ue ekhraxhetil-erḍu ethkālehā.",
+      "Ue kālel-insānu mā lehā.",
+      "Jeume'idhin tuḥaddithu ekhbārahā.",
+      "Bi'enne rabbeke euḥā lehā.",
+      "Jeume'idhij-jeṣdurun-nāsu eshtātel-lijerau e‘mālehum.",
+      "Femej-je‘mel mithkāle dherratin khajraj-jerah.",
+      "Ue mej-je‘mel mithkāle dherratin sherraj-jerah."
+    ],
+    "trTj": [
+      "Idhā zulziletil-e<span class=\"tj-heavy\">r</span><span class=\"tj-heavy\">ḍ</span>u zilzālehā.",
+      "Ue e<span class=\"tj-heavy\">kh</span><span class=\"tj-heavy\">r</span>axhetil-e<span class=\"tj-heavy\">r</span><span class=\"tj-heavy\">ḍ</span>u eth<span class=\"tj-heavy\">k</span>ālehā.",
+      "Ue <span class=\"tj-heavy\">k</span>ālel-i<span class=\"tj-ghunnah\">ns</span>ānu mā lehā.",
+      "Jeume'idhi<span class=\"tj-ghunnah\">n t</span>uḥaddithu e<span class=\"tj-heavy\">kh</span>bā<span class=\"tj-heavy\">r</span>ahā.",
+      "Bi'e<span class=\"tj-ghunnah\">nn</span>e <span class=\"tj-heavy\">r</span>abbeke euḥā lehā.",
+      "Jeume'idhi<span class=\"tj-ghunnah\">j-j</span>e<span class=\"tj-heavy\">ṣ</span><span class=\"tj-qalqalah\">d</span>u<span class=\"tj-heavy\">r</span>u<span class=\"tj-ghunnah\">n-n</span>āsu eshtāte<span class=\"tj-silent\">l</span>-lije<span class=\"tj-heavy\">r</span>au e‘mālehum.",
+      "Feme<span class=\"tj-ghunnah\">j-j</span>e‘mel mith<span class=\"tj-heavy\">k</span>āle dhe<span class=\"tj-heavy\">rr</span>atin <span class=\"tj-heavy\">kh</span>aj<span class=\"tj-heavy\">r</span>a<span class=\"tj-ghunnah\">j-j</span>e<span class=\"tj-heavy\">r</span>ah.",
+      "Ue me<span class=\"tj-ghunnah\">j-j</span>e‘mel mith<span class=\"tj-heavy\">k</span>āle dhe<span class=\"tj-heavy\">rr</span>ati<span class=\"tj-ghunnah\">n sh</span>e<span class=\"tj-heavy\">rr</span>a<span class=\"tj-ghunnah\">j-j</span>e<span class=\"tj-heavy\">r</span>ah."
     ],
     "ar": [
       "إِذَا زُلْزِلَتِ ٱلْأَرْضُ زِلْزَالَهَا",
@@ -219,6 +392,16 @@ window.SURAHS = {
       "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًۭا يَرَهُۥ",
       "وَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍۢ شَرًّۭا يَرَهُۥ"
     ],
+    "arTj": [
+      "إِذَا زُلْزِلَتِ <span class=\"tj-silent\">ٱ</span>لْأَ<span class=\"tj-heavy\">رْ</span><span class=\"tj-heavy\">ضُ</span> زِلْزَالَهَا",
+      "وَأَ<span class=\"tj-heavy\">خْ</span><span class=\"tj-heavy\">رَ</span>جَتِ <span class=\"tj-silent\">ٱ</span>لْأَ<span class=\"tj-heavy\">رْ</span><span class=\"tj-heavy\">ضُ</span> أَثْ<span class=\"tj-heavy\">قَ</span>الَهَا",
+      "وَ<span class=\"tj-heavy\">قَ</span>الَ <span class=\"tj-silent\">ٱ</span>لْإِ<span class=\"tj-ghunnah\">نس</span>َـٰنُ مَا لَهَا",
+      "يَوْمَئِ<span class=\"tj-ghunnah\">ذٍ ت</span>ُحَدِّثُ أَ<span class=\"tj-heavy\">خْ</span>بَا<span class=\"tj-heavy\">رَ</span>هَا",
+      "بِأَ<span class=\"tj-ghunnah\">نّ</span>َ <span class=\"tj-heavy\">رَ</span>بَّكَ أَوْحَىٰ لَهَا",
+      "يَوْمَئِ<span class=\"tj-ghunnah\">ذٍ ي</span>َ<span class=\"tj-heavy\">صْ</span>دُ<span class=\"tj-heavy\">رُ</span> <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span><span class=\"tj-ghunnah\">نّ</span>َاسُ أَشْتَا<span class=\"tj-silent\">تًا ل</span>ِّيُ<span class=\"tj-heavy\">رَ</span>وْ<span class=\"tj-silent\">اْ</span> أَعْمَـٰلَهُمْ",
+      "فَم<span class=\"tj-ghunnah\">َن ي</span>َعْمَلْ مِثْ<span class=\"tj-heavy\">قَ</span>الَ ذَ<span class=\"tj-heavy\">رَّ</span>ةٍ <span class=\"tj-heavy\">خَ</span>يْ<span class=\"tj-ghunnah\">رًا ي</span>َ<span class=\"tj-heavy\">رَ</span>هُۥ",
+      "وَم<span class=\"tj-ghunnah\">َن ي</span>َعْمَلْ مِثْ<span class=\"tj-heavy\">قَ</span>الَ ذَ<span class=\"tj-heavy\">رَّ</span><span class=\"tj-ghunnah\">ةٍ ش</span>َ<span class=\"tj-heavy\">ر</span><span class=\"tj-ghunnah\">ًّا ي</span>َ<span class=\"tj-heavy\">رَ</span>هُۥ"
+    ],
     "sq": [
       "Kur të dridhet toka me dridhjen e saj të fuqishme,",
       "Dhe të nxjerrë toka atë që ka në mbrendinë e saj (barrën nga brenda),",
@@ -228,6 +411,16 @@ window.SURAHS = {
       "Atë ditë njerëzit shfaqen të ndarë në grupe që të shpërblehen për veprat e tyre.",
       "E kushe punoi ndonjë të mirë, që pëshon sa grimca, atë do ta gjejë.",
       "Dhe kush punoi ndonjë të keqe sa grimca, atë do ta gjejë."
+    ],
+    "audio": [
+      6139,
+      6140,
+      6141,
+      6142,
+      6143,
+      6144,
+      6145,
+      6146
     ]
   },
   "100": {
@@ -236,17 +429,30 @@ window.SURAHS = {
     "sqName": "Kuajt e shpejtë",
     "arabicName": "العاديات",
     "tr": [
-      "Wal-‘ādiyāti ḍabḥā.",
-      "Fal-mūriyāti qadḥā.",
-      "Fal-mughīrāti ṣubḥā.",
-      "Fa'atharna bihī naq‘ā.",
-      "Fawasaṭna bihī jam‘ā.",
-      "Innal-insāna lirabbihī lakanūd.",
-      "Wa innahū ‘alā dhālika lashahīd.",
-      "Wa innahū liḥubbil-khayri lashadīd.",
-      "Afalā ya‘lamu idhā bu‘thira mā fil-qubūr.",
-      "Wa ḥuṣṣila mā fiṣ-ṣudūr.",
-      "Inna rabbahum bihim yawma'idhin lakhabīr."
+      "Uel-‘ādijāti ḍabḥā.",
+      "Fel-mūrijāti kadḥā.",
+      "Fel-mughīrāti ṣubḥā.",
+      "Fe'etherne bihī nek‘ā.",
+      "Feuesaṭne bihī xhem‘ā.",
+      "Innel-insāne lirabbihī lekenūd.",
+      "Ue innehū ‘alā dhālike leshehīd.",
+      "Ue innehū liḥubbil-khajri leshedīd.",
+      "Efelā je‘lemu idhā bu‘thira mā fil-kubūr.",
+      "Ue ḥuṣṣile mā fiṣ-ṣudūr.",
+      "Inne rabbehum bihim jeume'idhil-lekhabīr."
+    ],
+    "trTj": [
+      "Uel-‘ādijāti <span class=\"tj-heavy\">ḍ</span>a<span class=\"tj-qalqalah\">b</span>ḥā.",
+      "Fel-mūrijāti <span class=\"tj-heavy\">k</span>a<span class=\"tj-qalqalah\">d</span>ḥā.",
+      "Fel-mu<span class=\"tj-heavy\">gh</span>ī<span class=\"tj-heavy\">r</span>āti <span class=\"tj-heavy\">ṣ</span>u<span class=\"tj-qalqalah\">b</span>ḥā.",
+      "Fe'etherne bihī ne<span class=\"tj-qalqalah\">k</span>‘ā.",
+      "Feuesa<span class=\"tj-heavy\">ṭ</span>ne bihī xhem‘ā.",
+      "I<span class=\"tj-ghunnah\">nn</span>el-i<span class=\"tj-ghunnah\">ns</span>āne li<span class=\"tj-heavy\">r</span>abbihī lekenū<span class=\"tj-qalqalah\">d</span>.",
+      "Ue i<span class=\"tj-ghunnah\">nn</span>ehū ‘alā dhālike leshehī<span class=\"tj-qalqalah\">d</span>.",
+      "Ue i<span class=\"tj-ghunnah\">nn</span>ehū liḥubbil-<span class=\"tj-heavy\">kh</span>ajri leshedī<span class=\"tj-qalqalah\">d</span>.",
+      "Efelā je‘lemu idhā bu‘thi<span class=\"tj-heavy\">r</span>a mā fil-<span class=\"tj-heavy\">k</span>ubūr.",
+      "Ue ḥu<span class=\"tj-heavy\">ṣṣ</span>ile mā fi<span class=\"tj-heavy\">ṣ</span>-<span class=\"tj-heavy\">ṣ</span>udūr.",
+      "I<span class=\"tj-ghunnah\">nn</span>e <span class=\"tj-heavy\">r</span>abbeh<span class=\"tj-ghunnah\">um b</span>ihim jeume'idhi<span class=\"tj-silent\">l</span>-le<span class=\"tj-heavy\">kh</span>abīr."
     ],
     "ar": [
       "وَٱلْعَٰدِيَٰتِ ضَبْحًۭا",
@@ -261,6 +467,19 @@ window.SURAHS = {
       "وَحُصِّلَ مَا فِى ٱلصُّدُورِ",
       "إِنَّ رَبَّهُم بِهِمْ يَوْمَئِذٍۢ لَّخَبِيرٌۢ"
     ],
+    "arTj": [
+      "وَ<span class=\"tj-silent\">ٱ</span>لْعَـٰدِيَـٰتِ <span class=\"tj-heavy\">ضَ</span><span class=\"tj-qalqalah\">بْ</span>حًا",
+      "فَ<span class=\"tj-silent\">ٱ</span>لْمُورِيَـٰتِ <span class=\"tj-heavy\">قَ</span><span class=\"tj-qalqalah\">دْ</span>حًا",
+      "فَ<span class=\"tj-silent\">ٱ</span>لْمُ<span class=\"tj-heavy\">غِ</span>يرَٲتِ <span class=\"tj-heavy\">صُ</span><span class=\"tj-qalqalah\">بْ</span>حًا",
+      "فَأَثَ<span class=\"tj-heavy\">رْ</span>نَ بِهِۦ نَ<span class=\"tj-qalqalah\">قْ</span>عًا",
+      "فَوَسَ<span class=\"tj-qalqalah\">طْ</span>نَ بِهِۦ جَمْعًا",
+      "إِ<span class=\"tj-ghunnah\">نّ</span>َ <span class=\"tj-silent\">ٱ</span>لْإِ<span class=\"tj-ghunnah\">نس</span>َـٰنَ لِ<span class=\"tj-heavy\">رَ</span>بِّهِۦ لَكَنُو<span class=\"tj-qalqalah\">د</span>ٌ",
+      "وَإِ<span class=\"tj-ghunnah\">نّ</span>َهُۥ عَلَىٰ ذَٲلِكَ لَشَهِي<span class=\"tj-qalqalah\">د</span>ٌ",
+      "وَإِ<span class=\"tj-ghunnah\">نّ</span>َهُۥ لِحُبِّ <span class=\"tj-silent\">ٱ</span>لْ<span class=\"tj-heavy\">خَ</span>يْرِ لَشَدِي<span class=\"tj-qalqalah\">د</span>ٌ",
+      "۞ أَفَلَا يَعْلَمُ إِذَا بُعْثِ<span class=\"tj-heavy\">رَ</span> مَا فِى <span class=\"tj-silent\">ٱ</span>لْ<span class=\"tj-heavy\">قُ</span>بُورِ",
+      "وَحُ<span class=\"tj-heavy\">صِّ</span>لَ مَا فِى <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span><span class=\"tj-heavy\">صُّ</span>دُورِ",
+      "إِ<span class=\"tj-ghunnah\">نّ</span>َ <span class=\"tj-heavy\">رَ</span>بَّه<span class=\"tj-ghunnah\">ُم ب</span>ِهِمْ يَوْمَئِ<span class=\"tj-silent\">ذٍ ل</span>َّ<span class=\"tj-heavy\">خَ</span>بِي<span class=\"tj-heavy\">رُۢ</span>"
+    ],
     "sq": [
       "Pasha vrapuesit e shpejtë (kuajt) që hingëllojnë!",
       "E që me thundrat e tyre nxjerrin xixëllima zjarri nga gurët,",
@@ -273,6 +492,19 @@ window.SURAHS = {
       "A nuk e di ai se kur të nxirret çka ëstë në varreza?",
       "Dhe të tubohet (të dalë në shesh) ajo që ishte në gjoksa.",
       "E atë ditë, pa dyshim Zoti i tyre është i njohur për punën e tyre."
+    ],
+    "audio": [
+      6147,
+      6148,
+      6149,
+      6150,
+      6151,
+      6152,
+      6153,
+      6154,
+      6155,
+      6156,
+      6157
     ]
   },
   "101": {
@@ -281,17 +513,30 @@ window.SURAHS = {
     "sqName": "Goditja",
     "arabicName": "القارعة",
     "tr": [
-      "Al-qāri‘ah.",
-      "Mal-qāri‘ah.",
-      "Wa mā adrāka mal-qāri‘ah.",
-      "Yawma yakūnun-nāsu kal-farāshil-mabthūth.",
-      "Wa takūnul-jibālu kal-‘ihnil-manfūsh.",
-      "Fa'ammā man thaqulat mawāzīnuh.",
-      "Fahuwa fī ‘īshatin rāḍiyah.",
-      "Wa ammā man khaffat mawāzīnuh.",
-      "Fa'ummuhū hāwiyah.",
-      "Wa mā adrāka mā hiyah.",
-      "Nārun ḥāmiyah."
+      "El-kāri‘ah.",
+      "Mel-kāri‘ah.",
+      "Ue mā edrāke mel-kāri‘ah.",
+      "Jeume jekūnun-nāsu kel-ferāshil-mebthūth.",
+      "Ue tekūnul-xhibālu kel-‘ihnil-menfūsh.",
+      "Fe'emmā men thekulet meuāzīnuh.",
+      "Fehue fī ‘īshet-rrāḍijah.",
+      "Ue emmā men khaffet meuāzīnuh.",
+      "Fe'ummuhū hāuijah.",
+      "Ue mā edrāke mā hijeh.",
+      "Nārun ḥāmijah."
+    ],
+    "trTj": [
+      "El-<span class=\"tj-heavy\">k</span>āri‘ah.",
+      "Mel-<span class=\"tj-heavy\">k</span>āri‘ah.",
+      "Ue m<span class=\"tj-madd\">ā</span> e<span class=\"tj-qalqalah\">d</span><span class=\"tj-heavy\">r</span>āke mel-<span class=\"tj-heavy\">k</span>āri‘ah.",
+      "Jeume jekūnu<span class=\"tj-ghunnah\">n-n</span>āsu kel-fe<span class=\"tj-heavy\">r</span>āshil-me<span class=\"tj-qalqalah\">b</span>thūth.",
+      "Ue tekūnul-xhibālu kel-‘ihnil-me<span class=\"tj-ghunnah\">nf</span>ūsh.",
+      "Fe'e<span class=\"tj-ghunnah\">mm</span>ā me<span class=\"tj-ghunnah\">n th</span>e<span class=\"tj-heavy\">k</span>ulet meuāzīnuh.",
+      "Fehue fī ‘īshe<span class=\"tj-silent\">t-r</span><span class=\"tj-heavy\">r</span>ā<span class=\"tj-heavy\">ḍ</span>ijah.",
+      "Ue e<span class=\"tj-ghunnah\">mm</span>ā men <span class=\"tj-heavy\">kh</span>affet meuāzīnuh.",
+      "Fe'u<span class=\"tj-ghunnah\">mm</span>uhū hāuijah.",
+      "Ue m<span class=\"tj-madd\">ā</span> e<span class=\"tj-qalqalah\">d</span><span class=\"tj-heavy\">r</span>āke mā hijeh.",
+      "Nā<span class=\"tj-heavy\">r</span>un ḥāmijah."
     ],
     "ar": [
       "ٱلْقَارِعَةُ",
@@ -306,6 +551,19 @@ window.SURAHS = {
       "وَمَآ أَدْرَىٰكَ مَا هِيَهْ",
       "نَارٌ حَامِيَةٌۢ"
     ],
+    "arTj": [
+      "ٱلْ<span class=\"tj-heavy\">قَ</span>ارِعَةُ",
+      "مَا <span class=\"tj-silent\">ٱ</span>لْ<span class=\"tj-heavy\">قَ</span>ارِعَةُ",
+      "وَم<span class=\"tj-madd\">َآ</span> أَ<span class=\"tj-qalqalah\">دْ</span><span class=\"tj-heavy\">رَ</span>ٮٰكَ مَا <span class=\"tj-silent\">ٱ</span>لْ<span class=\"tj-heavy\">قَ</span>ارِعَةُ",
+      "يَوْمَ يَكُونُ <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span><span class=\"tj-ghunnah\">نّ</span>َاسُ كَ<span class=\"tj-silent\">ٱ</span>لْفَ<span class=\"tj-heavy\">رَ</span>اشِ <span class=\"tj-silent\">ٱ</span>لْمَ<span class=\"tj-qalqalah\">بْ</span>ثُوثِ",
+      "وَتَكُونُ <span class=\"tj-silent\">ٱ</span>لْجِبَالُ كَ<span class=\"tj-silent\">ٱ</span>لْعِهْنِ <span class=\"tj-silent\">ٱ</span>لْمَ<span class=\"tj-ghunnah\">نف</span>ُوشِ",
+      "فَأَ<span class=\"tj-ghunnah\">مّ</span>َا مَ<span class=\"tj-ghunnah\">ن ث</span>َ<span class=\"tj-heavy\">قُ</span>لَتْ مَوَٲزِينُهُۥ",
+      "فَهُوَ فِى عِيشَ<span class=\"tj-silent\">ةٍ ر</span>َّا<span class=\"tj-heavy\">ضِ</span>يَةٍ",
+      "وَأَ<span class=\"tj-ghunnah\">مّ</span>َا مَنْ <span class=\"tj-heavy\">خَ</span>فَّتْ مَوَٲزِينُهُۥ",
+      "فَأُ<span class=\"tj-ghunnah\">مّ</span>ُهُۥ هَاوِيَةٌ",
+      "وَم<span class=\"tj-madd\">َآ</span> أَ<span class=\"tj-qalqalah\">دْ</span><span class=\"tj-heavy\">رَ</span>ٮٰكَ مَا هِيَهْ",
+      "نَا<span class=\"tj-heavy\">رٌ</span> حَامِيَةُۢ"
+    ],
     "sq": [
       "Krisma e kijametit.",
       "Ç'ka është krisma?",
@@ -318,6 +576,19 @@ window.SURAHS = {
       "Vendi i tij do të jetë në Havije.",
       "E ç’është ajo që të njoftoi ç’është ai (Havije)?",
       "Është zjarri me nxehtësi shumë të lartë."
+    ],
+    "audio": [
+      6158,
+      6159,
+      6160,
+      6161,
+      6162,
+      6163,
+      6164,
+      6165,
+      6166,
+      6167,
+      6168
     ]
   },
   "102": {
@@ -326,14 +597,24 @@ window.SURAHS = {
     "sqName": "Shumimi",
     "arabicName": "التكاثر",
     "tr": [
-      "Alhākumut-takāthur.",
-      "Ḥattā zurtumul-maqābir.",
-      "Kallā sawfa ta‘lamūn.",
-      "Thumma kallā sawfa ta‘lamūn.",
-      "Kallā law ta‘lamūna ‘ilmal-yaqīn.",
-      "Latarawunnal-jaḥīm.",
-      "Thumma latarawunnahā ‘aynal-yaqīn.",
-      "Thumma latus'alunna yawma'idhin ‘anin-na‘īm."
+      "Elhākumut-tekāthur.",
+      "Ḥattā zurtumul-mekābir.",
+      "Kellā seufe te‘lemūn.",
+      "Thumme kellā seufe te‘lemūn.",
+      "Kellā leu te‘lemūne ‘ilmel-jekīn.",
+      "Leterauunnel-xheḥīm.",
+      "Thumme leterauunnehā ‘ajnel-jekīn.",
+      "Thumme letus'elunne jeume'idhin ‘anin-ne‘īm."
+    ],
+    "trTj": [
+      "Elhākumut-tekāthur.",
+      "Ḥattā zu<span class=\"tj-heavy\">r</span>tumul-me<span class=\"tj-heavy\">k</span>ābir.",
+      "Kellā seufe te‘lemūn.",
+      "Thu<span class=\"tj-ghunnah\">mm</span>e kellā seufe te‘lemūn.",
+      "Kellā leu te‘lemūne ‘ilmel-je<span class=\"tj-heavy\">k</span>īn.",
+      "Lete<span class=\"tj-heavy\">r</span>auu<span class=\"tj-ghunnah\">nn</span>el-xheḥīm.",
+      "Thu<span class=\"tj-ghunnah\">mm</span>e lete<span class=\"tj-heavy\">r</span>auu<span class=\"tj-ghunnah\">nn</span>ehā ‘ajnel-je<span class=\"tj-heavy\">k</span>īn.",
+      "Thu<span class=\"tj-ghunnah\">mm</span>e letus'elu<span class=\"tj-ghunnah\">nn</span>e jeume'idhin ‘anin-ne‘īm."
     ],
     "ar": [
       "أَلْهَىٰكُمُ ٱلتَّكَاثُرُ",
@@ -345,6 +626,16 @@ window.SURAHS = {
       "ثُمَّ لَتَرَوُنَّهَا عَيْنَ ٱلْيَقِينِ",
       "ثُمَّ لَتُسْـَٔلُنَّ يَوْمَئِذٍ عَنِ ٱلنَّعِيمِ"
     ],
+    "arTj": [
+      "أَلْهَـٰكُمُ <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span>تَّكَاثُ<span class=\"tj-heavy\">رُ</span>",
+      "حَتَّىٰ زُ<span class=\"tj-heavy\">رْ</span>تُمُ <span class=\"tj-silent\">ٱ</span>لْمَ<span class=\"tj-heavy\">قَ</span>ابِ<span class=\"tj-heavy\">رَ</span>",
+      "كَلَّا سَوْفَ تَعْلَمُونَ",
+      "ثُ<span class=\"tj-ghunnah\">مّ</span>َ كَلَّا سَوْفَ تَعْلَمُونَ",
+      "كَلَّا لَوْ تَعْلَمُونَ عِلْمَ <span class=\"tj-silent\">ٱ</span>لْيَ<span class=\"tj-heavy\">ق</span>ِينِ",
+      "لَتَ<span class=\"tj-heavy\">رَ</span>وُ<span class=\"tj-ghunnah\">نّ</span>َ <span class=\"tj-silent\">ٱ</span>لْجَحِيمَ",
+      "ثُ<span class=\"tj-ghunnah\">مّ</span>َ لَتَ<span class=\"tj-heavy\">رَ</span>وُ<span class=\"tj-ghunnah\">نّ</span>َهَا عَيْنَ <span class=\"tj-silent\">ٱ</span>لْيَ<span class=\"tj-heavy\">ق</span>ِينِ",
+      "ثُ<span class=\"tj-ghunnah\">مّ</span>َ لَتُسْــَٔلُ<span class=\"tj-ghunnah\">نّ</span>َ يَوْمَئِذٍ عَنِ <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span><span class=\"tj-ghunnah\">نّ</span>َعِيمِ"
+    ],
     "sq": [
       "Juve u preokupoi përpjekja për shumimin (e pasurirë, të fëmijve, të pozitës)!",
       "Derisa të mos vizitoni varrezat (të bëheni banues të tyre - të vdisni).",
@@ -354,6 +645,16 @@ window.SURAHS = {
       "Ju pa tjetër do ta shihni Xhehennemin.",
       "Madje atë do ta shihni të bindur plotësisht.",
       "Pastaj në atë ditë do të pyeteni për të mirat (e dynjas)."
+    ],
+    "audio": [
+      6169,
+      6170,
+      6171,
+      6172,
+      6173,
+      6174,
+      6175,
+      6176
     ]
   },
   "103": {
@@ -362,19 +663,34 @@ window.SURAHS = {
     "sqName": "Koha",
     "arabicName": "العصر",
     "tr": [
-      "Wal-‘aṣr.",
-      "Innal-insāna lafī khusr.",
-      "Illal-ladhīna āmanū wa ‘amiluṣ-ṣāliḥāti wa tawāṣaw bil-ḥaqqi wa tawāṣaw biṣ-ṣabr."
+      "Uel-‘aṣr.",
+      "Innel-insāne lefī khusr.",
+      "Illel-ledhīne āmenū ue ‘amiluṣ-ṣāliḥāti ue teuāṣau bil-ḥakki ue teuāṣau biṣ-ṣabr."
+    ],
+    "trTj": [
+      "Uel-‘a<span class=\"tj-heavy\">ṣ</span><span class=\"tj-heavy\">r</span>.",
+      "I<span class=\"tj-ghunnah\">nn</span>el-i<span class=\"tj-ghunnah\">ns</span>āne lefī <span class=\"tj-heavy\">kh</span>usr.",
+      "Illel-ledhīne āmenū ue ‘amilu<span class=\"tj-heavy\">ṣ</span>-<span class=\"tj-heavy\">ṣ</span>āliḥāti ue teuā<span class=\"tj-heavy\">ṣ</span>au bil-ḥa<span class=\"tj-heavy\">kk</span>i ue teuā<span class=\"tj-heavy\">ṣ</span>au bi<span class=\"tj-heavy\">ṣ</span>-<span class=\"tj-heavy\">ṣ</span>a<span class=\"tj-qalqalah\">b</span><span class=\"tj-heavy\">r</span>."
     ],
     "ar": [
       "وَٱلْعَصْرِ",
       "إِنَّ ٱلْإِنسَٰنَ لَفِى خُسْرٍ",
       "إِلَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ وَتَوَاصَوْا۟ بِٱلْحَقِّ وَتَوَاصَوْا۟ بِٱلصَّبْرِ"
     ],
+    "arTj": [
+      "وَ<span class=\"tj-silent\">ٱ</span>لْعَ<span class=\"tj-heavy\">صْ</span>رِ",
+      "إِ<span class=\"tj-ghunnah\">نّ</span>َ <span class=\"tj-silent\">ٱ</span>لْإِ<span class=\"tj-ghunnah\">نس</span>َـٰنَ لَفِى <span class=\"tj-heavy\">خُ</span>سْرٍ",
+      "إِلَّا <span class=\"tj-silent\">ٱ</span>لَّذِينَ ءَامَنُو<span class=\"tj-silent\">اْ</span> وَعَمِلُو<span class=\"tj-silent\">اْ</span> <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span><span class=\"tj-heavy\">صَّ</span>ـٰلِحَـٰتِ وَتَوَا<span class=\"tj-heavy\">صَ</span>وْ<span class=\"tj-silent\">اْ</span> بِ<span class=\"tj-silent\">ٱ</span>لْحَ<span class=\"tj-heavy\">قِّ</span> وَتَوَا<span class=\"tj-heavy\">صَ</span>وْ<span class=\"tj-silent\">اْ</span> بِ<span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span><span class=\"tj-heavy\">صَّ</span><span class=\"tj-qalqalah\">بْ</span>رِ"
+    ],
     "sq": [
       "Pasha kohën!",
       "Nuk ka dyshim njeriu është në një humbje të sigurt.",
       "Me përjashtim të atyre që besuan, që bënë vepra të mira, që porositën njëri-tjetrin t’i përmbahen të vërtetës dhe që këshilluan njëri-tjetrin të jenë të durueshëm."
+    ],
+    "audio": [
+      6177,
+      6178,
+      6179
     ]
   },
   "104": {
@@ -383,15 +699,26 @@ window.SURAHS = {
     "sqName": "Përqeshësi",
     "arabicName": "الهمزة",
     "tr": [
-      "Waylun likulli humazatin lumazah.",
-      "Al-ladhī jama‘a mālan wa ‘addadah.",
-      "Yaḥsabu anna mālahū akhladah.",
-      "Kallā layunbadhanna fil-ḥuṭamah.",
-      "Wa mā adrāka mal-ḥuṭamah.",
-      "Nārullāhil-mūqadah.",
-      "Allatī taṭṭali‘u ‘alal-af'idah.",
-      "Innahā ‘alayhim mu'ṣadah.",
-      "Fī ‘amadim mumaddadah."
+      "Uejlul-likulli humezetil-lumezeh.",
+      "El-ledhī xheme‘a māleu-ue ‘addedeh.",
+      "Jeḥsebu enne mālehū ekhledeh.",
+      "Kellā lejumbedhenne fil-ḥuṭamah.",
+      "Ue mā edrāke mel-ḥuṭamah.",
+      "Nārullāhil-mūkadah.",
+      "Elletī teṭṭali‘u ‘alel-ef'ideh.",
+      "Innehā ‘alejhim mu'ṣadah.",
+      "Fī ‘amedim mumeddedeh."
+    ],
+    "trTj": [
+      "Uejlu<span class=\"tj-silent\">l</span>-likulli humezeti<span class=\"tj-silent\">l</span>-lumezeh.",
+      "El-ledhī xheme‘a māle<span class=\"tj-ghunnah\">u-ue</span> ‘addedeh.",
+      "Jeḥsebu e<span class=\"tj-ghunnah\">nn</span>e mālehū e<span class=\"tj-heavy\">kh</span>ledeh.",
+      "Kellā leju<span class=\"tj-ghunnah\">mb</span>edhe<span class=\"tj-ghunnah\">nn</span>e fil-ḥu<span class=\"tj-heavy\">ṭ</span>amah.",
+      "Ue m<span class=\"tj-madd\">ā</span> e<span class=\"tj-qalqalah\">d</span><span class=\"tj-heavy\">r</span>āke mel-ḥu<span class=\"tj-heavy\">ṭ</span>amah.",
+      "Nā<span class=\"tj-heavy\">r</span>u<span class=\"tj-heavy\">ll</span>āhil-mū<span class=\"tj-heavy\">k</span>adah.",
+      "Elletī te<span class=\"tj-heavy\">ṭṭ</span>ali‘u ‘alel-ef'ideh.",
+      "I<span class=\"tj-ghunnah\">nn</span>ehā ‘alejhi<span class=\"tj-ghunnah\">m m</span>u'<span class=\"tj-heavy\">ṣ</span>adah.",
+      "Fī ‘amedi<span class=\"tj-ghunnah\">m m</span>umeddedeh."
     ],
     "ar": [
       "وَيْلٌۭ لِّكُلِّ هُمَزَةٍۢ لُّمَزَةٍ",
@@ -404,6 +731,17 @@ window.SURAHS = {
       "إِنَّهَا عَلَيْهِم مُّؤْصَدَةٌۭ",
       "فِى عَمَدٍۢ مُّمَدَّدَةٍۭ"
     ],
+    "arTj": [
+      "وَيْ<span class=\"tj-silent\">لٌ ل</span>ِّكُلِّ هُمَزَ<span class=\"tj-silent\">ةٍ ل</span>ُّمَزَةٍ",
+      "ٱلَّذِى جَمَعَ مَال<span class=\"tj-ghunnah\">اً و</span>َعَدَّدَهُۥ",
+      "يَحْسَبُ أَ<span class=\"tj-ghunnah\">نّ</span>َ مَالَهُ<span class=\"tj-madd\">ۥٓ</span> أَ<span class=\"tj-heavy\">خْ</span>لَدَهُۥ",
+      "كَلَّا‌ۖ لَيُ<span class=\"tj-ghunnah\">نۢب</span>َذَ<span class=\"tj-ghunnah\">نّ</span>َ فِى <span class=\"tj-silent\">ٱ</span>لْحُ<span class=\"tj-heavy\">طَ</span>مَةِ",
+      "وَم<span class=\"tj-madd\">َآ</span> أَ<span class=\"tj-qalqalah\">دْ</span><span class=\"tj-heavy\">رَ</span>ٮٰكَ مَا <span class=\"tj-silent\">ٱ</span>لْحُ<span class=\"tj-heavy\">طَ</span>مَةُ",
+      "نَا<span class=\"tj-heavy\">رُ</span> <span class=\"tj-silent\">ٱ</span><span class=\"tj-heavy\">للَّ</span>هِ <span class=\"tj-silent\">ٱ</span>لْمُو<span class=\"tj-heavy\">قَ</span>دَةُ",
+      "ٱلَّتِى تَ<span class=\"tj-heavy\">طَّ</span>لِعُ عَلَى <span class=\"tj-silent\">ٱ</span>لْأَفْــِٔدَةِ",
+      "إِ<span class=\"tj-ghunnah\">نّ</span>َهَا عَلَيْه<span class=\"tj-ghunnah\">ِم م</span>ُّؤْ<span class=\"tj-heavy\">صَ</span>دَةٌ",
+      "فِى عَمَ<span class=\"tj-ghunnah\">دٍ م</span>ُّمَدَّدَةِۭ"
+    ],
     "sq": [
       "Mjerë për secilin që e ofendon e përqesh (njerëzit),",
       "Që ka tubuar pasuri dhe që atë e ruan të mos i pakësohet.",
@@ -414,6 +752,17 @@ window.SURAHS = {
       "Që depërton deri në loçkë të zemrës.",
       "Ai i mbyll ata, ua zë frymën.",
       "Ata janë të lidhur në pranga"
+    ],
+    "audio": [
+      6180,
+      6181,
+      6182,
+      6183,
+      6184,
+      6185,
+      6186,
+      6187,
+      6188
     ]
   },
   "105": {
@@ -422,11 +771,18 @@ window.SURAHS = {
     "sqName": "Elefanti",
     "arabicName": "الفيل",
     "tr": [
-      "Alam tara kayfa fa‘ala rabbuka bi'aṣḥābil-fīl.",
-      "Alam yaj‘al kaydahum fī taḍlīl.",
-      "Wa arsala ‘alayhim ṭayran abābīl.",
-      "Tarmīhim biḥijāratin min sijjīl.",
-      "Faja‘alahum ka‘aṣfin ma'kūl."
+      "Elem tera kejfe fe‘ale rabbuke bi'eṣḥābil-fīl.",
+      "Elem jexh‘al kejdehum fī teḍlīl.",
+      "Ue ersele ‘alejhim ṭajran ebābīl.",
+      "Termīhim biḥixhāratim min sixhxhīl.",
+      "Fexhe‘alehum ke‘aṣfim me'kūl."
+    ],
+    "trTj": [
+      "Elem te<span class=\"tj-heavy\">r</span>a kejfe fe‘ale <span class=\"tj-heavy\">r</span>abbuke bi'e<span class=\"tj-heavy\">ṣ</span>ḥābil-fīl.",
+      "Elem jexh‘al kejdehum fī te<span class=\"tj-heavy\">ḍ</span>līl.",
+      "Ue e<span class=\"tj-heavy\">r</span>sele ‘alejhim <span class=\"tj-heavy\">ṭ</span>aj<span class=\"tj-heavy\">r</span>an ebābīl.",
+      "Te<span class=\"tj-heavy\">r</span>mīhi<span class=\"tj-ghunnah\">m b</span>iḥixhā<span class=\"tj-heavy\">r</span>ati<span class=\"tj-ghunnah\">m m</span>i<span class=\"tj-ghunnah\">n s</span>ixhxhīl.",
+      "Fexhe‘alehum ke‘a<span class=\"tj-heavy\">ṣ</span>fi<span class=\"tj-ghunnah\">m m</span>e'kūl."
     ],
     "ar": [
       "أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِأَصْحَٰبِ ٱلْفِيلِ",
@@ -435,12 +791,26 @@ window.SURAHS = {
       "تَرْمِيهِم بِحِجَارَةٍۢ مِّن سِجِّيلٍۢ",
       "فَجَعَلَهُمْ كَعَصْفٍۢ مَّأْكُولٍۭ"
     ],
+    "arTj": [
+      "أَلَمْ تَ<span class=\"tj-heavy\">رَ</span> كَيْفَ فَعَلَ <span class=\"tj-heavy\">رَ</span>بُّكَ بِأَ<span class=\"tj-heavy\">صْ</span>حَـٰبِ <span class=\"tj-silent\">ٱ</span>لْفِيلِ",
+      "أَلَمْ يَ<span class=\"tj-qalqalah\">جْ</span>عَلْ كَيْدَهُمْ فِى تَ<span class=\"tj-heavy\">ضْ</span>لِيلٍ",
+      "وَأَ<span class=\"tj-heavy\">رْ</span>سَلَ عَلَيْهِمْ <span class=\"tj-heavy\">طَ</span>يْ<span class=\"tj-heavy\">رً</span>ا أَبَابِيلَ",
+      "تَ<span class=\"tj-heavy\">رْ</span>مِيه<span class=\"tj-ghunnah\">ِم ب</span>ِحِجَا<span class=\"tj-heavy\">رَ</span><span class=\"tj-ghunnah\">ةٍ م</span>ِّ<span class=\"tj-ghunnah\">ن س</span>ِجِّيلٍ",
+      "فَجَعَلَهُمْ كَعَ<span class=\"tj-heavy\">صْ</span><span class=\"tj-ghunnah\">فٍ م</span>َّأْكُولِۭ"
+    ],
     "sq": [
       "A nuk e ke parë se ç’bëri Zoti yt me poseduesi e elefantit?",
       "A nuk ua bëri përpjekjen e tyre të dështuar?",
       "Dhe Ai kundër tyre lëshoi shpendë që vinin tufë-tufë!",
       "Dhe i gjuanin ata me gurë nga balta e gurëzuar!",
       "Dhe ata i bëri si gjeth i grimcuar (i përtypur)!"
+    ],
+    "audio": [
+      6189,
+      6190,
+      6191,
+      6192,
+      6193
     ]
   },
   "106": {
@@ -449,10 +819,16 @@ window.SURAHS = {
     "sqName": "Kurejshët",
     "arabicName": "قريش",
     "tr": [
-      "Li'īlāfi quraysh.",
-      "Īlāfihim riḥlatash-shitā'i waṣ-ṣayf.",
-      "Falya‘budū rabba hādhal-bayt.",
-      "Al-ladhī aṭ‘amahum min jū‘in wa āmanahum min khawf."
+      "Li'īlāfi kurajsh.",
+      "Īlāfihim riḥletesh-shitā'i ueṣ-ṣajf.",
+      "Felje‘budū rabbe hādhel-bejt.",
+      "El-ledhī eṭ‘amehum min xhū‘iu-ue āmenehum min khauf."
+    ],
+    "trTj": [
+      "Li'īlāfi <span class=\"tj-heavy\">k</span>u<span class=\"tj-heavy\">r</span>ajsh.",
+      "Īlāfihim riḥletesh-shit<span class=\"tj-madd\">ā</span>'i ue<span class=\"tj-heavy\">ṣ</span>-<span class=\"tj-heavy\">ṣ</span>ajf.",
+      "Felje‘budū <span class=\"tj-heavy\">r</span>abbe hādhel-bejt.",
+      "El-ledhī e<span class=\"tj-qalqalah\">ṭ</span>‘ameh<span class=\"tj-ghunnah\">um m</span>i<span class=\"tj-ghunnah\">n xh</span>ū‘i<span class=\"tj-ghunnah\">u-ue</span> āmeneh<span class=\"tj-ghunnah\">um m</span>in <span class=\"tj-heavy\">kh</span>auf."
     ],
     "ar": [
       "لِإِيلَٰفِ قُرَيْشٍ",
@@ -460,11 +836,23 @@ window.SURAHS = {
       "فَلْيَعْبُدُوا۟ رَبَّ هَٰذَا ٱلْبَيْتِ",
       "ٱلَّذِىٓ أَطْعَمَهُم مِّن جُوعٍۢ وَءَامَنَهُم مِّنْ خَوْفٍۭ"
     ],
+    "arTj": [
+      "لِإِيلَـٰفِ <span class=\"tj-heavy\">قُ</span><span class=\"tj-heavy\">ر</span>َيْشٍ",
+      "إِۦلَـٰفِهِمْ رِحْلَةَ <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span>شِّت<span class=\"tj-madd\">َا</span>ٓءِ وَ<span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span><span class=\"tj-heavy\">صّ</span>َيْفِ",
+      "فَلْيَعْبُدُو<span class=\"tj-silent\">اْ</span> <span class=\"tj-heavy\">رَ</span>بَّ هَـٰذَا <span class=\"tj-silent\">ٱ</span>لْبَيْتِ",
+      "ٱلَّذ<span class=\"tj-madd\">ِىٓ</span> أَ<span class=\"tj-qalqalah\">طْ</span>عَمَه<span class=\"tj-ghunnah\">ُم م</span>ِّ<span class=\"tj-ghunnah\">ن ج</span>ُو<span class=\"tj-ghunnah\">عٍ و</span>َءَامَنَه<span class=\"tj-ghunnah\">ُم م</span>ِّنْ <span class=\"tj-heavy\">خ</span>َوْفِۭ"
+    ],
     "sq": [
       "Për hirë të garantimit që e gëzojnë kurejshitët!",
       "Garantimin e udhëtimit të tyre të lirë dimërit dhe verës!",
       "Pra, le ta adhurojnë Zotin e kësaj shtëpie,",
       "I cili i ushqeu pas urisë dhe i siguroi prej çdo frike!"
+    ],
+    "audio": [
+      6194,
+      6195,
+      6196,
+      6197
     ]
   },
   "107": {
@@ -473,13 +861,22 @@ window.SURAHS = {
     "sqName": "Ndihma",
     "arabicName": "الماعون",
     "tr": [
-      "Ara'aytal-ladhī yukadhdhibu bid-dīn.",
-      "Fadhālikal-ladhī yadu‘‘ul-yatīm.",
-      "Wa lā yaḥuḍḍu ‘alā ṭa‘āmil-miskīn.",
-      "Fawaylun lil-muṣallīn.",
-      "Al-ladhīna hum ‘an ṣalātihim sāhūn.",
-      "Al-ladhīna hum yurā'ūn.",
-      "Wa yamna‘ūnal-mā‘ūn."
+      "Era'ejtel-ledhī jukedhdhibu bid-dīn.",
+      "Fedhālikel-ledhī jedu‘‘ul-jetīm.",
+      "Ue lā jeḥuḍḍu ‘alā ṭa‘āmil-miskīn.",
+      "Feuejlul-lil-muṣallīn.",
+      "El-ledhīne hum ‘an ṣalātihim sāhūn.",
+      "El-ledhīne hum jurā'ūn.",
+      "Ue jemne‘ūnel-mā‘ūn."
+    ],
+    "trTj": [
+      "E<span class=\"tj-heavy\">r</span>a'ejtel-ledhī jukedhdhibu bid-dīn.",
+      "Fedhālikel-ledhī jedu‘‘ul-jetīm.",
+      "Ue lā jeḥu<span class=\"tj-heavy\">ḍḍ</span>u ‘alā <span class=\"tj-heavy\">ṭ</span>a‘āmil-miskīn.",
+      "Feuejlu<span class=\"tj-silent\">l</span>-lil-mu<span class=\"tj-heavy\">ṣ</span>allīn.",
+      "El-ledhīne hum ‘a<span class=\"tj-ghunnah\">n</span> <span class=\"tj-heavy\">ṣ</span>alātihim sāhūn.",
+      "El-ledhīne hum ju<span class=\"tj-heavy\">r</span><span class=\"tj-madd\">ā</span>'ūn.",
+      "Ue jemne‘ūnel-mā‘ūn."
     ],
     "ar": [
       "أَرَءَيْتَ ٱلَّذِى يُكَذِّبُ بِٱلدِّينِ",
@@ -490,6 +887,15 @@ window.SURAHS = {
       "ٱلَّذِينَ هُمْ يُرَآءُونَ",
       "وَيَمْنَعُونَ ٱلْمَاعُونَ"
     ],
+    "arTj": [
+      "أَ<span class=\"tj-heavy\">رَ</span>ءَيْتَ <span class=\"tj-silent\">ٱ</span>لَّذِى يُكَذِّبُ بِ<span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span>دِّينِ",
+      "فَذَٲلِكَ <span class=\"tj-silent\">ٱ</span>لَّذِى يَدُعُّ <span class=\"tj-silent\">ٱ</span>لْيَتِيمَ",
+      "وَلَا يَحُ<span class=\"tj-heavy\">ضُّ</span> عَلَىٰ <span class=\"tj-heavy\">طَ</span>عَامِ <span class=\"tj-silent\">ٱ</span>لْمِسْكِينِ",
+      "فَوَيْ<span class=\"tj-silent\">لٌ ل</span>ِّلْمُ<span class=\"tj-heavy\">صَ</span>لِّينَ",
+      "ٱلَّذِينَ هُمْ عَ<span class=\"tj-ghunnah\">ن ص</span>َلَاتِهِمْ سَاهُونَ",
+      "ٱلَّذِينَ هُمْ يُ<span class=\"tj-heavy\">ر</span><span class=\"tj-madd\">َا</span>ٓءُونَ",
+      "وَيَمْنَعُونَ <span class=\"tj-silent\">ٱ</span>لْمَاعُونَ"
+    ],
     "sq": [
       "A e ke parë ti (a e sheh) atë, që përgënjeshtron përgjegjësinë dhe llogarinënë botën tjetër?",
       "Po ai është që e përzë në mënyrë të vrazhdë bonjakun.",
@@ -498,6 +904,15 @@ window.SURAHS = {
       "të cilët ndaj namazit të tyre janë të pakujdesshëm.",
       "Ata që vetëm shtiren (sa për sy e faqe).",
       "Dhe nuk japin as sendin më të vogël (as hua)."
+    ],
+    "audio": [
+      6198,
+      6199,
+      6200,
+      6201,
+      6202,
+      6203,
+      6204
     ]
   },
   "108": {
@@ -506,19 +921,34 @@ window.SURAHS = {
     "sqName": "Mirësia e shumtë",
     "arabicName": "الكوثر",
     "tr": [
-      "Innā a‘ṭaynākal-kawthar.",
-      "Faṣalli lirabbika wanḥar.",
-      "Inna shāni'aka huwal-abtar."
+      "Innā e‘ṭajnākel-keuther.",
+      "Feṣalli lirabbike uenḥar.",
+      "Inne shāni'eke huel-ebter."
+    ],
+    "trTj": [
+      "I<span class=\"tj-ghunnah\">nn</span><span class=\"tj-madd\">ā</span> e‘<span class=\"tj-heavy\">ṭ</span>ajnākel-keuther.",
+      "Fe<span class=\"tj-heavy\">ṣ</span>alli li<span class=\"tj-heavy\">r</span>abbike uenḥa<span class=\"tj-heavy\">r</span>.",
+      "I<span class=\"tj-ghunnah\">nn</span>e shāni'eke huel-e<span class=\"tj-qalqalah\">b</span>ter."
     ],
     "ar": [
       "إِنَّآ أَعْطَيْنَٰكَ ٱلْكَوْثَرَ",
       "فَصَلِّ لِرَبِّكَ وَٱنْحَرْ",
       "إِنَّ شَانِئَكَ هُوَ ٱلْأَبْتَرُ"
     ],
+    "arTj": [
+      "إِ<span class=\"tj-ghunnah\">نّ</span><span class=\"tj-madd\">َآ</span> أَعْ<span class=\"tj-heavy\">طَ</span>يْنَـٰكَ <span class=\"tj-silent\">ٱ</span>لْكَوْثَ<span class=\"tj-heavy\">رَ</span>",
+      "فَ<span class=\"tj-heavy\">صَ</span>لِّ لِ<span class=\"tj-heavy\">رَ</span>بِّكَ وَ<span class=\"tj-silent\">ٱ</span>نْحَ<span class=\"tj-heavy\">رْ</span>",
+      "إِ<span class=\"tj-ghunnah\">نّ</span>َ شَانِئَكَ هُوَ <span class=\"tj-silent\">ٱ</span>لْأَ<span class=\"tj-qalqalah\">بْ</span>تَ<span class=\"tj-heavy\">رُ</span>"
+    ],
     "sq": [
       "Ne, vërtet, të dhamë ty shumë mira.",
       "Andaj, ti falu dhe prej kurban për hurë të Zotit tënd!",
       "E s’ka dyshim se urrejtësi yt është farësosur."
+    ],
+    "audio": [
+      6205,
+      6206,
+      6207
     ]
   },
   "109": {
@@ -527,12 +957,20 @@ window.SURAHS = {
     "sqName": "Jobesimtarët",
     "arabicName": "الكافرون",
     "tr": [
-      "Qul yā ayyuhal-kāfirūn.",
-      "Lā a‘budu mā ta‘budūn.",
-      "Wa lā antum ‘ābidūna mā a‘bud.",
-      "Wa lā ana ‘ābidun mā ‘abadtum.",
-      "Wa lā antum ‘ābidūna mā a‘bud.",
-      "Lakum dīnukum wa liya dīn."
+      "Kul jā ejjuhel-kāfirūn.",
+      "Lā e‘budu mā te‘budūn.",
+      "Ue lā entum ‘ābidūne mā e‘bud.",
+      "Ue lā ene ‘ābidum mā ‘abedtum.",
+      "Ue lā entum ‘ābidūne mā e‘bud.",
+      "Lekum dīnukum ue lije dīn."
+    ],
+    "trTj": [
+      "<span class=\"tj-heavy\">K</span>ul j<span class=\"tj-madd\">ā</span> ejjuhel-kāfi<span class=\"tj-heavy\">r</span>ūn.",
+      "L<span class=\"tj-madd\">ā</span> e‘budu mā te‘budūn.",
+      "Ue l<span class=\"tj-madd\">ā</span> e<span class=\"tj-ghunnah\">nt</span>um ‘ābidūne m<span class=\"tj-madd\">ā</span> e‘bu<span class=\"tj-qalqalah\">d</span>.",
+      "Ue l<span class=\"tj-madd\">ā</span> ene ‘ābidu<span class=\"tj-ghunnah\">m m</span>ā ‘abe<span class=\"tj-silent\">d</span>tum.",
+      "Ue l<span class=\"tj-madd\">ā</span> e<span class=\"tj-ghunnah\">nt</span>um ‘ābidūne m<span class=\"tj-madd\">ā</span> e‘bu<span class=\"tj-qalqalah\">d</span>.",
+      "Lekum dīnukum ue lije dīn."
     ],
     "ar": [
       "قُلْ يَٰٓأَيُّهَا ٱلْكَٰفِرُونَ",
@@ -542,6 +980,14 @@ window.SURAHS = {
       "وَلَآ أَنتُمْ عَٰبِدُونَ مَآ أَعْبُدُ",
       "لَكُمْ دِينُكُمْ وَلِىَ دِينِ"
     ],
+    "arTj": [
+      "<span class=\"tj-heavy\">قُ</span>لْ يَ<span class=\"tj-madd\">ـٰٓ</span>أَيُّهَا <span class=\"tj-silent\">ٱ</span>لْكَـٰفِرُونَ",
+      "ل<span class=\"tj-madd\">َآ</span> أَعْبُدُ مَا تَعْبُدُونَ",
+      "وَل<span class=\"tj-madd\">َآ</span> أَ<span class=\"tj-ghunnah\">نت</span>ُمْ عَـٰبِدُونَ م<span class=\"tj-madd\">َآ</span> أَعْبُ<span class=\"tj-qalqalah\">د</span>ُ",
+      "وَل<span class=\"tj-madd\">َآ</span> أَنَا۟ عَابِ<span class=\"tj-ghunnah\">دٌ م</span>َّا عَبَ<span class=\"tj-silent\">د</span>تُّمْ",
+      "وَل<span class=\"tj-madd\">َآ</span> أَ<span class=\"tj-ghunnah\">نت</span>ُمْ عَـٰبِدُونَ م<span class=\"tj-madd\">َآ</span> أَعْبُ<span class=\"tj-qalqalah\">د</span>ُ",
+      "لَكُمْ دِينُكُمْ وَلِىَ دِينِ"
+    ],
     "sq": [
       "Thuaj: “O ju jobesimtarë!",
       "Unë nuk adhuroj atë që ju e adhuroni!",
@@ -549,6 +995,14 @@ window.SURAHS = {
       "Dhe unë kurr nuk do të jem adhurues i asaj që ju adhuroni!",
       "Por edhe ju nuk do të jeni adhurues të Atij që unë adhuroj!",
       "Ju keni fenë tuaj (që i përmbaheni), e unë kam fenë time (që i përmbahem)!"
+    ],
+    "audio": [
+      6208,
+      6209,
+      6210,
+      6211,
+      6212,
+      6213
     ]
   },
   "110": {
@@ -557,19 +1011,34 @@ window.SURAHS = {
     "sqName": "Ndihma e Allahut",
     "arabicName": "النصر",
     "tr": [
-      "Idhā jā'a naṣrullāhi wal-fatḥ.",
-      "Wa ra'aytan-nāsa yadkhulūna fī dīnillāhi afwājā.",
-      "Fasabbiḥ biḥamdi rabbika wastaghfirh, innahū kāna tawwābā."
+      "Idhā xhā'e neṣrullāhi uel-fetḥ.",
+      "Ue ra'ejten-nāse jedkhulūne fī dīnillāhi efuāxhā.",
+      "Fesebbiḥ biḥemdi rabbike uesteghfirh, innehū kāne teuuābā."
+    ],
+    "trTj": [
+      "Idhā xh<span class=\"tj-madd\">ā</span>'e ne<span class=\"tj-heavy\">ṣr</span>u<span class=\"tj-heavy\">ll</span>āhi uel-fetḥ.",
+      "Ue <span class=\"tj-heavy\">r</span>a'ejte<span class=\"tj-ghunnah\">n-n</span>āse je<span class=\"tj-qalqalah\">d</span><span class=\"tj-heavy\">kh</span>ulūne fī dīnillāhi efuāxhā.",
+      "Fesebbiḥ biḥemdi <span class=\"tj-heavy\">r</span>abbike ueste<span class=\"tj-heavy\">gh</span>firh, i<span class=\"tj-ghunnah\">nn</span>ehū kāne teuuābā."
     ],
     "ar": [
       "إِذَا جَآءَ نَصْرُ ٱللَّهِ وَٱلْفَتْحُ",
       "وَرَأَيْتَ ٱلنَّاسَ يَدْخُلُونَ فِى دِينِ ٱللَّهِ أَفْوَاجًۭا",
       "فَسَبِّحْ بِحَمْدِ رَبِّكَ وَٱسْتَغْفِرْهُ ۚ إِنَّهُۥ كَانَ تَوَّابًۢا"
     ],
+    "arTj": [
+      "إِذَا ج<span class=\"tj-madd\">َا</span>ٓءَ نَ<span class=\"tj-heavy\">صْ</span><span class=\"tj-heavy\">رُ</span> <span class=\"tj-silent\">ٱ</span><span class=\"tj-heavy\">للَّ</span>هِ وَ<span class=\"tj-silent\">ٱ</span>لْفَتْحُ",
+      "وَ<span class=\"tj-heavy\">رَ</span>أَيْتَ <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span><span class=\"tj-ghunnah\">نّ</span>َاسَ يَ<span class=\"tj-qalqalah\">دْ</span><span class=\"tj-heavy\">خُ</span>لُونَ فِى دِينِ <span class=\"tj-silent\">ٱ</span>للَّهِ أَفْوَاجًا",
+      "فَسَبِّحْ بِحَمْدِ <span class=\"tj-heavy\">رَ</span>بِّكَ وَ<span class=\"tj-silent\">ٱ</span>سْتَ<span class=\"tj-heavy\">غْ</span>فِرْهُ‌ۚ إِ<span class=\"tj-ghunnah\">نّ</span>َهُۥ كَانَ تَوَّابَۢا"
+    ],
     "sq": [
       "Kur erdhi ndihma e All-llahut dhe çlirimi (ngadhënjimi),",
       "Dhe i pe njerëzit që po hyjnë turma-turma në fenë e All-llahut.",
       "Ti, pra, lartësoje Zotin tënd duke falënderuar dhe kërko nga Ai falje. Ai vërtet pranon shumë pendimin."
+    ],
+    "audio": [
+      6214,
+      6215,
+      6216
     ]
   },
   "111": {
@@ -578,11 +1047,18 @@ window.SURAHS = {
     "sqName": "Litari",
     "arabicName": "المسد",
     "tr": [
-      "Tabbat yadā abī lahabin wa tabb.",
-      "Mā aghnā ‘anhu māluhū wa mā kasab.",
-      "Sayaṣlā nāran dhāta lahab.",
-      "Wamra'atuhū ḥammālatal-ḥaṭab.",
-      "Fī jīdihā ḥablun min masad."
+      "Tebbet jedā ebī lehebiu-ue tebb.",
+      "Mā eghnā ‘anhu māluhū ue mā keseb.",
+      "Sejeṣlā nāran dhāte leheb.",
+      "Uemra'etuhū ḥammāletel-ḥaṭab.",
+      "Fī xhīdihā ḥablum mim mesed."
+    ],
+    "trTj": [
+      "Tebbet jed<span class=\"tj-madd\">ā</span> ebī lehebi<span class=\"tj-ghunnah\">u-ue</span> te<span class=\"tj-qalqalah\">bb</span>.",
+      "M<span class=\"tj-madd\">ā</span> e<span class=\"tj-heavy\">gh</span>nā ‘anhu māluhū ue mā kese<span class=\"tj-qalqalah\">b</span>.",
+      "Seje<span class=\"tj-heavy\">ṣ</span>lā nā<span class=\"tj-heavy\">r</span>a<span class=\"tj-ghunnah\">n dh</span>āte lehe<span class=\"tj-qalqalah\">b</span>.",
+      "Uem<span class=\"tj-heavy\">r</span>a'etuhū ḥa<span class=\"tj-ghunnah\">mm</span>āletel-ḥa<span class=\"tj-heavy\">ṭ</span>a<span class=\"tj-qalqalah\">b</span>.",
+      "Fī xhīdihā ḥa<span class=\"tj-qalqalah\">b</span>lu<span class=\"tj-ghunnah\">m m</span>i<span class=\"tj-ghunnah\">m m</span>ese<span class=\"tj-qalqalah\">d</span>."
     ],
     "ar": [
       "تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
@@ -591,12 +1067,26 @@ window.SURAHS = {
       "وَٱمْرَأَتُهُۥ حَمَّالَةَ ٱلْحَطَبِ",
       "فِى جِيدِهَا حَبْلٌۭ مِّن مَّسَدٍۭ"
     ],
+    "arTj": [
+      "تَبَّتْ يَد<span class=\"tj-madd\">َآ</span> أَبِى لَهَ<span class=\"tj-ghunnah\">بٍ و</span>َتَ<span class=\"tj-qalqalah\">ب</span>َّ",
+      "م<span class=\"tj-madd\">َآ</span> أَ<span class=\"tj-heavy\">غْ</span>نَىٰ عَنْهُ مَالُهُۥ وَمَا كَسَ<span class=\"tj-qalqalah\">ب</span>َ",
+      "سَيَ<span class=\"tj-heavy\">صْ</span>لَىٰ نَا<span class=\"tj-ghunnah\">رًا ذ</span>َاتَ لَهَ<span class=\"tj-qalqalah\">ب</span>ٍ",
+      "وَ<span class=\"tj-silent\">ٱ</span>مْ<span class=\"tj-heavy\">رَ</span>أَتُهُۥ حَ<span class=\"tj-ghunnah\">مّ</span>َالَةَ <span class=\"tj-silent\">ٱ</span>لْحَ<span class=\"tj-heavy\">طَ</span><span class=\"tj-qalqalah\">ب</span>ِ",
+      "فِى جِيدِهَا حَ<span class=\"tj-qalqalah\">بْ</span><span class=\"tj-ghunnah\">لٌ م</span>ّ<span class=\"tj-ghunnah\">ِن م</span>َّسَ<span class=\"tj-qalqalah\">د</span>ِۭ"
+    ],
     "sq": [
       "Qoftë i shkatërruar Ebi Lehebi, e ai më është shkatërruar!",
       "Atij nuk i bëri dobi pasuria e vet, as ajo çka fitoi!",
       "Ai do të hyjë në një zjarr të ndezur flakë.",
       "E edhe gruaja e tij, ajo që barti dru (ferra),",
       "E në qafën e saj ajo ka një litar të përdredhur."
+    ],
+    "audio": [
+      6217,
+      6218,
+      6219,
+      6220,
+      6221
     ]
   },
   "112": {
@@ -605,10 +1095,16 @@ window.SURAHS = {
     "sqName": "Sinqeriteti",
     "arabicName": "الإخلاص",
     "tr": [
-      "Qul huwallāhu aḥad.",
-      "Allāhuṣ-ṣamad.",
-      "Lam yalid wa lam yūlad.",
-      "Wa lam yakun lahū kufuwan aḥad."
+      "Kul huellāhu eḥad.",
+      "Ellāhuṣ-ṣamed.",
+      "Lem jelid ue lem jūled.",
+      "Ue lem jekul-lehū kufuen eḥad."
+    ],
+    "trTj": [
+      "<span class=\"tj-heavy\">K</span>ul hue<span class=\"tj-heavy\">ll</span>āhu eḥa<span class=\"tj-qalqalah\">d</span>.",
+      "E<span class=\"tj-heavy\">ll</span>āhu<span class=\"tj-heavy\">ṣ</span>-<span class=\"tj-heavy\">ṣ</span>ame<span class=\"tj-qalqalah\">d</span>.",
+      "Lem jeli<span class=\"tj-qalqalah\">d</span> ue lem jūle<span class=\"tj-qalqalah\">d</span>.",
+      "Ue lem jeku<span class=\"tj-silent\">l</span>-lehū kufuen eḥa<span class=\"tj-qalqalah\">d</span>."
     ],
     "ar": [
       "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
@@ -616,11 +1112,23 @@ window.SURAHS = {
       "لَمْ يَلِدْ وَلَمْ يُولَدْ",
       "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ"
     ],
+    "arTj": [
+      "<span class=\"tj-heavy\">قُ</span>لْ هُوَ <span class=\"tj-silent\">ٱ</span><span class=\"tj-heavy\">للَّ</span>هُ أَحَ<span class=\"tj-qalqalah\">د</span>ٌ",
+      "ٱ<span class=\"tj-heavy\">للَّ</span>هُ <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span><span class=\"tj-heavy\">صَّ</span>مَ<span class=\"tj-qalqalah\">د</span>ُ",
+      "لَمْ يَلِ<span class=\"tj-qalqalah\">دْ</span> وَلَمْ يُولَ<span class=\"tj-qalqalah\">دْ</span>",
+      "وَلَمْ يَك<span class=\"tj-silent\">ُن ل</span>َّهُۥ كُفُوًا أَحَ<span class=\"tj-qalqalah\">د</span>ُۢ"
+    ],
     "sq": [
       "Thuaj: Ai, All-llahu është Një!",
       "All-llahu është mbështetja (Atij i mbështetet çdo krijesë).",
       "As s’ka lindur kë, as nuk është i lindur.",
       "Dhe Atij askush nuk i është i barabartë."
+    ],
+    "audio": [
+      6222,
+      6223,
+      6224,
+      6225
     ]
   },
   "113": {
@@ -629,11 +1137,18 @@ window.SURAHS = {
     "sqName": "Agimi",
     "arabicName": "الفلق",
     "tr": [
-      "Qul a‘ūdhu birabbil-falaq.",
-      "Min sharri mā khalaq.",
-      "Wa min sharri ghāsiqin idhā waqab.",
-      "Wa min sharrin-naffāthāti fil-‘uqad.",
-      "Wa min sharri ḥāsidin idhā ḥasad."
+      "Kul e‘ūdhu birabbil-felek.",
+      "Min sherri mā khalek.",
+      "Ue min sherri ghāsikin idhā uekab.",
+      "Ue min sherrin-neffāthāti fil-‘ukad.",
+      "Ue min sherri ḥāsidin idhā ḥesed."
+    ],
+    "trTj": [
+      "<span class=\"tj-heavy\">K</span>ul e‘ūdhu bi<span class=\"tj-heavy\">r</span>abbil-fele<span class=\"tj-qalqalah\">k</span>.",
+      "Mi<span class=\"tj-ghunnah\">n sh</span>erri mā <span class=\"tj-heavy\">kh</span>ale<span class=\"tj-qalqalah\">k</span>.",
+      "Ue mi<span class=\"tj-ghunnah\">n sh</span>erri <span class=\"tj-heavy\">gh</span>āsi<span class=\"tj-heavy\">k</span>in idhā ue<span class=\"tj-heavy\">k</span>a<span class=\"tj-qalqalah\">b</span>.",
+      "Ue mi<span class=\"tj-ghunnah\">n sh</span>erri<span class=\"tj-ghunnah\">n-n</span>effāthāti fil-‘u<span class=\"tj-heavy\">k</span>a<span class=\"tj-qalqalah\">d</span>.",
+      "Ue mi<span class=\"tj-ghunnah\">n sh</span>erri ḥāsidin idhā ḥese<span class=\"tj-qalqalah\">d</span>."
     ],
     "ar": [
       "قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ",
@@ -642,12 +1157,26 @@ window.SURAHS = {
       "وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِى ٱلْعُقَدِ",
       "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ"
     ],
+    "arTj": [
+      "<span class=\"tj-heavy\">قُ</span>لْ أَعُوذُ بِ<span class=\"tj-heavy\">رَ</span>بِّ <span class=\"tj-silent\">ٱ</span>لْفَلَ<span class=\"tj-qalqalah\">ق</span>ِ",
+      "مِ<span class=\"tj-ghunnah\">ن ش</span>َرِّ مَا <span class=\"tj-heavy\">خَ</span>لَ<span class=\"tj-qalqalah\">ق</span>َ",
+      "وَمِ<span class=\"tj-ghunnah\">ن ش</span>َرِّ <span class=\"tj-heavy\">غَ</span>اسِ<span class=\"tj-heavy\">قٍ</span> إِذَا وَ<span class=\"tj-heavy\">قَ</span><span class=\"tj-qalqalah\">ب</span>َ",
+      "وَمِ<span class=\"tj-ghunnah\">ن ش</span>َرِّ <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span><span class=\"tj-ghunnah\">نّ</span>َفَّـٰثَـٰتِ فِى <span class=\"tj-silent\">ٱ</span>لْعُ<span class=\"tj-heavy\">قَ</span><span class=\"tj-qalqalah\">د</span>ِ",
+      "وَمِ<span class=\"tj-ghunnah\">ن ش</span>َرِّ حَاسِدٍ إِذَا حَسَ<span class=\"tj-qalqalah\">د</span>َ"
+    ],
     "sq": [
       "Thuaj: I mbështetem Zotit të agimit,",
       "Prej dëmit të çdo krijese, që Ai e krijoi.",
       "Dhe prej errësirës së natës kur ngryset plotësisht.",
       "Dhe prej dëmit të atyre që lidhin dhe fryejnë nyja.",
       "Edhe prej dëmit të smirëkeqit kur sipas smirës vepron."
+    ],
+    "audio": [
+      6226,
+      6227,
+      6228,
+      6229,
+      6230
     ]
   },
   "114": {
@@ -656,12 +1185,20 @@ window.SURAHS = {
     "sqName": "Njerëzit",
     "arabicName": "الناس",
     "tr": [
-      "Qul a‘ūdhu birabbin-nās.",
-      "Malikin-nās.",
+      "Kul e‘ūdhu birabbin-nās.",
+      "Melikin-nās.",
       "Ilāhin-nās.",
-      "Min sharril-waswāsil-khannās.",
-      "Al-ladhī yuwaswisu fī ṣudūrin-nās.",
-      "Minal-jinnati wan-nās."
+      "Min sherril-uesuāsil-khannās.",
+      "El-ledhī juuesuisu fī ṣudūrin-nās.",
+      "Minel-xhinneti uen-nās."
+    ],
+    "trTj": [
+      "<span class=\"tj-heavy\">K</span>ul e‘ūdhu bi<span class=\"tj-heavy\">r</span>abbi<span class=\"tj-ghunnah\">n-n</span>ās.",
+      "Meliki<span class=\"tj-ghunnah\">n-n</span>ās.",
+      "Ilāhi<span class=\"tj-ghunnah\">n-n</span>ās.",
+      "Mi<span class=\"tj-ghunnah\">n sh</span>erril-uesuāsil-<span class=\"tj-heavy\">kh</span>a<span class=\"tj-ghunnah\">nn</span>ās.",
+      "El-ledhī juuesuisu fī <span class=\"tj-heavy\">ṣ</span>udūri<span class=\"tj-ghunnah\">n-n</span>ās.",
+      "Minel-xhi<span class=\"tj-ghunnah\">nn</span>eti ue<span class=\"tj-ghunnah\">n-n</span>ās."
     ],
     "ar": [
       "قُلْ أَعُوذُ بِرَبِّ ٱلنَّاسِ",
@@ -671,6 +1208,14 @@ window.SURAHS = {
       "ٱلَّذِى يُوَسْوِسُ فِى صُدُورِ ٱلنَّاسِ",
       "مِنَ ٱلْجِنَّةِ وَٱلنَّاسِ"
     ],
+    "arTj": [
+      "<span class=\"tj-heavy\">قُ</span>لْ أَعُوذُ بِ<span class=\"tj-heavy\">رَ</span>بِّ <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span><span class=\"tj-ghunnah\">نّ</span>َاسِ",
+      "مَلِكِ <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span><span class=\"tj-ghunnah\">نّ</span>َاسِ",
+      "إِلَـٰهِ <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span><span class=\"tj-ghunnah\">نّ</span>َاسِ",
+      "مِ<span class=\"tj-ghunnah\">ن ش</span>َرِّ <span class=\"tj-silent\">ٱ</span>لْوَسْوَاسِ <span class=\"tj-silent\">ٱ</span>لْ<span class=\"tj-heavy\">خَ</span><span class=\"tj-ghunnah\">نّ</span>َاسِ",
+      "ٱلَّذِى يُوَسْوِسُ فِى <span class=\"tj-heavy\">صُ</span>دُورِ <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span><span class=\"tj-ghunnah\">نّ</span>َاسِ",
+      "مِنَ <span class=\"tj-silent\">ٱ</span>لْجِ<span class=\"tj-ghunnah\">نّ</span>َةِ وَ<span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span><span class=\"tj-ghunnah\">نّ</span>َاسِ"
+    ],
     "sq": [
       "Thuaj: “Mbështetem në Zotin e njerëzve!",
       "Sunduesin e njerëzve,",
@@ -678,6 +1223,14 @@ window.SURAHS = {
       "Prej të keqes së cytësit që fshihet.",
       "I cili hedh dyshime në zemrat e njerëzve,",
       "Qoftë ai nga xhinët ose nga njerëzit”."
+    ],
+    "audio": [
+      6231,
+      6232,
+      6233,
+      6234,
+      6235,
+      6236
     ]
   }
 };
@@ -686,14 +1239,24 @@ window.KUNUT = {
   "sqName": "Lutja e Kunutit (Vitër)",
   "arabicName": "دعاء القنوت",
   "tr": [
-    "Allāhumma innā nasta‘īnuka wa nastaghfiruka wa nastahdīk.",
-    "Wa nu'minu bika wa natūbu ilayka wa natawakkalu ‘alayk.",
-    "Wa nuthnī ‘alaykal-khayra kullahu nashkuruka wa lā nakfuruk.",
-    "Wa nakhla‘u wa natruku man yafjuruk.",
-    "Allāhumma iyyāka na‘budu wa laka nuṣallī wa nasjud.",
-    "Wa ilayka nas‘ā wa naḥfid.",
-    "Narjū raḥmataka wa nakhshā ‘adhābak.",
-    "Inna ‘adhābaka bil-kuffāri mulḥiq."
+    "Ellāhumme innā neste‘īnuke ue nesteghfiruke ue nestehdīk.",
+    "Ue nu'minu bike ue netūbu ilejke ue neteuekkelu ‘alejk.",
+    "Ue nuthnī ‘alejkel-khajra kullehu neshkuruke ue lā nekfuruk.",
+    "Ue nekhle‘u ue netruku mej-jefxhuruk.",
+    "Ellāhumme ijjāke ne‘budu ue leke nuṣallī ue nesxhud.",
+    "Ue ilejke nes‘ā ue neḥfid.",
+    "Nerxhū raḥmeteke ue nekhshā ‘adhābek.",
+    "Inne ‘adhābeke bil-kuffāri mulḥik."
+  ],
+  "trTj": [
+    "E<span class=\"tj-heavy\">ll</span>āhu<span class=\"tj-ghunnah\">mm</span>e i<span class=\"tj-ghunnah\">nn</span>ā neste‘īnuke ue neste<span class=\"tj-heavy\">gh</span>fi<span class=\"tj-heavy\">r</span>uke ue nestehdīk.",
+    "Ue nu'minu bike ue netūbu ilejke ue neteuekkelu ‘alejk.",
+    "Ue nuthnī ‘alejkel-<span class=\"tj-heavy\">kh</span>aj<span class=\"tj-heavy\">r</span>a kullehu neshku<span class=\"tj-heavy\">r</span>uke ue lā nekfu<span class=\"tj-heavy\">r</span>uk.",
+    "Ue ne<span class=\"tj-heavy\">kh</span>le‘u ue net<span class=\"tj-heavy\">r</span>uku me<span class=\"tj-ghunnah\">j-j</span>efxhu<span class=\"tj-heavy\">r</span>uk.",
+    "E<span class=\"tj-heavy\">ll</span>āhu<span class=\"tj-ghunnah\">mm</span>e ijjāke ne‘budu ue leke nu<span class=\"tj-heavy\">ṣ</span>allī ue nesxhu<span class=\"tj-qalqalah\">d</span>.",
+    "Ue ilejke nes‘ā ue neḥfi<span class=\"tj-qalqalah\">d</span>.",
+    "Ne<span class=\"tj-heavy\">r</span>xhū <span class=\"tj-heavy\">r</span>aḥmeteke ue ne<span class=\"tj-heavy\">kh</span>shā ‘adhābek.",
+    "I<span class=\"tj-ghunnah\">nn</span>e ‘adhābeke bil-kuffāri mulḥi<span class=\"tj-qalqalah\">k</span>."
   ],
   "ar": [
     "اللَّهُمَّ إِنَّا نَسْتَعِينُكَ وَنَسْتَغْفِرُكَ وَنَسْتَهْدِيكَ",
@@ -704,6 +1267,16 @@ window.KUNUT = {
     "وَإِلَيْكَ نَسْعَى وَنَحْفِدُ",
     "نَرْجُو رَحْمَتَكَ وَنَخْشَى عَذَابَكَ",
     "إِنَّ عَذَابَكَ بِالْكُفَّارِ مُلْحِقٌ"
+  ],
+  "arTj": [
+    "اللَّهُمَّ إِنَّا نَسْتَعِينُكَ وَنَسْتَ<span class=\"tj-heavy\">غْ</span>فِ<span class=\"tj-heavy\">رُ</span>كَ وَنَسْتَهْدِيكَ",
+    "وَنُؤْمِنُ بِكَ وَنَتُوبُ إِلَيْكَ وَنَتَوَكَّلُ عَلَيْكَ",
+    "وَنُثْنِي عَلَيْكَ الْ<span class=\"tj-heavy\">خَ</span>يْ<span class=\"tj-heavy\">رَ</span> كُلَّهُ نَشْكُ<span class=\"tj-heavy\">رُ</span>كَ وَلَا نَكْفُ<span class=\"tj-heavy\">رُ</span>كَ",
+    "وَنَ<span class=\"tj-heavy\">خْ</span>لَعُ وَنَتْ<span class=\"tj-heavy\">رُ</span>كُ مَنْ يَفْجُ<span class=\"tj-heavy\">رُ</span>كَ",
+    "اللَّهُمَّ إِيَّاكَ نَعْبُدُ وَلَكَ نُ<span class=\"tj-heavy\">صَ</span>لِّي وَنَسْجُدُ",
+    "وَإِلَيْكَ نَسْعَى وَنَحْفِدُ",
+    "نَ<span class=\"tj-heavy\">رْ</span>جُو <span class=\"tj-heavy\">رَ</span>حْمَتَكَ وَنَ<span class=\"tj-heavy\">خْ</span>شَى عَذَابَكَ",
+    "إِنَّ عَذَابَكَ بِالْكُفَّارِ مُلْحِ<span class=\"tj-heavy\">قٌ</span>"
   ],
   "sq": [
     "O Allah! Prej Teje kërkojmë ndihmë, prej Teje kërkojmë falje dhe prej Teje kërkojmë udhëzim.",
