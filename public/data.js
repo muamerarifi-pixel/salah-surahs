@@ -1317,13 +1317,13 @@ window.PRAYERS = [
         "title": "2 Rekate Farz",
         "badge": "Farz · Me zë",
         "kind": "farz",
-        "note": "Suret më të gjata për leximin e qetë të mëngjesit",
+        "note": "Sure të lehta e të qeta për leximin e mëngjesit (rekati 1 më i gjatë se i 2-ti)",
         "rakahs": [
           {
-            "surah": 91
+            "surah": 94
           },
           {
-            "surah": 99
+            "surah": 97
           }
         ]
       }
@@ -1341,19 +1341,19 @@ window.PRAYERS = [
         "title": "4 Rekate Synet (i parë)",
         "badge": "Synet i fortë",
         "kind": "synet",
-        "note": "4 sure radhazi sipas renditjes së Kuranit",
+        "note": "4 sure të shkurtra radhazi sipas renditjes së Kuranit",
         "rakahs": [
           {
-            "surah": 102
-          },
-          {
-            "surah": 103
-          },
-          {
-            "surah": 104
-          },
-          {
             "surah": 105
+          },
+          {
+            "surah": 106
+          },
+          {
+            "surah": 107
+          },
+          {
+            "surah": 108
           }
         ]
       },
@@ -1362,13 +1362,13 @@ window.PRAYERS = [
         "title": "4 Rekate Farz",
         "badge": "Farz · Pa zë",
         "kind": "farz",
-        "note": "Dy sure të gjata radhazi; në rekatet 3–4 lexohet vetëm El-Fatiha",
+        "note": "Dy sure radhazi (rekati 1 më i gjatë); në rekatet 3–4 vetëm El-Fatiha",
         "rakahs": [
           {
-            "surah": 100
+            "surah": 102
           },
           {
-            "surah": 101
+            "surah": 103
           },
           {
             "fatihaOnly": true
@@ -1383,13 +1383,13 @@ window.PRAYERS = [
         "title": "2 Rekate Synet (i fundit)",
         "badge": "Synet i fortë",
         "kind": "synet",
-        "note": "Syneti i fundit i Drekës",
+        "note": "Dy suret mbrojtëse radhazi për synetin e fundit të Drekës",
         "rakahs": [
           {
-            "surah": 107
+            "surah": 113
           },
           {
-            "surah": 108
+            "surah": 114
           }
         ]
       }
@@ -1407,13 +1407,13 @@ window.PRAYERS = [
         "title": "4 Rekate Farz",
         "badge": "Farz · Pa zë",
         "kind": "farz",
-        "note": "Sure të mesme sipas traditës Hanefi; në rekatet 3–4 vetëm El-Fatiha",
+        "note": "Dy sure të shkurtra radhazi; në rekatet 3–4 vetëm El-Fatiha",
         "rakahs": [
           {
-            "surah": 94
+            "surah": 105
           },
           {
-            "surah": 97
+            "surah": 106
           },
           {
             "fatihaOnly": true
@@ -1479,13 +1479,13 @@ window.PRAYERS = [
         "title": "4 Rekate Farz",
         "badge": "Farz · Me zë",
         "kind": "farz",
-        "note": "Sure të mesme sipas hadithit për Jacinë; në rekatet 3–4 vetëm El-Fatiha",
+        "note": "At-Tin sipas hadithit për Jacinë + Al-'Asr; në rekatet 3–4 vetëm El-Fatiha",
         "rakahs": [
           {
             "surah": 95
           },
           {
-            "surah": 102
+            "surah": 103
           },
           {
             "fatihaOnly": true

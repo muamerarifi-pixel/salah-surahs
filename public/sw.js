@@ -1,4 +1,4 @@
-const CACHE_NAME = 'salah-surahs-v9';
+const CACHE_NAME = 'salah-surahs-v10';
 const AUDIO_CACHE = 'salah-audio-v1';
 const ASSETS = [
   './',
