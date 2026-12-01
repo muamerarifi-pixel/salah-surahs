@@ -233,14 +233,15 @@
   }
 
   .rakah-rows{display:flex;flex-direction:column}
+  .rakah-item{border-top:1px solid var(--hairline-soft)}
+  .rakah-item:first-child{border-top:none}
   .rakah-row{
     width:100%;text-align:left;
     display:flex;align-items:center;gap:12px;
     padding:11px 16px;
-    border-top:1px solid var(--hairline-soft);
     transition:background .12s;
   }
-  .rakah-row:first-child{border-top:none}
+  .rakah-item.has-preview .rakah-row{padding:10px 16px 7px}
   .rakah-row:active{background:var(--surface-2)}
   .rr-num{
     flex:none;width:28px;height:28px;border-radius:50%;
@@ -255,6 +256,54 @@
   .rr-meta{font-size:12.5px;color:var(--muted);margin-top:1px}
   .rr-ar{font-family:var(--arabic);font-size:18px;color:var(--gold);opacity:.9;flex:none}
   .rr-arrow{color:var(--muted);font-size:17px;flex:none}
+
+  /* Horizontal fast Surah preview strip inside Home rakah cards */
+  .rakah-preview-wrap{
+    position:relative;
+    padding:0 16px 11px 56px;
+  }
+  .rakah-preview{
+    display:flex;align-items:center;gap:12px;
+    overflow-x:auto;overflow-y:hidden;
+    -webkit-overflow-scrolling:touch;
+    overscroll-behavior-x:contain;
+    scrollbar-width:none;
+    padding:7px 28px 7px 11px;
+    border-radius:10px;
+    background:var(--surface-2);
+    border:1px solid var(--hairline-soft);
+    cursor:grab;
+  }
+  .rakah-preview::-webkit-scrollbar{display:none}
+  .rakah-preview.ar-mode{direction:rtl;padding:7px 11px 7px 28px}
+  .rakah-preview-wrap::after{
+    content:"";position:absolute;top:1px;bottom:12px;right:17px;width:28px;
+    border-radius:0 9px 9px 0;pointer-events:none;
+    background:linear-gradient(90deg, transparent, var(--surface-2) 85%);
+  }
+  .rakah-preview-wrap.ar-mode::after{
+    right:auto;left:57px;border-radius:9px 0 0 9px;
+    background:linear-gradient(270deg, transparent, var(--surface-2) 85%);
+  }
+  .rp-ayah{
+    flex:none;white-space:nowrap;
+    font-size:13.5px;line-height:1.35;letter-spacing:-0.01em;
+    color:var(--ivory);
+    display:inline-flex;align-items:center;gap:6px;
+  }
+  .rakah-preview.ar-mode .rp-ayah{
+    font-family:var(--arabic);font-size:17px;line-height:1.5;letter-spacing:0;
+  }
+  .rp-num{
+    display:inline-flex;align-items:center;justify-content:center;
+    min-width:17px;height:17px;padding:0 4px;border-radius:999px;
+    border:1px solid var(--gold-border);color:var(--gold);
+    font-size:10px;font-weight:700;font-family:var(--body);flex:none;
+  }
+  .rp-sep{
+    flex:none;width:4px;height:4px;border-radius:50%;
+    background:var(--hairline);
+  }
 
   .home-foot{
     margin-top:18px;padding:8px 4px 0;
@@ -363,12 +412,12 @@
   }
   .pinch-hud.visible{opacity:1;transform:translateX(-50%) scale(1)}
 
-  /* Tajweed Colors (active when #reader has .tajweed-on) */
-  #reader.tajweed-on .tj-heavy{color:var(--tj-heavy);font-weight:700}
-  #reader.tajweed-on .tj-qalqalah{color:var(--tj-qalqalah);font-weight:700}
-  #reader.tajweed-on .tj-ghunnah{color:var(--tj-ghunnah);font-weight:700}
-  #reader.tajweed-on .tj-madd{color:var(--tj-madd);font-weight:700}
-  #reader.tajweed-on .tj-silent{color:var(--tj-silent)}
+  /* Tajweed Colors (active on Home preview & Reader when .tajweed-on is set) */
+  .tajweed-on .tj-heavy{color:var(--tj-heavy);font-weight:700}
+  .tajweed-on .tj-qalqalah{color:var(--tj-qalqalah);font-weight:700}
+  .tajweed-on .tj-ghunnah{color:var(--tj-ghunnah);font-weight:700}
+  .tajweed-on .tj-madd{color:var(--tj-madd);font-weight:700}
+  .tajweed-on .tj-silent{color:var(--tj-silent)}
 
   /* Expandable inline Fatiha / Kunut cards */
   .inline-card{
@@ -948,6 +997,7 @@
 
   /* ---- Home Rendering ---- */
   function renderHome() {
+    $("home").classList.toggle("tajweed-on", tajweedOn);
     nowInfo = kosovoNow();
     vaktTimes = todayTimes(nowInfo);
     activeDetect = detectActivePrayer(nowInfo, vaktTimes);
@@ -995,7 +1045,11 @@
 
       const rows = document.createElement("div");
       rows.className = "rakah-rows";
+      const previewArOnly = modes.ar && !modes.tr;
       part.rakahs.forEach((rk, rkIdx) => {
+        const item = document.createElement("div");
+        item.className = "rakah-item" + (rk.fatihaOnly ? "" : " has-preview");
+
         const row = document.createElement("button");
         row.className = "rakah-row";
         if (rk.fatihaOnly) {
@@ -1021,7 +1075,49 @@
             '<span class="rr-arrow">&#8250;</span>';
         }
         row.addEventListener("click", () => openReader(selectedPrayerIdx, partIdx, rkIdx));
-        rows.appendChild(row);
+        item.appendChild(row);
+
+        if (!rk.fatihaOnly) {
+          const s = SURAHS[String(rk.surah)];
+          const wrap = document.createElement("div");
+          wrap.className = "rakah-preview-wrap" + (previewArOnly ? " ar-mode" : "");
+
+          const strip = document.createElement("div");
+          strip.className = "rakah-preview" + (previewArOnly ? " ar-mode" : "");
+          strip.setAttribute("aria-label", "Parapamje e " + s.name + " (rrëshqit horizontalisht)");
+
+          const arr = previewArOnly ? (s.arTj || s.ar) : (s.trTj || s.tr);
+          let pHtml = "";
+          for (let i = 0; i < arr.length; i++) {
+            if (i > 0) pHtml += '<span class="rp-sep" aria-hidden="true"></span>';
+            pHtml += '<span class="rp-ayah"><span class="rp-num">' + (i + 1) + '</span><span>' + arr[i] + '</span></span>';
+          }
+          strip.innerHTML = pHtml;
+
+          // Allow clean horizontal swipe without opening reader; simple tap opens reader
+          let downX = 0, downScroll = 0, dragged = false;
+          strip.addEventListener("touchstart", (e) => {
+            if (e.touches.length === 1) {
+              downX = e.touches[0].clientX;
+              downScroll = strip.scrollLeft;
+              dragged = false;
+            }
+          }, { passive: true });
+          strip.addEventListener("touchmove", (e) => {
+            if (e.touches.length === 1 && (Math.abs(e.touches[0].clientX - downX) > 6 || Math.abs(strip.scrollLeft - downScroll) > 4)) {
+              dragged = true;
+            }
+          }, { passive: true });
+          strip.addEventListener("click", () => {
+            if (!dragged) openReader(selectedPrayerIdx, partIdx, rkIdx);
+            dragged = false;
+          });
+
+          wrap.appendChild(strip);
+          item.appendChild(wrap);
+        }
+
+        rows.appendChild(item);
       });
       card.appendChild(rows);
       partsList.appendChild(card);
@@ -1429,6 +1525,7 @@
   $("btnTajweed").addEventListener("click", () => {
     tajweedOn = !tajweedOn;
     store.set("tajweed", tajweedOn ? "1" : "0");
+    $("home").classList.toggle("tajweed-on", tajweedOn);
     $("reader").classList.toggle("tajweed-on", tajweedOn);
     $("btnTajweed").classList.toggle("active", tajweedOn);
   });
