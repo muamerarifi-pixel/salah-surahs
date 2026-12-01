@@ -41,7 +41,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Atkinson+Hyperlegible:wght@400;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
     --bg:#0E1A1D;
@@ -71,7 +71,7 @@
     --tj-madd:#D590FF;
     --tj-silent:#768B8A;
     --display:'Fraunces', Georgia, serif;
-    --body:'Atkinson Hyperlegible', 'Segoe UI', system-ui, sans-serif;
+    --body:'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
     --arabic:'Amiri', Georgia, serif;
   }
 
@@ -110,6 +110,8 @@
     background:var(--bg);
     color:var(--ivory);
     font-family:var(--body);
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
     overscroll-behavior:none;
     padding-top:env(safe-area-inset-top,0px);
     transition:background .18s, color .18s;
@@ -400,71 +402,74 @@
   .inline-card.open .inline-body{display:block}
 
   /* Surah reader typography */
-  #ayat{font-size:34px;line-height:1.52;font-weight:400;overflow-wrap:anywhere}
-  .surah-head{text-align:center;margin-bottom:14px}
+  #ayat{font-size:34px;line-height:1.38;font-weight:400;overflow-wrap:anywhere}
+  .surah-head{text-align:center;margin-bottom:8px}
   .surah-title{
     font-family:var(--display);font-weight:600;
-    font-size:max(20px, .72em);letter-spacing:.04em;color:var(--ivory);
+    font-size:max(20px, .68em);letter-spacing:.03em;color:var(--ivory);
   }
-  .surah-sub{font-size:13px;color:var(--muted);margin-top:3px}
+  .surah-sub{font-size:12.5px;color:var(--muted);margin-top:2px}
   .bismillah{
     text-align:center;color:var(--gold);
-    margin:10px 0 18px;opacity:.95;
+    margin:6px 0 12px;opacity:.95;
   }
-  .bis-ar{font-family:var(--arabic);font-size:max(20px, .86em);line-height:1.65;direction:rtl}
-  .bis-tr{font-family:var(--display);font-style:italic;font-size:max(15px, .6em);line-height:1.4}
-  .bis-sq{font-size:max(13px, .44em);color:var(--ivory-dim);margin-top:4px;line-height:1.4}
+  .bis-ar{font-family:var(--arabic);font-size:max(20px, .84em);line-height:1.6;direction:rtl}
+  .bis-tr{font-family:var(--display);font-style:italic;font-size:max(15px, .56em);line-height:1.35}
+  .bis-sq{font-size:max(13px, .42em);color:var(--ivory-dim);margin-top:3px;line-height:1.38}
 
   .ayah{
-    position:relative;
-    margin-bottom:.78em;
-    padding:10px 10px 12px;
-    border-radius:12px;
+    display:flex;align-items:flex-start;gap:10px;
+    padding:8px 6px 9px;
+    margin-bottom:2px;
+    border-radius:10px;
     border:1px solid transparent;
     border-bottom-color:var(--hairline-soft);
     transition:background .18s, border-color .18s;
   }
-  .ayah:last-child{border-bottom-color:transparent}
+  .ayah:last-child{border-bottom-color:transparent;margin-bottom:0}
   .ayah.playing{
     background:var(--gold-soft);
     border-color:var(--gold-border);
   }
-  .ayah-top{
-    display:flex;align-items:center;justify-content:space-between;gap:8px;
-    margin-bottom:6px;
-  }
-  .ayah-badge{
+  .ayah-content{flex:1;min-width:0}
+  .ayah-mark{
     display:inline-flex;align-items:center;justify-content:center;
-    min-width:26px;height:26px;padding:0 7px;border-radius:999px;
-    border:1px solid var(--gold-border);color:var(--gold);
-    font-size:12px;font-weight:700;font-family:var(--body);
+    min-width:20px;height:20px;padding:0 5px;border-radius:999px;
+    border:1.25px solid var(--gold-border);color:var(--gold);
+    font-size:11px;font-weight:700;font-family:var(--body);
+    vertical-align:middle;margin-left:6px;line-height:1;
+    transform:translateY(-1px);
   }
+  .ayah-ar .ayah-mark{margin-left:0;margin-right:6px}
   .ayah-play{
-    min-width:34px;height:30px;padding:0 10px;border-radius:999px;
+    flex:none;width:28px;height:28px;margin-top:3px;border-radius:999px;
     background:var(--surface);border:1px solid var(--hairline);
-    color:var(--gold);font-size:12px;font-weight:700;
-    display:inline-flex;align-items:center;justify-content:center;gap:4px;
+    color:var(--gold);font-size:10px;font-weight:700;
+    display:inline-flex;align-items:center;justify-content:center;
+    opacity:.82;transition:opacity .12s, background .12s;
   }
+  .ayah-play:active{opacity:1;background:var(--surface-2)}
   .ayah.playing .ayah-play{
-    background:var(--cta-bg);color:var(--cta-fg);border-color:var(--cta-bg);
+    opacity:1;background:var(--cta-bg);color:var(--cta-fg);border-color:var(--cta-bg);
   }
   .ayah-ar{
     font-family:var(--arabic);
     direction:rtl;text-align:right;
-    font-size:1.12em;line-height:1.95;
+    font-size:1.12em;line-height:1.85;
     color:var(--ivory);
-    margin-bottom:.25em;
+    margin-bottom:4px;
     overflow-wrap:anywhere;
   }
   .ayah-tr{
-    font-size:1em;line-height:1.48;
+    font-size:1em;line-height:1.38;
+    letter-spacing:-0.012em;
     color:var(--ivory);
     overflow-wrap:anywhere;
   }
   .ayah-sq{
-    font-size:max(15px, .5em);line-height:1.48;
+    font-size:max(14.5px, .48em);line-height:1.42;
     color:var(--ivory-dim);
-    margin-top:.32em;
+    margin-top:4px;
     overflow-wrap:anywhere;
   }
 
@@ -1065,16 +1070,16 @@
     for (let i = 0; i < obj.tr.length; i++) {
       const arHtml = (obj.arTj && obj.arTj[i]) || obj.ar[i];
       const trHtml = (obj.trTj && obj.trTj[i]) || obj.tr[i];
+      const mark = '<span class="ayah-mark">' + (i + 1) + '</span>';
       const dataAttrs = hasAudio ? ' data-surah="' + surahKey + '" data-idx="' + i + '"' : '';
-      html += '<div class="ayah"' + dataAttrs + '>';
-      html += '<div class="ayah-top"><span class="ayah-badge">' + (i + 1) + '</span>';
+      html += '<div class="ayah"' + dataAttrs + '><div class="ayah-content">';
+      if (modes.ar) html += '<div class="ayah-ar">' + arHtml + (!modes.tr ? mark : '') + '</div>';
+      if (modes.tr) html += '<div class="ayah-tr">' + trHtml + mark + '</div>';
+      if (modes.sq) html += '<div class="ayah-sq">' + obj.sq[i] + (!modes.tr && !modes.ar ? mark : '') + '</div>';
+      html += '</div>';
       if (hasAudio) {
         html += '<button class="ayah-play" type="button" data-play-surah="' + surahKey + '" data-play-idx="' + i + '" aria-label="Dëgjo ajetin ' + (i + 1) + '">&#9654;</button>';
       }
-      html += '</div>';
-      if (modes.ar) html += '<div class="ayah-ar">' + arHtml + '</div>';
-      if (modes.tr) html += '<div class="ayah-tr">' + trHtml + '</div>';
-      if (modes.sq) html += '<div class="ayah-sq">' + obj.sq[i] + '</div>';
       html += '</div>';
     }
     return html;
