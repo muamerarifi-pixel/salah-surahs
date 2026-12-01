@@ -1,4 +1,4 @@
-// Verified Quran (Uthmani + Tajweed), Albanian Phonetic Transliteration, Al-Husary Audio IDs, Takvim & Hanafi Prayer Data
+// Verified Quran (Uthmani + Tajweed), Albanian Phonetic Transliteration, Al-Husary Audio IDs, Takvim, Short Surahs & Ayah Mode
 window.AUDIO_BASE = "https://cdn.islamic.network/quran/audio/128/ar.husary/";
 window.BISMILLAH = {
   "tr": "Bismillāhir-raḥmānir-raḥīm",
@@ -1232,6 +1232,494 @@ window.SURAHS = {
       6235,
       6236
     ]
+  },
+  "p_2_136": {
+    "num": 2,
+    "name": "El-Bekare 2:136",
+    "shortName": "El-Bekare 2:136",
+    "sqName": "Dëshmia e besimit",
+    "arabicName": "البقرة ١٣٦",
+    "isExcerpt": true,
+    "ayahNums": [
+      136
+    ],
+    "tr": [
+      "Kūlū āmennā billāhi ue mā unzile ilejnā ue mā unzile ilā ibrāhīme ue ismā‘īle ue isḥāka ue je‘kūbe uel-esbāṭi ue mā ūtije mūsā ue ‘īsā ue mā ūtijen-nebijjūne mir-rabbihim lā nuferriku bejne eḥadim minhum ue neḥnu lehū muslimūn."
+    ],
+    "trTj": [
+      "<span class=\"tj-heavy\">K</span>ūl<span class=\"tj-madd\">ū</span> āme<span class=\"tj-ghunnah\">nn</span>ā billāhi ue m<span class=\"tj-madd\">ā</span> u<span class=\"tj-ghunnah\">nz</span>ile ilejnā ue m<span class=\"tj-madd\">ā</span> u<span class=\"tj-ghunnah\">nz</span>ile il<span class=\"tj-madd\">ā</span> i<span class=\"tj-qalqalah\">b</span><span class=\"tj-heavy\">r</span>āhīme ue ismā‘īle ue isḥā<span class=\"tj-heavy\">k</span>a ue je‘<span class=\"tj-heavy\">k</span>ūbe uel-esbā<span class=\"tj-heavy\">ṭ</span>i ue m<span class=\"tj-madd\">ā</span> ūtije mūsā ue ‘īsā ue m<span class=\"tj-madd\">ā</span> ūtije<span class=\"tj-ghunnah\">n-n</span>ebijjūne mi<span class=\"tj-silent\">r</span>-<span class=\"tj-heavy\">r</span>abbihim lā nufe<span class=\"tj-heavy\">rr</span>i<span class=\"tj-heavy\">k</span>u bejne eḥadi<span class=\"tj-ghunnah\">m m</span>inhum ue neḥnu lehū muslimūn."
+    ],
+    "ar": [
+      "قُولُوٓا۟ ءَامَنَّا بِٱللَّهِ وَمَآ أُنزِلَ إِلَيْنَا وَمَآ أُنزِلَ إِلَىٰٓ إِبْرَٰهِۦمَ وَإِسْمَٰعِيلَ وَإِسْحَٰقَ وَيَعْقُوبَ وَٱلْأَسْبَاطِ وَمَآ أُوتِىَ مُوسَىٰ وَعِيسَىٰ وَمَآ أُوتِىَ ٱلنَّبِيُّونَ مِن رَّبِّهِمْ لَا نُفَرِّقُ بَيْنَ أَحَدٍۢ مِّنْهُمْ وَنَحْنُ لَهُۥ مُسْلِمُونَ"
+    ],
+    "arTj": [
+      "<span class=\"tj-heavy\">قُ</span>ول<span class=\"tj-madd\">ُوٓ</span><span class=\"tj-silent\">اْ</span> ءَامَ<span class=\"tj-ghunnah\">نّ</span>َا بِ<span class=\"tj-silent\">ٱ</span>للَّهِ وَم<span class=\"tj-madd\">َآ</span> أُ<span class=\"tj-ghunnah\">نز</span>ِلَ إِلَيْنَا وَم<span class=\"tj-madd\">َآ</span> أُ<span class=\"tj-ghunnah\">نز</span>ِلَ إِلَ<span class=\"tj-madd\">ىٰٓ</span> إِ<span class=\"tj-qalqalah\">بْ</span>رَٲهِــۧمَ وَإِسْمَـٰعِيلَ وَإِسْحَـٰ<span class=\"tj-heavy\">قَ</span> وَيَعْ<span class=\"tj-heavy\">قُ</span>وبَ وَ<span class=\"tj-silent\">ٱ</span>لْأَسْبَا<span class=\"tj-heavy\">طِ</span> وَم<span class=\"tj-madd\">َآ</span> أُوتِىَ مُوسَىٰ وَعِيسَىٰ وَم<span class=\"tj-madd\">َآ</span> أُوتِىَ <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span><span class=\"tj-ghunnah\">نّ</span>َبِيُّونَ م<span class=\"tj-silent\">ِن ر</span>َّبِّهِمْ لَا نُفَرِّ<span class=\"tj-heavy\">قُ</span> بَيْنَ أَحَ<span class=\"tj-ghunnah\">دٍ م</span>ِّنْهُمْ وَنَحْنُ لَهُۥ مُسْلِمُونَ"
+    ],
+    "sq": [
+      "Ju (besimtarë) thuani: “Ne i besuam All-llahut, atë që na u shpall neve, atë që iu shpall Ibrahimit, Ismailit, Is’hakut, Jakubit dhe pasardhësve (të Jakubit që ishin të ndarë në dymbedhjetë kabile), atë që i është dhënë Musait, Isait dhe atë që iu është dhënë nga Zoti i tyre pejgamberëve, ne nuk bëjmë dallim në asnjërin prej tyre dhe ne vetëm atij i jemi bindur."
+    ],
+    "audio": [
+      143
+    ]
+  },
+  "p_2_255": {
+    "num": 2,
+    "name": "Ajetul Kursij",
+    "shortName": "Ajetul Kursij",
+    "sqName": "El-Bekare 2:255",
+    "arabicName": "آية الكرسي",
+    "isExcerpt": true,
+    "ayahNums": [
+      255
+    ],
+    "tr": [
+      "Ellāhu lā ilāhe illā huel-ḥejjul-kajjūm, lā te'khudhuhū sinetuu-ue lā neum, lehū mā fis-semāuāti ue mā fil-erḍ, men dhel-ledhī jeshfe‘u ‘indehū illā bi'idhnih, je‘lemu mā bejne ejdīhim ue mā khalfehum, ue lā juḥīṭūne bishej'im min ‘ilmihī illā bimā shā'e, uesi‘a kursijjuhus-semāuāti uel-erḍ, ue lā je'ūduhū ḥifẓuhumā, ue huel-‘alijjul-‘aẓīm."
+    ],
+    "trTj": [
+      "E<span class=\"tj-heavy\">ll</span>āhu l<span class=\"tj-madd\">ā</span> ilāhe illā huel-ḥejjul-<span class=\"tj-heavy\">k</span>ajjūm, lā te'<span class=\"tj-heavy\">kh</span>udhuhū sinetu<span class=\"tj-ghunnah\">u-ue</span> lā neum, lehū mā fis-semāuāti ue mā fil-e<span class=\"tj-heavy\">r</span><span class=\"tj-heavy\">ḍ</span>, me<span class=\"tj-ghunnah\">n dh</span>el-ledhī jeshfe‘u ‘i<span class=\"tj-ghunnah\">nd</span>eh<span class=\"tj-madd\">ū</span> illā bi'idhnih, je‘lemu mā bejne ejdīhim ue mā <span class=\"tj-heavy\">kh</span>alfehum, ue lā juḥī<span class=\"tj-heavy\">ṭ</span>ūne bishej'i<span class=\"tj-ghunnah\">m m</span>in ‘ilmih<span class=\"tj-madd\">ī</span> illā bimā sh<span class=\"tj-madd\">ā</span>'e, uesi‘a kursijjuhus-semāuāti uel-e<span class=\"tj-heavy\">r</span><span class=\"tj-heavy\">ḍ</span>, ue lā je'ūduhū ḥif<span class=\"tj-heavy\">ẓ</span>uhumā, ue huel-‘alijjul-‘a<span class=\"tj-heavy\">ẓ</span>īm."
+    ],
+    "ar": [
+      "ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ٱلْحَىُّ ٱلْقَيُّومُ ۚ لَا تَأْخُذُهُۥ سِنَةٌۭ وَلَا نَوْمٌۭ ۚ لَّهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۗ مَن ذَا ٱلَّذِى يَشْفَعُ عِندَهُۥٓ إِلَّا بِإِذْنِهِۦ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَىْءٍۢ مِّنْ عِلْمِهِۦٓ إِلَّا بِمَا شَآءَ ۚ وَسِعَ كُرْسِيُّهُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ ۖ وَلَا يَـُٔودُهُۥ حِفْظُهُمَا ۚ وَهُوَ ٱلْعَلِىُّ ٱلْعَظِيمُ"
+    ],
+    "arTj": [
+      "ٱ<span class=\"tj-heavy\">للَّ</span>هُ ل<span class=\"tj-madd\">َآ</span> إِلَـٰهَ إِلَّا هُوَ <span class=\"tj-silent\">ٱ</span>لْحَىُّ <span class=\"tj-silent\">ٱ</span>لْ<span class=\"tj-heavy\">قَ</span>يُّومُ‌ۚ لَا تَأْ<span class=\"tj-heavy\">خُ</span>ذُهُۥ سِنَ<span class=\"tj-ghunnah\">ةٌ و</span>َلَا نَوْ<span class=\"tj-silent\">مٌ‌ۚ ل</span>َّهُۥ مَا فِى <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span>سَّمَـٰوَٲتِ وَمَا فِى <span class=\"tj-silent\">ٱ</span>لْأَ<span class=\"tj-heavy\">رْ</span><span class=\"tj-heavy\">ضِ</span>‌ۗ مَ<span class=\"tj-ghunnah\">ن ذ</span>َا <span class=\"tj-silent\">ٱ</span>لَّذِى يَشْفَعُ عِ<span class=\"tj-ghunnah\">ند</span>َهُ<span class=\"tj-madd\">ۥٓ</span> إِلَّا بِإِذْنِهِۦ‌ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا <span class=\"tj-heavy\">خَ</span>لْفَهُمْ‌ۖ وَلَا يُحِي<span class=\"tj-heavy\">طُ</span>ونَ بِش<span class=\"tj-ghunnah\">َىْءٍ م</span>ِّنْ عِلْمِه<span class=\"tj-madd\">ِۦٓ</span> إِلَّا بِمَا ش<span class=\"tj-madd\">َا</span>ٓءَ‌ۚ وَسِعَ كُ<span class=\"tj-heavy\">رْ</span>سِيُّهُ <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span>سَّمَـٰوَٲتِ وَ<span class=\"tj-silent\">ٱ</span>لْأَ<span class=\"tj-heavy\">رْ</span><span class=\"tj-heavy\">ضَ</span>‌ۖ وَلَا يَــُٔودُهُۥ حِفْ<span class=\"tj-heavy\">ظُ</span>هُمَا‌ۚ وَهُوَ <span class=\"tj-silent\">ٱ</span>لْعَلِىُّ <span class=\"tj-silent\">ٱ</span>لْعَ<span class=\"tj-heavy\">ظ</span>ِيمُ"
+    ],
+    "sq": [
+      "All-llahu - s’ka zot pos Tij. I Gjalli, Vigjiluesi. Nuk e ze të koturit, e as gjumi. E Tija është ç’ka në qiej dhe ç’ka në tokë. Kush mund të ndërmjetësojë te Ai, pos me lejën e Tij? Ai e di se ç’po u ndodhë dhe ç’do t’u ndodhë. Dhe asgjë nga dija e Tij nuk mund të përvetësojnë, pos sa të dojë Ai. Ndërsa pushteti i Tij përfshin qiejt dhe tokën. E nuk lodhet duke i ruajtur (mirëmbajtur), ngase Ai është i Larti, Madhështori. (Ky ajet quhet edhe “Ajetul-Kursij”)"
+    ],
+    "audio": [
+      262
+    ]
+  },
+  "p_2_285_286": {
+    "num": 2,
+    "name": "El-Bekare 2:285–286",
+    "shortName": "El-Bekare 285–286",
+    "sqName": "Āmener-rasūlu",
+    "arabicName": "البقرة ٢٨٥–٢٨٦",
+    "isExcerpt": true,
+    "ayahNums": [
+      285,
+      286
+    ],
+    "tr": [
+      "Āmener-rasūlu bimā unzile ilejhi mir-rabbihī uel-mu'minūn, kullun āmene billāhi ue melā'iketihī ue kutubihī ue rusulih, lā nuferriku bejne eḥadim mir-rusulih, ue kālū semi‘nā ue eṭa‘nā ghufrāneke rabbenā ue ilejkel-meṣīr.",
+      "Lā jukellifullāhu nefsen illā us‘ahā, lehā mā kesebet ue ‘alejhā mektesebet, rabbenā lā tu'ākhidhnā in nesīnā eu ekhṭa'nā, rabbenā ue lā teḥmil ‘alejnā iṣran kemā ḥemeltehū ‘alel-ledhīne min kablinā, rabbenā ue lā tuḥammilnā mā lā ṭākate lenā bih, ue‘fu ‘annā ueghfir lenā uerḥemnā, ente meulānā fenṣurnā ‘alel-kaumil-kāfirīn."
+    ],
+    "trTj": [
+      "Āmene<span class=\"tj-heavy\">r</span>-<span class=\"tj-heavy\">r</span>asūlu bim<span class=\"tj-madd\">ā</span> u<span class=\"tj-ghunnah\">nz</span>ile ilejhi mi<span class=\"tj-silent\">r</span>-<span class=\"tj-heavy\">r</span>abbihī uel-mu'minūn, kullun āmene billāhi ue mel<span class=\"tj-madd\">ā</span>'iketihī ue kutubihī ue <span class=\"tj-heavy\">r</span>usulih, lā nufe<span class=\"tj-heavy\">rr</span>i<span class=\"tj-heavy\">k</span>u bejne eḥadi<span class=\"tj-ghunnah\">m m</span>i<span class=\"tj-silent\">r</span>-<span class=\"tj-heavy\">r</span>usulih, ue <span class=\"tj-heavy\">k</span>ālū semi‘nā ue e<span class=\"tj-heavy\">ṭ</span>a‘nā <span class=\"tj-heavy\">gh</span>uf<span class=\"tj-heavy\">r</span>āneke <span class=\"tj-heavy\">r</span>abbenā ue ilejkel-me<span class=\"tj-heavy\">ṣ</span>īr.",
+      "Lā jukellifu<span class=\"tj-heavy\">ll</span>āhu nefsen illā us‘ahā, lehā mā kesebet ue ‘alejhā mektesebet, <span class=\"tj-heavy\">r</span>abbenā lā tu'<span class=\"tj-madd\">ā</span><span class=\"tj-heavy\">kh</span>idhn<span class=\"tj-madd\">ā</span> i<span class=\"tj-ghunnah\">n n</span>esīn<span class=\"tj-madd\">ā</span> eu e<span class=\"tj-heavy\">kh</span><span class=\"tj-heavy\">ṭ</span>a'nā, <span class=\"tj-heavy\">r</span>abbenā ue lā teḥmil ‘alejn<span class=\"tj-madd\">ā</span> i<span class=\"tj-heavy\">ṣ</span><span class=\"tj-heavy\">r</span>an kemā ḥemeltehū ‘alel-ledhīne mi<span class=\"tj-ghunnah\">n</span> <span class=\"tj-heavy\">k</span>a<span class=\"tj-qalqalah\">b</span>linā, <span class=\"tj-heavy\">r</span>abbenā ue lā tuḥammilnā mā lā <span class=\"tj-heavy\">ṭ</span>ā<span class=\"tj-heavy\">k</span>ate lenā bih, ue‘fu ‘a<span class=\"tj-ghunnah\">nn</span>ā ue<span class=\"tj-heavy\">gh</span>fir lenā ue<span class=\"tj-heavy\">r</span>ḥemnā, e<span class=\"tj-ghunnah\">nt</span>e meulānā fe<span class=\"tj-ghunnah\">n</span><span class=\"tj-heavy\">ṣ</span>u<span class=\"tj-heavy\">r</span>nā ‘alel-<span class=\"tj-heavy\">k</span>aumil-kāfirīn."
+    ],
+    "ar": [
+      "ءَامَنَ ٱلرَّسُولُ بِمَآ أُنزِلَ إِلَيْهِ مِن رَّبِّهِۦ وَٱلْمُؤْمِنُونَ ۚ كُلٌّ ءَامَنَ بِٱللَّهِ وَمَلَٰٓئِكَتِهِۦ وَكُتُبِهِۦ وَرُسُلِهِۦ لَا نُفَرِّقُ بَيْنَ أَحَدٍۢ مِّن رُّسُلِهِۦ ۚ وَقَالُوا۟ سَمِعْنَا وَأَطَعْنَا ۖ غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ ٱلْمَصِيرُ",
+      "لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا ٱكْتَسَبَتْ ۗ رَبَّنَا لَا تُؤَاخِذْنَآ إِن نَّسِينَآ أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَآ إِصْرًۭا كَمَا حَمَلْتَهُۥ عَلَى ٱلَّذِينَ مِن قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِۦ ۖ وَٱعْفُ عَنَّا وَٱغْفِرْ لَنَا وَٱرْحَمْنَآ ۚ أَنتَ مَوْلَىٰنَا فَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَٰفِرِينَ"
+    ],
+    "arTj": [
+      "ءَامَنَ <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span><span class=\"tj-heavy\">رَّ</span>سُولُ بِم<span class=\"tj-madd\">َآ</span> أُ<span class=\"tj-ghunnah\">نز</span>ِلَ إِلَيْهِ م<span class=\"tj-silent\">ِن ر</span>َّبِّهِۦ وَ<span class=\"tj-silent\">ٱ</span>لْمُؤْمِنُونَ‌ۚ كُلٌّ ءَامَنَ بِ<span class=\"tj-silent\">ٱ</span>للَّهِ وَمَلَ<span class=\"tj-madd\">ـٰٓ</span>ئِكَتِهِۦ وَكُتُبِهِۦ وَ<span class=\"tj-heavy\">رُ</span>سُلِهِۦ لَا نُفَرِّ<span class=\"tj-heavy\">قُ</span> بَيْنَ أَحَ<span class=\"tj-ghunnah\">دٍ م</span>ّ<span class=\"tj-silent\">ِن ر</span>ُّسُلِهِۦ‌ۚ وَ<span class=\"tj-heavy\">قَ</span>الُو<span class=\"tj-silent\">اْ</span> سَمِعْنَا وَأَ<span class=\"tj-heavy\">طَ</span>عْنَا‌ۖ <span class=\"tj-heavy\">غُ</span>فْ<span class=\"tj-heavy\">رَ</span>انَكَ <span class=\"tj-heavy\">رَ</span>بَّنَا وَإِلَيْكَ <span class=\"tj-silent\">ٱ</span>لْمَ<span class=\"tj-heavy\">ص</span>ِي<span class=\"tj-heavy\">رُ</span>",
+      "لَا يُكَلِّفُ <span class=\"tj-silent\">ٱ</span><span class=\"tj-heavy\">للَّ</span>هُ نَفْسًا إِلَّا وُسْعَهَا‌ۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا <span class=\"tj-silent\">ٱ</span>كْتَسَبَتْ‌ۗ <span class=\"tj-heavy\">رَ</span>بَّنَا لَا تُؤَا<span class=\"tj-heavy\">خِ</span>ذْن<span class=\"tj-madd\">َآ</span> إ<span class=\"tj-ghunnah\">ِن ن</span>َّسِين<span class=\"tj-madd\">َآ</span> أَوْ أَ<span class=\"tj-heavy\">خْ</span><span class=\"tj-heavy\">طَ</span>أْنَا‌ۚ <span class=\"tj-heavy\">رَ</span>بَّنَا وَلَا تَحْمِلْ عَلَيْن<span class=\"tj-madd\">َآ</span> إِ<span class=\"tj-heavy\">صْ</span><span class=\"tj-ghunnah\">رًا ك</span>َمَا حَمَلْتَهُۥ عَلَى <span class=\"tj-silent\">ٱ</span>لَّذِينَ مِ<span class=\"tj-ghunnah\">ن ق</span>َ<span class=\"tj-qalqalah\">بْ</span>لِنَا‌ۚ <span class=\"tj-heavy\">رَ</span>بَّنَا وَلَا تُحَ<span class=\"tj-ghunnah\">مّ</span>ِلْنَا مَا لَا <span class=\"tj-heavy\">طَ</span>ا<span class=\"tj-heavy\">قَ</span>ةَ لَنَا بِهِۦ‌ۖ وَ<span class=\"tj-silent\">ٱ</span>عْفُ عَ<span class=\"tj-ghunnah\">نّ</span>َا وَ<span class=\"tj-silent\">ٱ</span><span class=\"tj-heavy\">غْ</span>فِرْ لَنَا وَ<span class=\"tj-silent\">ٱ</span><span class=\"tj-heavy\">رْ</span>حَمْن<span class=\"tj-madd\">َآ‌ۚ</span> أَ<span class=\"tj-ghunnah\">نت</span>َ مَوْلَـٰنَا فَ<span class=\"tj-silent\">ٱ</span><span class=\"tj-ghunnah\">نص</span>ُ<span class=\"tj-heavy\">رْ</span>نَا عَلَى <span class=\"tj-silent\">ٱ</span>لْ<span class=\"tj-heavy\">قَ</span>وْمِ <span class=\"tj-silent\">ٱ</span>لْكَـٰفِرِينَ"
+    ],
+    "sq": [
+      "I dërguari i besoi asaj që iu shpall prej Zotit të Tij, si dhe besimtarët. Secili i besoi All-llahut dhe melekëve të Tij dhe të dërguarve të Tij. “Ne nuk bëjmë dallim në asnjërin nga të dërguarit e Tij”, dhe thanë: “Dëgjuam dhe respektuam. Kërkojmë faljen tënde o Zoti ynë, te Ti është ardhmëria (jonë).”",
+      "All-llahu nuk ngarkon askë përtej mundësive të veta, atij (njeriut) i takon ajo që e fitoi dhe atij i bie ajo (e keqe) që e meritoi. “Zoti ynë, mos na dëno nëse harrojmë ose gabojmë! Zoti ynë, mos na ngarko neve barrë të rëndë siç i ngarkove ata para nesh! Dhe Zoti ynë, mos na ngarko me atë për të cilën nuk kemi fuqi! Dhe na i mbulo të këqiat, na fal dhe na mëshiro. Ti je Mbrojtësi ynë, pra na ndihmo kundër popullit pabesimtar!"
+    ],
+    "audio": [
+      292,
+      293
+    ]
+  },
+  "p_3_18_19": {
+    "num": 3,
+    "name": "Ali Imran 3:18–19",
+    "shortName": "Ali Imran 18–19",
+    "sqName": "Dëshmia e njëshmërisë",
+    "arabicName": "آل عمران ١٨–١٩",
+    "isExcerpt": true,
+    "ayahNums": [
+      18,
+      19
+    ],
+    "tr": [
+      "Shehidellāhu ennehū lā ilāhe illā hue uel-melā'iketu ue ulul-‘ilmi kā'imem bil-kisṭ, lā ilāhe illā huel-‘azīzul-ḥekīm.",
+      "Inned-dīne ‘indallāhil-islām, ue mekhtelefel-ledhīne ūtul-kitābe illā mim be‘di mā xhā'ehumul-‘ilmu beghjem bejnehum, ue mej-jekfur bi'ājātillāhi fe'innallāhe serī‘ul-ḥisāb."
+    ],
+    "trTj": [
+      "Shehide<span class=\"tj-heavy\">ll</span>āhu e<span class=\"tj-ghunnah\">nn</span>ehū l<span class=\"tj-madd\">ā</span> ilāhe illā hue uel-mel<span class=\"tj-madd\">ā</span>'iketu ue ulul-‘ilmi <span class=\"tj-heavy\">k</span><span class=\"tj-madd\">ā</span>'ime<span class=\"tj-ghunnah\">m b</span>il-<span class=\"tj-heavy\">k</span>is<span class=\"tj-heavy\">ṭ</span>, l<span class=\"tj-madd\">ā</span> ilāhe illā huel-‘azīzul-ḥekīm.",
+      "I<span class=\"tj-ghunnah\">nn</span>ed-dīne ‘i<span class=\"tj-ghunnah\">nd</span>a<span class=\"tj-heavy\">ll</span>āhil-islām, ue me<span class=\"tj-heavy\">kh</span>telefel-ledhīne ūtul-kitābe illā mi<span class=\"tj-ghunnah\">m b</span>e‘di mā xh<span class=\"tj-madd\">ā</span>'ehumul-‘ilmu be<span class=\"tj-heavy\">gh</span>je<span class=\"tj-ghunnah\">m b</span>ejnehum, ue me<span class=\"tj-ghunnah\">j-j</span>ekfur bi'ājātillāhi fe'i<span class=\"tj-ghunnah\">nn</span>a<span class=\"tj-heavy\">ll</span>āhe serī‘ul-ḥisā<span class=\"tj-qalqalah\">b</span>."
+    ],
+    "ar": [
+      "شَهِدَ ٱللَّهُ أَنَّهُۥ لَآ إِلَٰهَ إِلَّا هُوَ وَٱلْمَلَٰٓئِكَةُ وَأُو۟لُوا۟ ٱلْعِلْمِ قَآئِمًۢا بِٱلْقِسْطِ ۚ لَآ إِلَٰهَ إِلَّا هُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
+      "إِنَّ ٱلدِّينَ عِندَ ٱللَّهِ ٱلْإِسْلَٰمُ ۗ وَمَا ٱخْتَلَفَ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَٰبَ إِلَّا مِنۢ بَعْدِ مَا جَآءَهُمُ ٱلْعِلْمُ بَغْيًۢا بَيْنَهُمْ ۗ وَمَن يَكْفُرْ بِـَٔايَٰتِ ٱللَّهِ فَإِنَّ ٱللَّهَ سَرِيعُ ٱلْحِسَابِ"
+    ],
+    "arTj": [
+      "شَهِدَ <span class=\"tj-silent\">ٱ</span><span class=\"tj-heavy\">للَّ</span>هُ أَ<span class=\"tj-ghunnah\">نّ</span>َهُۥ ل<span class=\"tj-madd\">َآ</span> إِلَـٰهَ إِلَّا هُوَ وَ<span class=\"tj-silent\">ٱ</span>لْمَلَ<span class=\"tj-madd\">ـٰٓ</span>ئِكَةُ وَأُ<span class=\"tj-silent\">وْ</span>لُو<span class=\"tj-silent\">اْ</span> <span class=\"tj-silent\">ٱ</span>لْعِلْمِ <span class=\"tj-heavy\">ق</span><span class=\"tj-madd\">َا</span>ٓئِم<span class=\"tj-ghunnah\">َۢا ب</span>ِ<span class=\"tj-silent\">ٱ</span>لْ<span class=\"tj-heavy\">قِ</span>سْ<span class=\"tj-heavy\">طِ</span>‌ۚ ل<span class=\"tj-madd\">َآ</span> إِلَـٰهَ إِلَّا هُوَ <span class=\"tj-silent\">ٱ</span>لْعَزِيزُ <span class=\"tj-silent\">ٱ</span>لْحَكِيمُ",
+      "إِ<span class=\"tj-ghunnah\">نّ</span>َ <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span>دِّينَ عِ<span class=\"tj-ghunnah\">ند</span>َ <span class=\"tj-silent\">ٱ</span><span class=\"tj-heavy\">للَّ</span>هِ <span class=\"tj-silent\">ٱ</span>لْإِسْلَـٰمُ‌ۗ وَمَا <span class=\"tj-silent\">ٱ</span><span class=\"tj-heavy\">خْ</span>تَلَفَ <span class=\"tj-silent\">ٱ</span>لَّذِينَ أُوتُو<span class=\"tj-silent\">اْ</span> <span class=\"tj-silent\">ٱ</span>لْكِتَـٰبَ إِلَّا م<span class=\"tj-ghunnah\">ِنۢ ب</span>َعْدِ مَا ج<span class=\"tj-madd\">َا</span>ٓءَهُمُ <span class=\"tj-silent\">ٱ</span>لْعِلْمُ بَ<span class=\"tj-heavy\">غْ</span>ي<span class=\"tj-ghunnah\">َۢا ب</span>َيْنَهُمْ‌ۗ وَم<span class=\"tj-ghunnah\">َن ي</span>َكْفُ<span class=\"tj-heavy\">رْ</span> بِـَٔـايَـٰتِ <span class=\"tj-silent\">ٱ</span>للَّهِ فَإِ<span class=\"tj-ghunnah\">نّ</span>َ <span class=\"tj-silent\">ٱ</span><span class=\"tj-heavy\">للَّ</span>هَ سَرِيعُ <span class=\"tj-silent\">ٱ</span>لْحِسَا<span class=\"tj-qalqalah\">ب</span>ِ"
+    ],
+    "sq": [
+      "All-llahu vërtetoi se nuk ka zot tjetër përveç Tij, e dhe engjëjt e ata që kanë dijeni, se Ai është Zbatues i drejtësisë. Nuk ka zot përveç Tij, Fuqiplotit, të Urtit.",
+      "Pa dyshim feja te All-llahu është Islami. U kundërshtuan ata që u është dhënë libri, pasi që u erdhi e vërteta, nga zilia mes vete. E kush mohon argumentet e All-llahut, (le ta dijë se) All-llahu (ia) llogaritë shpejtë."
+    ],
+    "audio": [
+      311,
+      312
+    ]
+  },
+  "p_3_26_27": {
+    "num": 3,
+    "name": "Ali Imran 3:26–27",
+    "shortName": "Ali Imran 26–27",
+    "sqName": "Sunduesi i pushtetit",
+    "arabicName": "آل عمران ٢٦–٢٧",
+    "isExcerpt": true,
+    "ayahNums": [
+      26,
+      27
+    ],
+    "tr": [
+      "Kulillāhumme mālikel-mulki tu'til-mulke men teshā'u ue tenzi‘ul-mulke mimmen teshā'u ue tu‘izzu men teshā'u ue tudhillu men teshā', bijedikel-khajr, inneke ‘alā kulli shej'in kadīr.",
+      "Tūlixhul-lejle fin-nehāri ue tūlixhun-nehāra fil-lejl, ue tukhrixhul-ḥejje minel-mejjiti ue tukhrixhul-mejjite minel-ḥejj, ue terzuku men teshā'u bighajri ḥisāb."
+    ],
+    "trTj": [
+      "<span class=\"tj-heavy\">K</span>ulillāhu<span class=\"tj-ghunnah\">mm</span>e mālikel-mulki tu'til-mulke me<span class=\"tj-ghunnah\">n t</span>esh<span class=\"tj-madd\">ā</span>'u ue te<span class=\"tj-ghunnah\">nz</span>i‘ul-mulke mi<span class=\"tj-ghunnah\">mm</span>e<span class=\"tj-ghunnah\">n t</span>esh<span class=\"tj-madd\">ā</span>'u ue tu‘izzu me<span class=\"tj-ghunnah\">n t</span>esh<span class=\"tj-madd\">ā</span>'u ue tudhillu me<span class=\"tj-ghunnah\">n t</span>esh<span class=\"tj-madd\">ā</span>', bijedikel-<span class=\"tj-heavy\">kh</span>ajr, i<span class=\"tj-ghunnah\">nn</span>eke ‘alā kulli shej'i<span class=\"tj-ghunnah\">n</span> <span class=\"tj-heavy\">k</span>adīr.",
+      "Tūlixhul-lejle fi<span class=\"tj-ghunnah\">n-n</span>ehāri ue tūlixhu<span class=\"tj-ghunnah\">n-n</span>ehā<span class=\"tj-heavy\">r</span>a fil-lejl, ue tu<span class=\"tj-heavy\">kh</span>rixhul-ḥejje minel-mejjiti ue tu<span class=\"tj-heavy\">kh</span>rixhul-mejjite minel-ḥejj, ue te<span class=\"tj-heavy\">r</span>zu<span class=\"tj-heavy\">k</span>u me<span class=\"tj-ghunnah\">n t</span>esh<span class=\"tj-madd\">ā</span>'u bi<span class=\"tj-heavy\">gh</span>ajri ḥisā<span class=\"tj-qalqalah\">b</span>."
+    ],
+    "ar": [
+      "قُلِ ٱللَّهُمَّ مَٰلِكَ ٱلْمُلْكِ تُؤْتِى ٱلْمُلْكَ مَن تَشَآءُ وَتَنزِعُ ٱلْمُلْكَ مِمَّن تَشَآءُ وَتُعِزُّ مَن تَشَآءُ وَتُذِلُّ مَن تَشَآءُ ۖ بِيَدِكَ ٱلْخَيْرُ ۖ إِنَّكَ عَلَىٰ كُلِّ شَىْءٍۢ قَدِيرٌۭ",
+      "تُولِجُ ٱلَّيْلَ فِى ٱلنَّهَارِ وَتُولِجُ ٱلنَّهَارَ فِى ٱلَّيْلِ ۖ وَتُخْرِجُ ٱلْحَىَّ مِنَ ٱلْمَيِّتِ وَتُخْرِجُ ٱلْمَيِّتَ مِنَ ٱلْحَىِّ ۖ وَتَرْزُقُ مَن تَشَآءُ بِغَيْرِ حِسَابٍۢ"
+    ],
+    "arTj": [
+      "<span class=\"tj-heavy\">قُ</span>لِ <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span>لَّهُ<span class=\"tj-ghunnah\">مّ</span>َ مَـٰلِكَ <span class=\"tj-silent\">ٱ</span>لْمُلْكِ تُؤْتِى <span class=\"tj-silent\">ٱ</span>لْمُلْكَ مَ<span class=\"tj-ghunnah\">ن ت</span>َش<span class=\"tj-madd\">َا</span>ٓءُ وَتَ<span class=\"tj-ghunnah\">نز</span>ِعُ <span class=\"tj-silent\">ٱ</span>لْمُلْكَ مِ<span class=\"tj-ghunnah\">مّ</span>َ<span class=\"tj-ghunnah\">ن ت</span>َش<span class=\"tj-madd\">َا</span>ٓءُ وَتُعِزُّ مَ<span class=\"tj-ghunnah\">ن ت</span>َش<span class=\"tj-madd\">َا</span>ٓءُ وَتُذِلُّ مَ<span class=\"tj-ghunnah\">ن ت</span>َش<span class=\"tj-madd\">َا</span>ٓءُ‌ۖ بِيَدِكَ <span class=\"tj-silent\">ٱ</span>لْ<span class=\"tj-heavy\">خَ</span>يْ<span class=\"tj-heavy\">رُ</span>‌ۖ إِ<span class=\"tj-ghunnah\">نّ</span>َكَ عَلَىٰ كُلِّ ش<span class=\"tj-ghunnah\">َىْءٍ ق</span>َدِي<span class=\"tj-heavy\">رٌ</span>",
+      "تُولِجُ <span class=\"tj-silent\">ٱ</span>لَّيْلَ فِى <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span><span class=\"tj-ghunnah\">نّ</span>َهَارِ وَتُولِجُ <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span><span class=\"tj-ghunnah\">نّ</span>َهَا<span class=\"tj-heavy\">رَ</span> فِى <span class=\"tj-silent\">ٱ</span>لَّيْلِ‌ۖ وَتُ<span class=\"tj-heavy\">خْ</span>رِجُ <span class=\"tj-silent\">ٱ</span>لْحَىَّ مِنَ <span class=\"tj-silent\">ٱ</span>لْمَيِّتِ وَتُ<span class=\"tj-heavy\">خْ</span>رِجُ <span class=\"tj-silent\">ٱ</span>لْمَيِّتَ مِنَ <span class=\"tj-silent\">ٱ</span>لْحَىِّ‌ۖ وَتَ<span class=\"tj-heavy\">رْ</span>زُ<span class=\"tj-heavy\">قُ</span> مَ<span class=\"tj-ghunnah\">ن ت</span>َش<span class=\"tj-madd\">َا</span>ٓءُ بِ<span class=\"tj-heavy\">غَ</span>يْرِ حِسَا<span class=\"tj-qalqalah\">ب</span>ٍ"
+    ],
+    "sq": [
+      "Thuaj: “O All-llah, Sundues i çdo sendi, Ti ia jep pushtetin atij që do, Ti ia heq prej dore pushtetin atij që do dhe e përul atë që do, e lartson atë që do. çdo e mirë është në dorën Tënde, vërtet, Ti ke mundësi për çdo gjë!”",
+      "Ti e fute natën në ditë dhe Ti e fute ditën në natë, Ti nxjerr nga i vdekuri të gjallin dhe nga i gjalli të vdekurin dhe Ti e begaton pa masë atë që do!"
+    ],
+    "audio": [
+      319,
+      320
+    ]
+  },
+  "p_3_64": {
+    "num": 3,
+    "name": "Ali Imran 3:64",
+    "shortName": "Ali Imran 3:64",
+    "sqName": "Fjala e përbashkët",
+    "arabicName": "آل عمران ٦٤",
+    "isExcerpt": true,
+    "ayahNums": [
+      64
+    ],
+    "tr": [
+      "Kul jā ehlel-kitābi te‘āleu ilā kelimetin seuā'im bejnenā ue bejnekum ellā ne‘bude illellāhe ue lā nushrike bihī shej'eu-ue lā jettekhidhe be‘ḍunā be‘ḍan erbābem min dūnillāh, fe'in teuelleu fekūlush-hedū bi'ennā muslimūn."
+    ],
+    "trTj": [
+      "<span class=\"tj-heavy\">K</span>ul j<span class=\"tj-madd\">ā</span> ehlel-kitābi te‘āleu ilā kelimeti<span class=\"tj-ghunnah\">n s</span>eu<span class=\"tj-madd\">ā</span>'i<span class=\"tj-ghunnah\">m b</span>ejnenā ue bejnekum ellā ne‘bude ille<span class=\"tj-heavy\">ll</span>āhe ue lā nushrike bihī shej'e<span class=\"tj-ghunnah\">u-ue</span> lā jette<span class=\"tj-heavy\">kh</span>idhe be‘<span class=\"tj-heavy\">ḍ</span>unā be‘<span class=\"tj-heavy\">ḍ</span>an e<span class=\"tj-heavy\">r</span>bābe<span class=\"tj-ghunnah\">m m</span>i<span class=\"tj-ghunnah\">n d</span>ūnillāh, fe'i<span class=\"tj-ghunnah\">n t</span>euelleu fe<span class=\"tj-heavy\">k</span>ūlush-hedū bi'e<span class=\"tj-ghunnah\">nn</span>ā muslimūn."
+    ],
+    "ar": [
+      "قُلْ يَٰٓأَهْلَ ٱلْكِتَٰبِ تَعَالَوْا۟ إِلَىٰ كَلِمَةٍۢ سَوَآءٍۭ بَيْنَنَا وَبَيْنَكُمْ أَلَّا نَعْبُدَ إِلَّا ٱللَّهَ وَلَا نُشْرِكَ بِهِۦ شَيْـًۭٔا وَلَا يَتَّخِذَ بَعْضُنَا بَعْضًا أَرْبَابًۭا مِّن دُونِ ٱللَّهِ ۚ فَإِن تَوَلَّوْا۟ فَقُولُوا۟ ٱشْهَدُوا۟ بِأَنَّا مُسْلِمُونَ"
+    ],
+    "arTj": [
+      "<span class=\"tj-heavy\">قُ</span>لْ يَ<span class=\"tj-madd\">ـٰٓ</span>أَهْلَ <span class=\"tj-silent\">ٱ</span>لْكِتَـٰبِ تَعَالَوْ<span class=\"tj-silent\">اْ</span> إِلَىٰ كَلِمَ<span class=\"tj-ghunnah\">ةٍ س</span>َو<span class=\"tj-madd\">َا</span>ٓ<span class=\"tj-ghunnah\">ءِۭ ب</span>َيْنَنَا وَبَيْنَكُمْ أَلَّا نَعْبُدَ إِلَّا <span class=\"tj-silent\">ٱ</span><span class=\"tj-heavy\">للَّ</span>هَ وَلَا نُشْرِكَ بِهِۦ شَيْـ<span class=\"tj-ghunnah\">ـًٔا و</span>َلَا يَتَّ<span class=\"tj-heavy\">خِ</span>ذَ بَعْ<span class=\"tj-heavy\">ضُ</span>نَا بَعْ<span class=\"tj-heavy\">ضً</span>ا أَ<span class=\"tj-heavy\">رْ</span>بَا<span class=\"tj-ghunnah\">بًا م</span>ِّ<span class=\"tj-ghunnah\">ن د</span>ُونِ <span class=\"tj-silent\">ٱ</span>للَّهِ‌ۚ فَإِ<span class=\"tj-ghunnah\">ن ت</span>َوَلَّوْ<span class=\"tj-silent\">اْ</span> فَ<span class=\"tj-heavy\">قُ</span>ولُو<span class=\"tj-silent\">اْ</span> <span class=\"tj-silent\">ٱ</span>شْهَدُو<span class=\"tj-silent\">اْ</span> بِأَ<span class=\"tj-ghunnah\">نّ</span>َا مُسْلِمُونَ"
+    ],
+    "sq": [
+      "Thuaju (o i dërguar): “‘O ithtarë të librit (Tevrat e Inxhil), ejani (të bashkohemi) te një fjalë që është e njejtë (e drejtë) mes nesh dhe mes jush: të mos adhurojmë, pos All-llahut, të mos ia bëjmë Atij asnjë send shok, të mos konsiderojmë njëri - tjetrin zotër pos All-llahut!” E në qoftë se ata refuzojnë, ju thoni: “Dëshmoni pra, se ne jemi muslimanë (besuam një Zot)!”"
+    ],
+    "audio": [
+      357
+    ]
+  },
+  "p_25_63_67": {
+    "num": 25,
+    "name": "El-Furkan 25:63–67",
+    "shortName": "El-Furkan 63–67",
+    "sqName": "Robërit e të Gjithëmëshirshmit",
+    "arabicName": "الفرقان ٦٣–٦٧",
+    "isExcerpt": true,
+    "ayahNums": [
+      63,
+      64,
+      65,
+      66,
+      67
+    ],
+    "tr": [
+      "Ue ‘ibādur-raḥmānil-ledhīne jemshūne ‘alel-erḍi heuneu-ue idhā khāṭabehumul-xhāhilūne kālū selāmā.",
+      "Uel-ledhīne jebītūne lirabbihim suxxhedeu-ue kijāmā.",
+      "Uel-ledhīne jekūlūne rabbenaṣrif ‘annā ‘adhābe xhehenneme inne ‘adhābehā kāne gharāmā.",
+      "Innehā sā'et mustekarrau-ue mukāmā.",
+      "Uel-ledhīne idhā enfekū lem jusrifū ue lem jekturū ue kāne bejne dhālike kauāmā."
+    ],
+    "trTj": [
+      "Ue ‘ibādu<span class=\"tj-heavy\">r</span>-<span class=\"tj-heavy\">r</span>aḥmānil-ledhīne jemshūne ‘alel-e<span class=\"tj-heavy\">r</span><span class=\"tj-heavy\">ḍ</span>i heune<span class=\"tj-ghunnah\">u-ue</span> idhā <span class=\"tj-heavy\">kh</span>ā<span class=\"tj-heavy\">ṭ</span>abehumul-xhāhilūne <span class=\"tj-heavy\">k</span>ālū selāmā.",
+      "Uel-ledhīne jebītūne li<span class=\"tj-heavy\">r</span>abbihim suxxhede<span class=\"tj-ghunnah\">u-ue</span> <span class=\"tj-heavy\">k</span>ijāmā.",
+      "Uel-ledhīne je<span class=\"tj-heavy\">k</span>ūlūne <span class=\"tj-heavy\">r</span>abbena<span class=\"tj-heavy\">ṣ</span>rif ‘a<span class=\"tj-ghunnah\">nn</span>ā ‘adhābe xhehe<span class=\"tj-ghunnah\">nn</span>eme i<span class=\"tj-ghunnah\">nn</span>e ‘adhābehā kāne <span class=\"tj-heavy\">gh</span>a<span class=\"tj-heavy\">r</span>āmā.",
+      "I<span class=\"tj-ghunnah\">nn</span>ehā s<span class=\"tj-madd\">ā</span>'et muste<span class=\"tj-heavy\">k</span>a<span class=\"tj-heavy\">rr</span>a<span class=\"tj-ghunnah\">u-ue</span> mu<span class=\"tj-heavy\">k</span>āmā.",
+      "Uel-ledhīne idh<span class=\"tj-madd\">ā</span> e<span class=\"tj-ghunnah\">nf</span>e<span class=\"tj-heavy\">k</span>ū lem jus<span class=\"tj-heavy\">r</span>ifū ue lem je<span class=\"tj-qalqalah\">k</span>tu<span class=\"tj-heavy\">r</span>ū ue kāne bejne dhālike <span class=\"tj-heavy\">k</span>auāmā."
+    ],
+    "ar": [
+      "وَعِبَادُ ٱلرَّحْمَٰنِ ٱلَّذِينَ يَمْشُونَ عَلَى ٱلْأَرْضِ هَوْنًۭا وَإِذَا خَاطَبَهُمُ ٱلْجَٰهِلُونَ قَالُوا۟ سَلَٰمًۭا",
+      "وَٱلَّذِينَ يَبِيتُونَ لِرَبِّهِمْ سُجَّدًۭا وَقِيَٰمًۭا",
+      "وَٱلَّذِينَ يَقُولُونَ رَبَّنَا ٱصْرِفْ عَنَّا عَذَابَ جَهَنَّمَ ۖ إِنَّ عَذَابَهَا كَانَ غَرَامًا",
+      "إِنَّهَا سَآءَتْ مُسْتَقَرًّۭا وَمُقَامًۭا",
+      "وَٱلَّذِينَ إِذَآ أَنفَقُوا۟ لَمْ يُسْرِفُوا۟ وَلَمْ يَقْتُرُوا۟ وَكَانَ بَيْنَ ذَٰلِكَ قَوَامًۭا"
+    ],
+    "arTj": [
+      "وَعِبَادُ <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span><span class=\"tj-heavy\">رَّ</span>حْمَـٰنِ <span class=\"tj-silent\">ٱ</span>لَّذِينَ يَمْشُونَ عَلَى <span class=\"tj-silent\">ٱ</span>لْأَ<span class=\"tj-heavy\">رْ</span><span class=\"tj-heavy\">ضِ</span> هَوْ<span class=\"tj-ghunnah\">نًا و</span>َإِذَا <span class=\"tj-heavy\">خَ</span>ا<span class=\"tj-heavy\">طَ</span>بَهُمُ <span class=\"tj-silent\">ٱ</span>لْجَـٰهِلُونَ <span class=\"tj-heavy\">قَ</span>الُو<span class=\"tj-silent\">اْ</span> سَلَـٰمًا",
+      "وَ<span class=\"tj-silent\">ٱ</span>لَّذِينَ يَبِيتُونَ لِ<span class=\"tj-heavy\">رَ</span>بِّهِمْ سُجَّ<span class=\"tj-ghunnah\">دًا و</span>َ<span class=\"tj-heavy\">قِ</span>يَـٰمًا",
+      "وَ<span class=\"tj-silent\">ٱ</span>لَّذِينَ يَ<span class=\"tj-heavy\">قُ</span>ولُونَ <span class=\"tj-heavy\">رَ</span>بَّنَا <span class=\"tj-silent\">ٱ</span><span class=\"tj-heavy\">صْ</span>رِفْ عَ<span class=\"tj-ghunnah\">نّ</span>َا عَذَابَ جَهَ<span class=\"tj-ghunnah\">نّ</span>َمَ‌ۖ إِ<span class=\"tj-ghunnah\">نّ</span>َ عَذَابَهَا كَانَ <span class=\"tj-heavy\">غَ</span><span class=\"tj-heavy\">رَ</span>امًا",
+      "إِ<span class=\"tj-ghunnah\">نّ</span>َهَا س<span class=\"tj-madd\">َا</span>ٓءَتْ مُسْتَ<span class=\"tj-heavy\">قَ</span><span class=\"tj-heavy\">ر</span><span class=\"tj-ghunnah\">ًّا و</span>َمُ<span class=\"tj-heavy\">قَ</span>امًا",
+      "وَ<span class=\"tj-silent\">ٱ</span>لَّذِينَ إِذ<span class=\"tj-madd\">َآ</span> أَ<span class=\"tj-ghunnah\">نف</span>َ<span class=\"tj-heavy\">قُ</span>و<span class=\"tj-silent\">اْ</span> لَمْ يُسْرِفُو<span class=\"tj-silent\">اْ</span> وَلَمْ يَ<span class=\"tj-qalqalah\">قْ</span>تُ<span class=\"tj-heavy\">رُ</span>و<span class=\"tj-silent\">اْ</span> وَكَانَ بَيْنَ ذَٲلِكَ <span class=\"tj-heavy\">قَ</span>وَامًا"
+    ],
+    "sq": [
+      "E robërit e Zotit janë ata që ecin nëpër tokë të qetë, e kur atyre me fjalë u drejtohen injorantët, ata thonë: “Paqe!”",
+      "Dhe që për hirë të Zotit të tyre natën e alojnë duke bërë sexhde dhe duke qëndruar në këmbë (falen).",
+      "Edhe ata që thonë: “Zoti ynë, largoje prej nesh vuajtjen e Xhehennemit, e s’ka dyshim se vuajtja në të është gjëja më e rëndë”.",
+      "Ai, vërtet është vendqëndrim i keq.",
+      "Edhe ata që kur shpenzojnë nuk e teprojnë e as nuk janë dorështrënguar, po mbajnë mesataren e janë të matur."
+    ],
+    "audio": [
+      2918,
+      2919,
+      2920,
+      2921,
+      2922
+    ]
+  },
+  "p_25_74_77": {
+    "num": 25,
+    "name": "El-Furkan 25:74–77",
+    "shortName": "El-Furkan 74–77",
+    "sqName": "Lutja për familjen",
+    "arabicName": "الفرقان ٧٤–٧٧",
+    "isExcerpt": true,
+    "ayahNums": [
+      74,
+      75,
+      76,
+      77
+    ],
+    "tr": [
+      "Uel-ledhīne jekūlūne rabbenā heb lenā min ezuāxhinā ue dhurrijjātinā kurrate e‘juniu-uexh‘alnā lil-muttekīne imāmā.",
+      "Ulā'ike juxhzeunel-ghurfete bimā ṣaberū ue julekkaune fīhā teḥijjeteu-ue selāmā.",
+      "Khālidīne fīhā, ḥasunet mustekarrau-ue mukāmā.",
+      "Kul mā je‘be'u bikum rabbī leulā du‘ā'ukum, fekad kedhdhebtum feseufe jekūnu lizāmā."
+    ],
+    "trTj": [
+      "Uel-ledhīne je<span class=\"tj-heavy\">k</span>ūlūne <span class=\"tj-heavy\">r</span>abbenā he<span class=\"tj-qalqalah\">b</span> lenā min ezuāxhinā ue dhu<span class=\"tj-heavy\">rr</span>ijjātinā <span class=\"tj-heavy\">k</span>u<span class=\"tj-heavy\">rr</span>ate e‘juni<span class=\"tj-ghunnah\">u-ue</span>xh‘alnā lil-mutte<span class=\"tj-heavy\">k</span>īne imāmā.",
+      "Ul<span class=\"tj-madd\">ā</span>'ike juxhzeunel-<span class=\"tj-heavy\">gh</span>u<span class=\"tj-heavy\">r</span>fete bimā <span class=\"tj-heavy\">ṣ</span>abe<span class=\"tj-heavy\">r</span>ū ue jule<span class=\"tj-heavy\">kk</span>aune fīhā teḥijjete<span class=\"tj-ghunnah\">u-ue</span> selāmā.",
+      "<span class=\"tj-heavy\">Kh</span>ālidīne fīhā, ḥasunet muste<span class=\"tj-heavy\">k</span>a<span class=\"tj-heavy\">rr</span>a<span class=\"tj-ghunnah\">u-ue</span> mu<span class=\"tj-heavy\">k</span>āmā.",
+      "<span class=\"tj-heavy\">K</span>ul mā je‘be'u bikum <span class=\"tj-heavy\">r</span>abbī leulā du‘<span class=\"tj-madd\">ā</span>'ukum, fe<span class=\"tj-heavy\">k</span>a<span class=\"tj-qalqalah\">d</span> kedhdhe<span class=\"tj-qalqalah\">b</span>tum feseufe jekūnu lizāmā."
+    ],
+    "ar": [
+      "وَٱلَّذِينَ يَقُولُونَ رَبَّنَا هَبْ لَنَا مِنْ أَزْوَٰجِنَا وَذُرِّيَّٰتِنَا قُرَّةَ أَعْيُنٍۢ وَٱجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا",
+      "أُو۟لَٰٓئِكَ يُجْزَوْنَ ٱلْغُرْفَةَ بِمَا صَبَرُوا۟ وَيُلَقَّوْنَ فِيهَا تَحِيَّةًۭ وَسَلَٰمًا",
+      "خَٰلِدِينَ فِيهَا ۚ حَسُنَتْ مُسْتَقَرًّۭا وَمُقَامًۭا",
+      "قُلْ مَا يَعْبَؤُا۟ بِكُمْ رَبِّى لَوْلَا دُعَآؤُكُمْ ۖ فَقَدْ كَذَّبْتُمْ فَسَوْفَ يَكُونُ لِزَامًۢا"
+    ],
+    "arTj": [
+      "وَ<span class=\"tj-silent\">ٱ</span>لَّذِينَ يَ<span class=\"tj-heavy\">قُ</span>ولُونَ <span class=\"tj-heavy\">رَ</span>بَّنَا هَ<span class=\"tj-qalqalah\">بْ</span> لَنَا مِنْ أَزْوَٲجِنَا وَذُرِّيَّـٰتِنَا <span class=\"tj-heavy\">قُ</span><span class=\"tj-heavy\">رَّ</span>ةَ أَعْيُ<span class=\"tj-ghunnah\">نٍ و</span>َ<span class=\"tj-silent\">ٱ</span><span class=\"tj-qalqalah\">جْ</span>عَلْنَا لِلْمُتَّ<span class=\"tj-heavy\">قِ</span>ينَ إِمَامًا",
+      "أُ<span class=\"tj-silent\">وْ</span>لَ<span class=\"tj-madd\">ـٰٓ</span>ئِكَ يُ<span class=\"tj-qalqalah\">جْ</span>زَوْنَ <span class=\"tj-silent\">ٱ</span>لْ<span class=\"tj-heavy\">غُ</span><span class=\"tj-heavy\">رْ</span>فَةَ بِمَا <span class=\"tj-heavy\">صَ</span>بَ<span class=\"tj-heavy\">رُ</span>و<span class=\"tj-silent\">اْ</span> وَيُلَ<span class=\"tj-heavy\">قَّ</span>وْنَ فِيهَا تَحِيَّ<span class=\"tj-ghunnah\">ةً و</span>َسَلَـٰمًا",
+      "<span class=\"tj-heavy\">خَ</span>ـٰلِدِينَ فِيهَا‌ۚ حَسُنَتْ مُسْتَ<span class=\"tj-heavy\">قَ</span><span class=\"tj-heavy\">ر</span><span class=\"tj-ghunnah\">ًّا و</span>َمُ<span class=\"tj-heavy\">قَ</span>امًا",
+      "<span class=\"tj-heavy\">قُ</span>لْ مَا يَعْبَؤُ<span class=\"tj-silent\">اْ</span> بِكُمْ <span class=\"tj-heavy\">رَ</span>بِّى لَوْلَا دُع<span class=\"tj-madd\">َا</span>ٓؤُكُمْ‌ۖ فَ<span class=\"tj-heavy\">قَ</span><span class=\"tj-qalqalah\">دْ</span> كَذَّ<span class=\"tj-qalqalah\">بْ</span>تُمْ فَسَوْفَ يَكُونُ لِزَامَۢا"
+    ],
+    "sq": [
+      "Edhe ata që thonë: “Zoti ynë, na bën që të jemi të gëzuar me (punën) e grave tona dhe pasardhsve tanë, neve na bën shembull për të devotshmit”.",
+      "Për shkak se duruan, të tillët shpërblehen me një shkallë të lartë (Xhennet) dhe aty priten me përshëndetje të selamit.",
+      "Aty janë përgjithmonë, e sa vendqëndrim dhe vendbanim i mirë është ai.",
+      "Thuaj: “zoti im as nuk do të kujdesej për ju, sikur të mos ishte lutja juaj (kur gjendeni në vështirësi, ose sikur të mos ishit të thirur të besoni), e ju përgënjeshtruat, andaj dënnimi do t’ju jetë i pandërprerë”."
+    ],
+    "audio": [
+      2929,
+      2930,
+      2931,
+      2932
+    ]
+  },
+  "p_31_12_15": {
+    "num": 31,
+    "name": "Lukman 31:12–15",
+    "shortName": "Lukman 12–15",
+    "sqName": "Urtësia & prindërit",
+    "arabicName": "لقمان ١٢–١٥",
+    "isExcerpt": true,
+    "ayahNums": [
+      12,
+      13,
+      14,
+      15
+    ],
+    "tr": [
+      "Ue lekad ātejnā lukmānel-ḥikmete enishkur lillāh, ue mej-jeshkur fe'innemā jeshkuru linefsih, ue men kefera fe'innallāhe ghanijjun ḥemīd.",
+      "Ue idh kāle lukmānu libnihī ue hue je‘iẓuhū jā bunejje lā tushrik billāh, innesh-shirke leẓulmun ‘aẓīm.",
+      "Ue ueṣṣajnel-insāne biuālidejhi ḥemelet-hu ummuhū uehnen ‘alā uehniu-ue fiṣāluhū fī ‘āmejni enishkur lī ue liuālidejke ilejjel-meṣīr.",
+      "Ue in xhāhedāke ‘alā en tushrike bī mā lejse leke bihī ‘ilmun felā tuṭi‘humā ue ṣāḥibhumā fid-dunjā me‘rūfeu-uettebi‘ sebīle men enābe ilejj, thumme ilejje merxhi‘ukum fe'unebbi'ukum bimā kuntum te‘melūn."
+    ],
+    "trTj": [
+      "Ue le<span class=\"tj-heavy\">k</span>a<span class=\"tj-qalqalah\">d</span> ātejnā lu<span class=\"tj-qalqalah\">k</span>mānel-ḥikmete enishkur lillāh, ue me<span class=\"tj-ghunnah\">j-j</span>eshkur fe'i<span class=\"tj-ghunnah\">nn</span>emā jeshkuru linefsih, ue me<span class=\"tj-ghunnah\">n k</span>efe<span class=\"tj-heavy\">r</span>a fe'i<span class=\"tj-ghunnah\">nn</span>a<span class=\"tj-heavy\">ll</span>āhe <span class=\"tj-heavy\">gh</span>anijjun ḥemī<span class=\"tj-qalqalah\">d</span>.",
+      "Ue idh <span class=\"tj-heavy\">k</span>āle lu<span class=\"tj-qalqalah\">k</span>mānu li<span class=\"tj-qalqalah\">b</span>nihī ue hue je‘i<span class=\"tj-heavy\">ẓ</span>uhū jā bunejje lā tushrik billāh, i<span class=\"tj-ghunnah\">nn</span>esh-shirke le<span class=\"tj-heavy\">ẓ</span>ulmun ‘a<span class=\"tj-heavy\">ẓ</span>īm.",
+      "Ue ue<span class=\"tj-heavy\">ṣṣ</span>ajnel-i<span class=\"tj-ghunnah\">ns</span>āne biuālidejhi ḥemelet-hu u<span class=\"tj-ghunnah\">mm</span>uhū uehnen ‘alā uehni<span class=\"tj-ghunnah\">u-ue</span> fi<span class=\"tj-heavy\">ṣ</span>āluhū fī ‘āmejni enishkur lī ue liuālidejke ilejjel-me<span class=\"tj-heavy\">ṣ</span>īr.",
+      "Ue i<span class=\"tj-ghunnah\">n xh</span>āhedāke ‘al<span class=\"tj-madd\">ā</span> e<span class=\"tj-ghunnah\">n t</span>ushrike bī mā lejse leke bihī ‘ilmu<span class=\"tj-ghunnah\">n f</span>elā tu<span class=\"tj-heavy\">ṭ</span>i‘humā ue <span class=\"tj-heavy\">ṣ</span>āḥi<span class=\"tj-qalqalah\">b</span>humā fid-dunjā me‘<span class=\"tj-heavy\">r</span>ūfe<span class=\"tj-ghunnah\">u-ue</span>ttebi‘ sebīle men enābe ilejj, thu<span class=\"tj-ghunnah\">mm</span>e ilejje me<span class=\"tj-heavy\">r</span>xhi‘ukum fe'unebbi'uku<span class=\"tj-ghunnah\">m b</span>imā ku<span class=\"tj-ghunnah\">nt</span>um te‘melūn."
+    ],
+    "ar": [
+      "وَلَقَدْ ءَاتَيْنَا لُقْمَٰنَ ٱلْحِكْمَةَ أَنِ ٱشْكُرْ لِلَّهِ ۚ وَمَن يَشْكُرْ فَإِنَّمَا يَشْكُرُ لِنَفْسِهِۦ ۖ وَمَن كَفَرَ فَإِنَّ ٱللَّهَ غَنِىٌّ حَمِيدٌۭ",
+      "وَإِذْ قَالَ لُقْمَٰنُ لِٱبْنِهِۦ وَهُوَ يَعِظُهُۥ يَٰبُنَىَّ لَا تُشْرِكْ بِٱللَّهِ ۖ إِنَّ ٱلشِّرْكَ لَظُلْمٌ عَظِيمٌۭ",
+      "وَوَصَّيْنَا ٱلْإِنسَٰنَ بِوَٰلِدَيْهِ حَمَلَتْهُ أُمُّهُۥ وَهْنًا عَلَىٰ وَهْنٍۢ وَفِصَٰلُهُۥ فِى عَامَيْنِ أَنِ ٱشْكُرْ لِى وَلِوَٰلِدَيْكَ إِلَىَّ ٱلْمَصِيرُ",
+      "وَإِن جَٰهَدَاكَ عَلَىٰٓ أَن تُشْرِكَ بِى مَا لَيْسَ لَكَ بِهِۦ عِلْمٌۭ فَلَا تُطِعْهُمَا ۖ وَصَاحِبْهُمَا فِى ٱلدُّنْيَا مَعْرُوفًۭا ۖ وَٱتَّبِعْ سَبِيلَ مَنْ أَنَابَ إِلَىَّ ۚ ثُمَّ إِلَىَّ مَرْجِعُكُمْ فَأُنَبِّئُكُم بِمَا كُنتُمْ تَعْمَلُونَ"
+    ],
+    "arTj": [
+      "وَلَ<span class=\"tj-heavy\">قَ</span><span class=\"tj-qalqalah\">دْ</span> ءَاتَيْنَا لُ<span class=\"tj-qalqalah\">قْ</span>مَـٰنَ <span class=\"tj-silent\">ٱ</span>لْحِكْمَةَ أَنِ <span class=\"tj-silent\">ٱ</span>شْكُ<span class=\"tj-heavy\">رْ</span> لِلَّهِ‌ۚ وَم<span class=\"tj-ghunnah\">َن ي</span>َشْكُ<span class=\"tj-heavy\">رْ</span> فَإِ<span class=\"tj-ghunnah\">نّ</span>َمَا يَشْكُ<span class=\"tj-heavy\">رُ</span> لِنَفْسِهِۦ‌ۖ وَمَ<span class=\"tj-ghunnah\">ن ك</span>َفَ<span class=\"tj-heavy\">رَ</span> فَإِ<span class=\"tj-ghunnah\">نّ</span>َ <span class=\"tj-silent\">ٱ</span><span class=\"tj-heavy\">للَّ</span>هَ <span class=\"tj-heavy\">غَ</span>نِىٌّ حَمِي<span class=\"tj-qalqalah\">د</span>ٌ",
+      "وَإِذْ <span class=\"tj-heavy\">قَ</span>الَ لُ<span class=\"tj-qalqalah\">قْ</span>مَـٰنُ لِ<span class=\"tj-silent\">ٱ</span><span class=\"tj-qalqalah\">بْ</span>نِهِۦ وَهُوَ يَعِ<span class=\"tj-heavy\">ظُ</span>هُۥ يَـٰبُنَىَّ لَا تُشْرِكْ بِ<span class=\"tj-silent\">ٱ</span>للَّهِ‌ۖ إِ<span class=\"tj-ghunnah\">نّ</span>َ <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span>شِّرْكَ لَ<span class=\"tj-heavy\">ظُ</span>لْمٌ عَ<span class=\"tj-heavy\">ظ</span>ِيمٌ",
+      "وَوَ<span class=\"tj-heavy\">صَّ</span>يْنَا <span class=\"tj-silent\">ٱ</span>لْإِ<span class=\"tj-ghunnah\">نس</span>َـٰنَ بِوَٲلِدَيْهِ حَمَلَتْهُ أُ<span class=\"tj-ghunnah\">مّ</span>ُهُۥ وَهْنًا عَلَىٰ وَهْ<span class=\"tj-ghunnah\">نٍ و</span>َفِ<span class=\"tj-heavy\">صَ</span>ـٰلُهُۥ فِى عَامَيْنِ أَنِ <span class=\"tj-silent\">ٱ</span>شْكُ<span class=\"tj-heavy\">رْ</span> لِى وَلِوَٲلِدَيْكَ إِلَىَّ <span class=\"tj-silent\">ٱ</span>لْمَ<span class=\"tj-heavy\">ص</span>ِي<span class=\"tj-heavy\">رُ</span>",
+      "وَإِ<span class=\"tj-ghunnah\">ن ج</span>َـٰهَدَاكَ عَلَ<span class=\"tj-madd\">ىٰٓ</span> أَ<span class=\"tj-ghunnah\">ن ت</span>ُشْرِكَ بِى مَا لَيْسَ لَكَ بِهِۦ عِلْ<span class=\"tj-ghunnah\">مٌ ف</span>َلَا تُ<span class=\"tj-heavy\">طِ</span>عْهُمَا‌ۖ وَ<span class=\"tj-heavy\">صَ</span>احِ<span class=\"tj-qalqalah\">بْ</span>هُمَا فِى <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span>دُّنْيَا مَعْ<span class=\"tj-heavy\">رُ</span>و<span class=\"tj-ghunnah\">فًا‌ۖ و</span>َ<span class=\"tj-silent\">ٱ</span>تَّبِعْ سَبِيلَ مَنْ أَنَابَ إِلَىَّ‌ۚ ثُ<span class=\"tj-ghunnah\">مّ</span>َ إِلَىَّ مَ<span class=\"tj-heavy\">رْ</span>جِعُكُمْ فَأُنَبِّئُك<span class=\"tj-ghunnah\">ُم ب</span>ِمَا كُ<span class=\"tj-ghunnah\">نت</span>ُمْ تَعْمَلُونَ"
+    ],
+    "sq": [
+      "Ne i patëm dhënë Llukmanit mençuri të përsosur (e i thamë): Të falënderosh All-llahun, e kush falënderon, e Mira e ati falënderimi i takon atij, e kush refuzon (edhe ai e ka për vete), në të vërtet, All-llahu nuk ka nevojë (për falënderimin e tij) pse Ai vetë është i lavdishëm.",
+      "(prkujtoju popullit tënd) Kur Llukmani duke e këshilluar, birit të vetr i tha: “O djali im, mos i përshkruaj All-llahut shok, sepse idhujtaria është padrejtësi më e madhe!”",
+      "Ne njeriun e kemi urdhëruar për (sjellje të mira ndaj) prindërit të vet, sepse nëna e vet atë e barti me mund pas mundi dhe pas dy viteve ia ndau gjinin. (e porositëm) Të jeshë mirënjohës ndaj Meje dhe ndaj dy prindërve tu, pse vetëm te Unë kthimi juaj.",
+      "E nse ata të dy tentojnë ë ti të më përshkruash Mua shok, për çka ti nuk ke kurrfarë fakti, atëherë mos i respekto ata, o në çështjet e jetës së kësaj bote të keshë mirëkuptim ndaj tyre, e ti ndiqe rrugën e atij që është i kthyer kah Unë, mande kthimi juaj është te Unë, e Unë do t’ju njoftoj për atë që keni punuar."
+    ],
+    "audio": [
+      3481,
+      3482,
+      3483,
+      3484
+    ]
+  },
+  "p_31_16_19": {
+    "num": 31,
+    "name": "Lukman 31:16–19",
+    "shortName": "Lukman 16–19",
+    "sqName": "Namazi & modestia",
+    "arabicName": "لقمان ١٦–١٩",
+    "isExcerpt": true,
+    "ayahNums": [
+      16,
+      17,
+      18,
+      19
+    ],
+    "tr": [
+      "Jā bunejje innehā in teku mithkāle ḥebbetim min khardelin fetekun fī ṣakhratin eu fis-semāuāti eu fil-erḍi je'ti bihallāh, innallāhe leṭīfun khabīr.",
+      "Jā bunejje ekimiṣ-ṣalāte ue'mur bil-me‘rūfi uenhe ‘anil-munkeri ueṣbir ‘alā mā eṣābek, inne dhālike min ‘azmil-umūr.",
+      "Ue lā tuṣa‘‘ir khadduke lin-nāsi ue lā temshi fil-erḍi meraḥā, innallāhe lā juḥibbu kulle mukhtālin fekhūr.",
+      "Uekṣid fī meshjike ueghḍuḍ min ṣautik, inne enkeral-eṣuāti leṣautul-ḥemīr."
+    ],
+    "trTj": [
+      "Jā bunejje i<span class=\"tj-ghunnah\">nn</span>eh<span class=\"tj-madd\">ā</span> i<span class=\"tj-ghunnah\">n t</span>eku mith<span class=\"tj-heavy\">k</span>āle ḥebbeti<span class=\"tj-ghunnah\">m m</span>in <span class=\"tj-heavy\">kh</span>a<span class=\"tj-heavy\">r</span>deli<span class=\"tj-ghunnah\">n f</span>eteku<span class=\"tj-ghunnah\">n f</span>ī <span class=\"tj-heavy\">ṣ</span>a<span class=\"tj-heavy\">kh</span><span class=\"tj-heavy\">r</span>atin eu fis-semāuāti eu fil-e<span class=\"tj-heavy\">r</span><span class=\"tj-heavy\">ḍ</span>i je'ti biha<span class=\"tj-heavy\">ll</span>āh, i<span class=\"tj-ghunnah\">nn</span>a<span class=\"tj-heavy\">ll</span>āhe le<span class=\"tj-heavy\">ṭ</span>īfun <span class=\"tj-heavy\">kh</span>abīr.",
+      "Jā bunejje e<span class=\"tj-heavy\">k</span>imi<span class=\"tj-heavy\">ṣ</span>-<span class=\"tj-heavy\">ṣ</span>alāte ue'mur bil-me‘<span class=\"tj-heavy\">r</span>ūfi uenhe ‘anil-mu<span class=\"tj-ghunnah\">nk</span>eri ue<span class=\"tj-heavy\">ṣ</span>bir ‘alā m<span class=\"tj-madd\">ā</span> e<span class=\"tj-heavy\">ṣ</span>ābek, i<span class=\"tj-ghunnah\">nn</span>e dhālike min ‘azmil-umūr.",
+      "Ue lā tu<span class=\"tj-heavy\">ṣ</span>a‘‘ir <span class=\"tj-heavy\">kh</span>adduke li<span class=\"tj-ghunnah\">n-n</span>āsi ue lā temshi fil-e<span class=\"tj-heavy\">r</span><span class=\"tj-heavy\">ḍ</span>i me<span class=\"tj-heavy\">r</span>aḥā, i<span class=\"tj-ghunnah\">nn</span>a<span class=\"tj-heavy\">ll</span>āhe lā juḥibbu kulle mu<span class=\"tj-heavy\">kh</span>tālin fe<span class=\"tj-heavy\">kh</span>ūr.",
+      "Ue<span class=\"tj-qalqalah\">k</span><span class=\"tj-heavy\">ṣ</span>i<span class=\"tj-qalqalah\">d</span> fī meshjike ue<span class=\"tj-heavy\">gh</span><span class=\"tj-heavy\">ḍ</span>u<span class=\"tj-heavy\">ḍ</span> mi<span class=\"tj-ghunnah\">n</span> <span class=\"tj-heavy\">ṣ</span>autik, i<span class=\"tj-ghunnah\">nn</span>e e<span class=\"tj-ghunnah\">nk</span>e<span class=\"tj-heavy\">r</span>al-e<span class=\"tj-heavy\">ṣ</span>uāti le<span class=\"tj-heavy\">ṣ</span>autul-ḥemīr."
+    ],
+    "ar": [
+      "يَٰبُنَىَّ إِنَّهَآ إِن تَكُ مِثْقَالَ حَبَّةٍۢ مِّنْ خَرْدَلٍۢ فَتَكُن فِى صَخْرَةٍ أَوْ فِى ٱلسَّمَٰوَٰتِ أَوْ فِى ٱلْأَرْضِ يَأْتِ بِهَا ٱللَّهُ ۚ إِنَّ ٱللَّهَ لَطِيفٌ خَبِيرٌۭ",
+      "يَٰبُنَىَّ أَقِمِ ٱلصَّلَوٰةَ وَأْمُرْ بِٱلْمَعْرُوفِ وَٱنْهَ عَنِ ٱلْمُنكَرِ وَٱصْبِرْ عَلَىٰ مَآ أَصَابَكَ ۖ إِنَّ ذَٰلِكَ مِنْ عَزْمِ ٱلْأُمُورِ",
+      "وَلَا تُصَعِّرْ خَدَّكَ لِلنَّاسِ وَلَا تَمْشِ فِى ٱلْأَرْضِ مَرَحًا ۖ إِنَّ ٱللَّهَ لَا يُحِبُّ كُلَّ مُخْتَالٍۢ فَخُورٍۢ",
+      "وَٱقْصِدْ فِى مَشْيِكَ وَٱغْضُضْ مِن صَوْتِكَ ۚ إِنَّ أَنكَرَ ٱلْأَصْوَٰتِ لَصَوْتُ ٱلْحَمِيرِ"
+    ],
+    "arTj": [
+      "يَـٰبُنَىَّ إِ<span class=\"tj-ghunnah\">نّ</span>َه<span class=\"tj-madd\">َآ</span> إِ<span class=\"tj-ghunnah\">ن ت</span>َكُ مِثْ<span class=\"tj-heavy\">قَ</span>الَ حَبَّ<span class=\"tj-ghunnah\">ةٍ م</span>ِّنْ <span class=\"tj-heavy\">خَ</span><span class=\"tj-heavy\">رْ</span>دَ<span class=\"tj-ghunnah\">لٍ ف</span>َتَكُ<span class=\"tj-ghunnah\">ن ف</span>ِى <span class=\"tj-heavy\">صَ</span><span class=\"tj-heavy\">خْ</span><span class=\"tj-heavy\">رَ</span>ةٍ أَوْ فِى <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span>سَّمَـٰوَٲتِ أَوْ فِى <span class=\"tj-silent\">ٱ</span>لْأَ<span class=\"tj-heavy\">رْ</span><span class=\"tj-heavy\">ضِ</span> يَأْتِ بِهَا <span class=\"tj-silent\">ٱ</span><span class=\"tj-heavy\">للَّ</span>هُ‌ۚ إِ<span class=\"tj-ghunnah\">نّ</span>َ <span class=\"tj-silent\">ٱ</span><span class=\"tj-heavy\">للَّ</span>هَ لَ<span class=\"tj-heavy\">طِ</span>يفٌ <span class=\"tj-heavy\">خَ</span>بِي<span class=\"tj-heavy\">رٌ</span>",
+      "يَـٰبُنَىَّ أَ<span class=\"tj-heavy\">قِ</span>مِ <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span><span class=\"tj-heavy\">صَّ</span>لَ<span class=\"tj-silent\">و</span>ٲةَ وَأْمُ<span class=\"tj-heavy\">رْ</span> بِ<span class=\"tj-silent\">ٱ</span>لْمَعْ<span class=\"tj-heavy\">رُ</span>وفِ وَ<span class=\"tj-silent\">ٱ</span>نْهَ عَنِ <span class=\"tj-silent\">ٱ</span>لْمُ<span class=\"tj-ghunnah\">نك</span>َرِ وَ<span class=\"tj-silent\">ٱ</span><span class=\"tj-heavy\">صْ</span>بِرْ عَلَىٰ م<span class=\"tj-madd\">َآ</span> أَ<span class=\"tj-heavy\">صَ</span>ابَكَ‌ۖ إِ<span class=\"tj-ghunnah\">نّ</span>َ ذَٲلِكَ مِنْ عَزْمِ <span class=\"tj-silent\">ٱ</span>لْأُمُورِ",
+      "وَلَا تُ<span class=\"tj-heavy\">صَ</span>عِّرْ <span class=\"tj-heavy\">خَ</span>دَّكَ لِل<span class=\"tj-ghunnah\">نّ</span>َاسِ وَلَا تَمْشِ فِى <span class=\"tj-silent\">ٱ</span>لْأَ<span class=\"tj-heavy\">رْ</span><span class=\"tj-heavy\">ضِ</span> مَ<span class=\"tj-heavy\">رَ</span>حًا‌ۖ إِ<span class=\"tj-ghunnah\">نّ</span>َ <span class=\"tj-silent\">ٱ</span><span class=\"tj-heavy\">للَّ</span>هَ لَا يُحِبُّ كُلَّ مُ<span class=\"tj-heavy\">خْ</span>تَا<span class=\"tj-ghunnah\">لٍ ف</span>َ<span class=\"tj-heavy\">خ</span>ُورٍ",
+      "وَ<span class=\"tj-silent\">ٱ</span><span class=\"tj-qalqalah\">قْ</span><span class=\"tj-heavy\">صِ</span><span class=\"tj-qalqalah\">دْ</span> فِى مَشْيِكَ وَ<span class=\"tj-silent\">ٱ</span><span class=\"tj-heavy\">غْ</span><span class=\"tj-heavy\">ضُ</span><span class=\"tj-heavy\">ضْ</span> مِ<span class=\"tj-ghunnah\">ن ص</span>َوْتِكَ‌ۚ إِ<span class=\"tj-ghunnah\">نّ</span>َ أَ<span class=\"tj-ghunnah\">نك</span>َ<span class=\"tj-heavy\">رَ</span> <span class=\"tj-silent\">ٱ</span>لْأَ<span class=\"tj-heavy\">صْ</span>وَٲتِ لَ<span class=\"tj-heavy\">صَ</span>وْتُ <span class=\"tj-silent\">ٱ</span>لْحَمِيرِ"
+    ],
+    "sq": [
+      "O djali im, s’ka dyshim se edhe ajo (vepra) peshon sa kokrra e lirit, e të jetë e fshehurnë rrasë guri, ose në qiej apo në tokë, All-llahu do ta sjellë atë, se All-llahu është i butë dhe hollësisht i informuar.",
+      "O djali im, fale namazin, urdhëro për punë të mira, e ndalo nga të këqiat, përballo me durim çdo gjë që të godet, vërtet, këto janë nga çështjet më të preferuara.",
+      "Dhe mos shtrembëro fytyrën tënde prej njerëzve, mos ec nëpër tokë kryelartë, se All-llahu nuk e do asnjë mendjemadh e që shumë lavdërohet.",
+      "Të jesh i matur në ecjen tënde, ule zërin ënd, se zëri më i egër është zëri i gomarit."
+    ],
+    "audio": [
+      3485,
+      3486,
+      3487,
+      3488
+    ]
+  },
+  "p_39_53_55": {
+    "num": 39,
+    "name": "Ez-Zumer 39:53–55",
+    "shortName": "Ez-Zumer 53–55",
+    "sqName": "Mëshira & shpresa",
+    "arabicName": "الزمر ٥٣–٥٥",
+    "isExcerpt": true,
+    "ayahNums": [
+      53,
+      54,
+      55
+    ],
+    "tr": [
+      "Kul jā ‘ibādijel-ledhīne esrafū ‘alā enfusihim lā tekneṭū mir-raḥmetillāh, innallāhe jeghfirudh-dhunūbe xhemī‘ā, innehū huel-ghafūrur-raḥīm.",
+      "Ue enībū ilā rabbikum ue eslimū lehū min kabli ej-je'tijekumul-‘adhābu thumme lā tunṣarūn.",
+      "Uettebi‘ū eḥsene mā unzile ilejkum mir-rabbikum min kabli ej-je'tijekumul-‘adhābu beghteteu-ue entum lā tesh‘urūn."
+    ],
+    "trTj": [
+      "<span class=\"tj-heavy\">K</span>ul jā ‘ibādijel-ledhīne es<span class=\"tj-heavy\">r</span>afū ‘al<span class=\"tj-madd\">ā</span> e<span class=\"tj-ghunnah\">nf</span>usihim lā te<span class=\"tj-qalqalah\">k</span>ne<span class=\"tj-heavy\">ṭ</span>ū mi<span class=\"tj-silent\">r</span>-<span class=\"tj-heavy\">r</span>aḥmetillāh, i<span class=\"tj-ghunnah\">nn</span>a<span class=\"tj-heavy\">ll</span>āhe je<span class=\"tj-heavy\">gh</span>firudh-dhunūbe xhemī‘ā, i<span class=\"tj-ghunnah\">nn</span>ehū huel-<span class=\"tj-heavy\">gh</span>afū<span class=\"tj-heavy\">r</span>u<span class=\"tj-heavy\">r</span>-<span class=\"tj-heavy\">r</span>aḥīm.",
+      "Ue enīb<span class=\"tj-madd\">ū</span> ilā <span class=\"tj-heavy\">r</span>abbikum ue eslimū lehū mi<span class=\"tj-ghunnah\">n</span> <span class=\"tj-heavy\">k</span>a<span class=\"tj-qalqalah\">b</span>li e<span class=\"tj-ghunnah\">j-j</span>e'tijekumul-‘adhābu thu<span class=\"tj-ghunnah\">mm</span>e lā tu<span class=\"tj-ghunnah\">n</span><span class=\"tj-heavy\">ṣ</span>a<span class=\"tj-heavy\">r</span>ūn.",
+      "Uettebi‘<span class=\"tj-madd\">ū</span> eḥsene m<span class=\"tj-madd\">ā</span> u<span class=\"tj-ghunnah\">nz</span>ile ilejku<span class=\"tj-ghunnah\">m m</span>i<span class=\"tj-silent\">r</span>-<span class=\"tj-heavy\">r</span>abbiku<span class=\"tj-ghunnah\">m m</span>i<span class=\"tj-ghunnah\">n</span> <span class=\"tj-heavy\">k</span>a<span class=\"tj-qalqalah\">b</span>li e<span class=\"tj-ghunnah\">j-j</span>e'tijekumul-‘adhābu be<span class=\"tj-heavy\">gh</span>tete<span class=\"tj-ghunnah\">u-ue</span> e<span class=\"tj-ghunnah\">nt</span>um lā tesh‘urūn."
+    ],
+    "ar": [
+      "۞ قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+      "وَأَنِيبُوٓا۟ إِلَىٰ رَبِّكُمْ وَأَسْلِمُوا۟ لَهُۥ مِن قَبْلِ أَن يَأْتِيَكُمُ ٱلْعَذَابُ ثُمَّ لَا تُنصَرُونَ",
+      "وَٱتَّبِعُوٓا۟ أَحْسَنَ مَآ أُنزِلَ إِلَيْكُم مِّن رَّبِّكُم مِّن قَبْلِ أَن يَأْتِيَكُمُ ٱلْعَذَابُ بَغْتَةًۭ وَأَنتُمْ لَا تَشْعُرُونَ"
+    ],
+    "arTj": [
+      "۞ <span class=\"tj-heavy\">قُ</span>لْ يَـٰعِبَادِىَ <span class=\"tj-silent\">ٱ</span>لَّذِينَ أَسْ<span class=\"tj-heavy\">رَ</span>فُو<span class=\"tj-silent\">اْ</span> عَلَ<span class=\"tj-madd\">ىٰٓ</span> أَ<span class=\"tj-ghunnah\">نف</span>ُسِهِمْ لَا تَ<span class=\"tj-qalqalah\">قْ</span>نَ<span class=\"tj-heavy\">طُ</span>و<span class=\"tj-silent\">اْ</span> م<span class=\"tj-silent\">ِن ر</span>َّحْمَةِ <span class=\"tj-silent\">ٱ</span>للَّهِ‌ۚ إِ<span class=\"tj-ghunnah\">نّ</span>َ <span class=\"tj-silent\">ٱ</span><span class=\"tj-heavy\">للَّ</span>هَ يَ<span class=\"tj-heavy\">غْ</span>فِ<span class=\"tj-heavy\">رُ</span> <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span>ذُّنُوبَ جَمِيعًا‌ۚ إِ<span class=\"tj-ghunnah\">نّ</span>َهُۥ هُوَ <span class=\"tj-silent\">ٱ</span>لْ<span class=\"tj-heavy\">غَ</span>فُو<span class=\"tj-heavy\">رُ</span> <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span><span class=\"tj-heavy\">رَّ</span>حِيمُ",
+      "وَأَنِيب<span class=\"tj-madd\">ُوٓ</span><span class=\"tj-silent\">اْ</span> إِلَىٰ <span class=\"tj-heavy\">رَ</span>بِّكُمْ وَأَسْلِمُو<span class=\"tj-silent\">اْ</span> لَهُۥ مِ<span class=\"tj-ghunnah\">ن ق</span>َ<span class=\"tj-qalqalah\">بْ</span>لِ أ<span class=\"tj-ghunnah\">َن ي</span>َأْتِيَكُمُ <span class=\"tj-silent\">ٱ</span>لْعَذَابُ ثُ<span class=\"tj-ghunnah\">مّ</span>َ لَا تُ<span class=\"tj-ghunnah\">نص</span>َ<span class=\"tj-heavy\">ر</span>ُونَ",
+      "وَ<span class=\"tj-silent\">ٱ</span>تَّبِع<span class=\"tj-madd\">ُوٓ</span><span class=\"tj-silent\">اْ</span> أَحْسَنَ م<span class=\"tj-madd\">َآ</span> أُ<span class=\"tj-ghunnah\">نز</span>ِلَ إِلَيْك<span class=\"tj-ghunnah\">ُم م</span>ّ<span class=\"tj-silent\">ِن ر</span>َّبِّك<span class=\"tj-ghunnah\">ُم م</span>ِّ<span class=\"tj-ghunnah\">ن ق</span>َ<span class=\"tj-qalqalah\">بْ</span>لِ أ<span class=\"tj-ghunnah\">َن ي</span>َأْتِيَكُمُ <span class=\"tj-silent\">ٱ</span>لْعَذَابُ بَ<span class=\"tj-heavy\">غْ</span>تَ<span class=\"tj-ghunnah\">ةً و</span>َأَ<span class=\"tj-ghunnah\">نت</span>ُمْ لَا تَشْعُ<span class=\"tj-heavy\">ر</span>ُونَ"
+    ],
+    "sq": [
+      "Thuaj: “O robërit e Mi, të cilët e keni ngarkuar me shumë gabime veten tuaj, mos e humbni shpresën ndaj mëshirës së All-llahut, pse All-llahu i falë të gjitha mëkatet, Ai është që shumë falë dhe është mëshirues!”",
+      "Dhe, kthehuni te Zoti juaj dhe përuljuni Atij para se t’u vijë dënimi, se pastaj nuk do të ketë kush t’ju ndihmojë.",
+      "Dhe përmbajuni asaj më të mirës që u është shpallur nga Zoti juaj, para se t’ju vijë dënimi befas e ju të mos dini."
+    ],
+    "audio": [
+      4111,
+      4112,
+      4113
+    ]
+  },
+  "p_59_22_24": {
+    "num": 59,
+    "name": "El-Hashr 59:22–24",
+    "shortName": "El-Hashr 22–24",
+    "sqName": "Emrat e bukur të Allahut",
+    "arabicName": "الحشر ٢٢–٢٤",
+    "isExcerpt": true,
+    "ayahNums": [
+      22,
+      23,
+      24
+    ],
+    "tr": [
+      "Huellāhul-ledhī lā ilāhe illā hue ‘ālimul-ghajbi uesh-shehādeh, huer-raḥmānur-raḥīm.",
+      "Huellāhul-ledhī lā ilāhe illā huel-melikul-kuddūsus-selāmul-mu'minul-muhejminul-‘azīzul-xhebbārul-mutekebbir, subḥānallāhi ‘ammā jushrikūn.",
+      "Huellāhul-khālikul-bāri'ul-muṣauuiru lehul-esmā'ul-ḥusnā, jusebbiḥu lehū mā fis-semāuāti uel-erḍ, ue huel-‘azīzul-ḥekīm."
+    ],
+    "trTj": [
+      "Hue<span class=\"tj-heavy\">ll</span>āhul-ledhī l<span class=\"tj-madd\">ā</span> ilāhe illā hue ‘ālimul-<span class=\"tj-heavy\">gh</span>ajbi uesh-shehādeh, hue<span class=\"tj-heavy\">r</span>-<span class=\"tj-heavy\">r</span>aḥmānu<span class=\"tj-heavy\">r</span>-<span class=\"tj-heavy\">r</span>aḥīm.",
+      "Hue<span class=\"tj-heavy\">ll</span>āhul-ledhī l<span class=\"tj-madd\">ā</span> ilāhe illā huel-melikul-<span class=\"tj-heavy\">k</span>uddūsus-selāmul-mu'minul-muhejminul-‘azīzul-xhebbā<span class=\"tj-heavy\">r</span>ul-mutekebbir, su<span class=\"tj-qalqalah\">b</span>ḥāna<span class=\"tj-heavy\">ll</span>āhi ‘a<span class=\"tj-ghunnah\">mm</span>ā jushrikūn.",
+      "Hue<span class=\"tj-heavy\">ll</span>āhul-<span class=\"tj-heavy\">kh</span>āli<span class=\"tj-heavy\">k</span>ul-bāri'ul-mu<span class=\"tj-heavy\">ṣ</span>auui<span class=\"tj-heavy\">r</span>u lehul-esm<span class=\"tj-madd\">ā</span>'ul-ḥusnā, jusebbiḥu lehū mā fis-semāuāti uel-e<span class=\"tj-heavy\">r</span><span class=\"tj-heavy\">ḍ</span>, ue huel-‘azīzul-ḥekīm."
+    ],
+    "ar": [
+      "هُوَ ٱللَّهُ ٱلَّذِى لَآ إِلَٰهَ إِلَّا هُوَ ۖ عَٰلِمُ ٱلْغَيْبِ وَٱلشَّهَٰدَةِ ۖ هُوَ ٱلرَّحْمَٰنُ ٱلرَّحِيمُ",
+      "هُوَ ٱللَّهُ ٱلَّذِى لَآ إِلَٰهَ إِلَّا هُوَ ٱلْمَلِكُ ٱلْقُدُّوسُ ٱلسَّلَٰمُ ٱلْمُؤْمِنُ ٱلْمُهَيْمِنُ ٱلْعَزِيزُ ٱلْجَبَّارُ ٱلْمُتَكَبِّرُ ۚ سُبْحَٰنَ ٱللَّهِ عَمَّا يُشْرِكُونَ",
+      "هُوَ ٱللَّهُ ٱلْخَٰلِقُ ٱلْبَارِئُ ٱلْمُصَوِّرُ ۖ لَهُ ٱلْأَسْمَآءُ ٱلْحُسْنَىٰ ۚ يُسَبِّحُ لَهُۥ مَا فِى ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۖ وَهُوَ ٱلْعَزِيزُ ٱلْحَكِيمُ"
+    ],
+    "arTj": [
+      "هُوَ <span class=\"tj-silent\">ٱ</span><span class=\"tj-heavy\">للَّ</span>هُ <span class=\"tj-silent\">ٱ</span>لَّذِى ل<span class=\"tj-madd\">َآ</span> إِلَـٰهَ إِلَّا هُوَ‌ۖ عَـٰلِمُ <span class=\"tj-silent\">ٱ</span>لْ<span class=\"tj-heavy\">غَ</span>يْبِ وَ<span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span>شَّهَـٰدَةِ‌ۖ هُوَ <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span><span class=\"tj-heavy\">رَّ</span>حْمَـٰنُ <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span><span class=\"tj-heavy\">رَّ</span>حِيمُ",
+      "هُوَ <span class=\"tj-silent\">ٱ</span><span class=\"tj-heavy\">للَّ</span>هُ <span class=\"tj-silent\">ٱ</span>لَّذِى ل<span class=\"tj-madd\">َآ</span> إِلَـٰهَ إِلَّا هُوَ <span class=\"tj-silent\">ٱ</span>لْمَلِكُ <span class=\"tj-silent\">ٱ</span>لْ<span class=\"tj-heavy\">قُ</span>دُّوسُ <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span>سَّلَـٰمُ <span class=\"tj-silent\">ٱ</span>لْمُؤْمِنُ <span class=\"tj-silent\">ٱ</span>لْمُهَيْمِنُ <span class=\"tj-silent\">ٱ</span>لْعَزِيزُ <span class=\"tj-silent\">ٱ</span>لْجَبَّا<span class=\"tj-heavy\">رُ</span> <span class=\"tj-silent\">ٱ</span>لْمُتَكَبِّ<span class=\"tj-heavy\">رُ</span>‌ۚ سُ<span class=\"tj-qalqalah\">بْ</span>حَـٰنَ <span class=\"tj-silent\">ٱ</span><span class=\"tj-heavy\">للَّ</span>هِ عَ<span class=\"tj-ghunnah\">مّ</span>َا يُشْرِكُونَ",
+      "هُوَ <span class=\"tj-silent\">ٱ</span><span class=\"tj-heavy\">للَّ</span>هُ <span class=\"tj-silent\">ٱ</span>لْ<span class=\"tj-heavy\">خَ</span>ـٰلِ<span class=\"tj-heavy\">قُ</span> <span class=\"tj-silent\">ٱ</span>لْبَارِئُ <span class=\"tj-silent\">ٱ</span>لْمُ<span class=\"tj-heavy\">صَ</span>وِّ<span class=\"tj-heavy\">رُ</span>‌ۖ لَهُ <span class=\"tj-silent\">ٱ</span>لْأَسْم<span class=\"tj-madd\">َا</span>ٓءُ <span class=\"tj-silent\">ٱ</span>لْحُسْنَىٰ‌ۚ يُسَبِّحُ لَهُۥ مَا فِى <span class=\"tj-silent\">ٱ</span><span class=\"tj-silent\">ل</span>سَّمَـٰوَٲتِ وَ<span class=\"tj-silent\">ٱ</span>لْأَ<span class=\"tj-heavy\">رْ</span><span class=\"tj-heavy\">ضِ</span>‌ۖ وَهُوَ <span class=\"tj-silent\">ٱ</span>لْعَزِيزُ <span class=\"tj-silent\">ٱ</span>لْحَكِيمُ"
+    ],
+    "sq": [
+      "Ai është All-llahu, nuk ka zot tjetër pos Tij. Dijetari i të fshehtës dhe të dukshmes, Ai është Mëshiruesi, Mëshirëbërësi!",
+      "Ai është All-llahu, pos të Cilit nuk ka zot tjetër, Sunduesi, i Shenjti, i Pastërti (prej të metave që i mvishen), Siguruesi, Mbikëqyrësi, i Plotfuqishmi, Mbizotëruesi, i Madhërishmi. I lartësuar është All-llahu nga ajo që ia shoqërojnë!",
+      "Ai është All-llahu, Krijuesi, Shpikësi, Formësuesi. Të tij janë emrat më të bukur. Atë e lartëson çka ka në qiej e në tokë. Dhe Ai është i Fuqishmi, i Urti!"
+    ],
+    "audio": [
+      5148,
+      5149,
+      5150
+    ]
   }
 };
 window.KUNUT = {
@@ -1522,6 +2010,249 @@ window.PRAYERS = [
           },
           {
             "surah": 109
+          },
+          {
+            "surah": 112,
+            "kunut": true
+          }
+        ]
+      }
+    ]
+  }
+];
+window.PRAYERS_AYAHS = [
+  {
+    "id": "sabahu",
+    "name": "Sabahu",
+    "shortName": "Sabahu",
+    "vaktIndex": 1,
+    "subtitle": "4 rekate · 2 Synet + 2 Farz",
+    "parts": [
+      {
+        "id": "sabahu-synet-a",
+        "title": "2 Rekate Synet",
+        "badge": "Synet i fortë",
+        "kind": "synet",
+        "note": "Sunet autentik i Pejgamberit a.s. në 2 synetet e Sabahut (Sahih Muslim 727)",
+        "rakahs": [
+          {
+            "surah": "p_2_136"
+          },
+          {
+            "surah": "p_3_64"
+          }
+        ]
+      },
+      {
+        "id": "sabahu-farz-a",
+        "title": "2 Rekate Farz",
+        "badge": "Farz · Me zë",
+        "kind": "farz",
+        "note": "Ajetul Kursij + dy ajetet e fundit të El-Bekares",
+        "rakahs": [
+          {
+            "surah": "p_2_255"
+          },
+          {
+            "surah": "p_2_285_286"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dreka",
+    "name": "Dreka",
+    "shortName": "Dreka",
+    "vaktIndex": 3,
+    "subtitle": "10 rekate · 4 Synet + 4 Farz + 2 Synet",
+    "parts": [
+      {
+        "id": "dreka-synet1-a",
+        "title": "4 Rekate Synet (i parë)",
+        "badge": "Synet i fortë",
+        "kind": "synet",
+        "note": "4 pasazhe të zgjedhura në renditjen e Kuranit (3 → 25 → 59)",
+        "rakahs": [
+          {
+            "surah": "p_3_18_19"
+          },
+          {
+            "surah": "p_3_26_27"
+          },
+          {
+            "surah": "p_25_63_67"
+          },
+          {
+            "surah": "p_59_22_24"
+          }
+        ]
+      },
+      {
+        "id": "dreka-farz-a",
+        "title": "4 Rekate Farz",
+        "badge": "Farz · Pa zë",
+        "kind": "farz",
+        "note": "Madhështia dhe emrat e bukur të Allahut; në rekatet 3–4 vetëm El-Fatiha",
+        "rakahs": [
+          {
+            "surah": "p_3_26_27"
+          },
+          {
+            "surah": "p_59_22_24"
+          },
+          {
+            "fatihaOnly": true
+          },
+          {
+            "fatihaOnly": true
+          }
+        ]
+      },
+      {
+        "id": "dreka-synet2-a",
+        "title": "2 Rekate Synet (i fundit)",
+        "badge": "Synet i fortë",
+        "kind": "synet",
+        "note": "Lutja për familjen dhe shpresa në mëshirën e Allahut",
+        "rakahs": [
+          {
+            "surah": "p_25_74_77"
+          },
+          {
+            "surah": "p_39_53_55"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ikindia",
+    "name": "Ikindia",
+    "shortName": "Ikindia",
+    "vaktIndex": 4,
+    "subtitle": "4 rekate · Farz",
+    "parts": [
+      {
+        "id": "ikindia-farz-a",
+        "title": "4 Rekate Farz",
+        "badge": "Farz · Pa zë",
+        "kind": "farz",
+        "note": "Këshillat e Lukmanit në renditje; në rekatet 3–4 vetëm El-Fatiha",
+        "rakahs": [
+          {
+            "surah": "p_31_12_15"
+          },
+          {
+            "surah": "p_31_16_19"
+          },
+          {
+            "fatihaOnly": true
+          },
+          {
+            "fatihaOnly": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "akshami",
+    "name": "Akshami",
+    "shortName": "Akshami",
+    "vaktIndex": 5,
+    "subtitle": "5 rekate · 3 Farz + 2 Synet",
+    "parts": [
+      {
+        "id": "akshami-farz-a",
+        "title": "3 Rekate Farz",
+        "badge": "Farz · Me zë",
+        "kind": "farz",
+        "note": "Pasazhe të shkurtra plot lutje e shpresë; në rekatin 3 vetëm El-Fatiha",
+        "rakahs": [
+          {
+            "surah": "p_25_74_77"
+          },
+          {
+            "surah": "p_39_53_55"
+          },
+          {
+            "fatihaOnly": true
+          }
+        ]
+      },
+      {
+        "id": "akshami-synet-a",
+        "title": "2 Rekate Synet",
+        "badge": "Synet i fortë",
+        "kind": "synet",
+        "note": "Dëshmia e njëshmërisë dhe emrat e bukur të Allahut",
+        "rakahs": [
+          {
+            "surah": "p_3_18_19"
+          },
+          {
+            "surah": "p_59_22_24"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jacia",
+    "name": "Jacia & Vitri",
+    "shortName": "Jacia",
+    "vaktIndex": 6,
+    "subtitle": "9 rekate · 4 Farz + 2 Synet + 3 Vitër",
+    "parts": [
+      {
+        "id": "jacia-farz-a",
+        "title": "4 Rekate Farz",
+        "badge": "Farz · Me zë",
+        "kind": "farz",
+        "note": "Ajetul Kursij dhe dy ajetet e fundit të El-Bekares (Buhariu & Muslimi)",
+        "rakahs": [
+          {
+            "surah": "p_2_255"
+          },
+          {
+            "surah": "p_2_285_286"
+          },
+          {
+            "fatihaOnly": true
+          },
+          {
+            "fatihaOnly": true
+          }
+        ]
+      },
+      {
+        "id": "jacia-synet2-a",
+        "title": "2 Rekate Synet",
+        "badge": "Synet i fortë",
+        "kind": "synet",
+        "note": "Robërit e të Gjithëmëshirshmit dhe mëshira e Allahut",
+        "rakahs": [
+          {
+            "surah": "p_25_63_67"
+          },
+          {
+            "surah": "p_39_53_55"
+          }
+        ]
+      },
+      {
+        "id": "jacia-viter-a",
+        "title": "3 Rekate Vitër",
+        "badge": "Vaxhib",
+        "kind": "viter",
+        "note": "Ajete madhështore + Al-Ikhlas & Duaja e Kunutit në rekatin e 3-të",
+        "rakahs": [
+          {
+            "surah": "p_3_26_27"
+          },
+          {
+            "surah": "p_59_22_24"
           },
           {
             "surah": 112,
