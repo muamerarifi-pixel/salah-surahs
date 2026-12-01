@@ -4,7 +4,7 @@
   "description": "Udhëzues praktik për namazin: zgjedh vaktin dhe lexo suret e rekomanduara për Synet, Farz dhe Vitër me tekst të madh e të qartë. Ekrani mbetet ndezur gjatë namazit.",
   "start_url": "./",
   "display": "standalone",
-  "orientation": "portrait",
+  "orientation": "any",
   "background_color": "#0E1A1D",
   "theme_color": "#0E1A1D",
   "lang": "sq",

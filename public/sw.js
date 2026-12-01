@@ -1,4 +1,4 @@
-const CACHE_NAME = 'salah-surahs-v5';
+const CACHE_NAME = 'salah-surahs-v6';
 const ASSETS = [
   './',
   './data.js',

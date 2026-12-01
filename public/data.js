@@ -827,29 +827,8 @@ window.PRAYERS = [
     "name": "Ikindia",
     "shortName": "Ikindia",
     "vaktIndex": 4,
-    "subtitle": "8 rekate · 4 Synet + 4 Farz",
+    "subtitle": "4 rekate · Farz",
     "parts": [
-      {
-        "id": "ikindia-synet",
-        "title": "4 Rekate Synet",
-        "badge": "Synet jo i fortë",
-        "kind": "synet",
-        "note": "4 sure radhazi; në uljen e parë lexohen edhe salavatet",
-        "rakahs": [
-          {
-            "surah": 105
-          },
-          {
-            "surah": 106
-          },
-          {
-            "surah": 107
-          },
-          {
-            "surah": 108
-          }
-        ]
-      },
       {
         "id": "ikindia-farz",
         "title": "4 Rekate Farz",
@@ -920,29 +899,8 @@ window.PRAYERS = [
     "name": "Jacia & Vitri",
     "shortName": "Jacia",
     "vaktIndex": 6,
-    "subtitle": "13 rekate · 4 Synet + 4 Farz + 2 Synet + 3 Vitër",
+    "subtitle": "9 rekate · 4 Farz + 2 Synet + 3 Vitër",
     "parts": [
-      {
-        "id": "jacia-synet1",
-        "title": "4 Rekate Synet (i parë)",
-        "badge": "Synet jo i fortë",
-        "kind": "synet",
-        "note": "4 sure radhazi para farzit të Jacisë",
-        "rakahs": [
-          {
-            "surah": 106
-          },
-          {
-            "surah": 107
-          },
-          {
-            "surah": 108
-          },
-          {
-            "surah": 109
-          }
-        ]
-      },
       {
         "id": "jacia-farz",
         "title": "4 Rekate Farz",
@@ -966,7 +924,7 @@ window.PRAYERS = [
       },
       {
         "id": "jacia-synet2",
-        "title": "2 Rekate Synet (i fundit)",
+        "title": "2 Rekate Synet",
         "badge": "Synet i fortë",
         "kind": "synet",
         "note": "Suret mbrojtëse (El-Mu'auuidhetejn) në mbrëmje",
