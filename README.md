@@ -1,6 +1,6 @@
 # Suret në Namaz
 
-Udhëzues praktik në shqip për namazin (medhhebi Hanefi): zgjedh vaktin (Sabahu, Dreka, Ikindia, Akshami, Jacia & Vitri) dhe shih menjëherë suret e rekomanduara për çdo pjesë (Synet, Farz, Vitër) dhe çdo rekat. Lexues me shkronja të mëdha e kontrast të lartë (Transliterim, Arabisht dhe Përkthim Shqip), me ekran që mbetet ndezur gjatë namazit.
+Udhëzues praktik në shqip para namazit (medhhebi Hanefi): zgjedh vaktin (Sabahu, Dreka, Ikindia, Akshami, Jacia & Vitri) dhe shih menjëherë suret e rekomanduara për çdo pjesë (Synet, Farz, Vitër) dhe çdo rekat, me rishikim në Transliterim, Arabisht dhe Shqip, si dhe temë të errët e të ndritshme (Dark / Light).
 
 **Live:** https://salah-surahs.muamer-arifi.workers.dev
 

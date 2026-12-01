@@ -1,11 +1,11 @@
 {
   "name": "Suret në Namaz",
   "short_name": "Suret",
-  "description": "Udhëzues praktik për namazin: zgjedh vaktin dhe lexo suret e rekomanduara për Synet, Farz dhe Vitër me tekst të madh e të qartë. Ekrani mbetet ndezur gjatë namazit.",
+  "description": "Udhëzues praktik para namazit: zgjedh vaktin dhe shih suret e rekomanduara për Synet, Farz dhe Vitër, me rishikim në Transliterim, Arabisht dhe Shqip.",
   "start_url": "./",
   "display": "standalone",
-  "orientation": "any",
-  "background_color": "#0E1A1D",
+  "orientation": "portrait",
+  "background_color": "#090B0D",
   "theme_color": "#0E1A1D",
   "lang": "sq",
   "categories": [

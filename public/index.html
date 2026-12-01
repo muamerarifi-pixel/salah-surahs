@@ -18,13 +18,13 @@
 <!-- PWA / App meta -->
 <meta name="theme-color" content="#0E1A1D" id="metaThemeColor">
 <meta name="background-color" content="#0E1A1D">
-<meta name="description" content="Udhëzues praktik për namazin: zgjedh vaktin dhe lexo suret e rekomanduara për Synet, Farz dhe Vitër me tekst të madh e të qartë. Ekrani mbetet ndezur gjatë namazit.">
+<meta name="description" content="Udhëzues praktik para namazit: zgjedh vaktin dhe shih suret e rekomanduara për Synet, Farz dhe Vitër, me rishikim në Transliterim, Arabisht dhe Shqip.">
 <meta name="application-name" content="Suret në Namaz">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Suret">
-<meta name="msapplication-TileColor" content="#0E1A1D">
+<meta name="msapplication-TileColor" content="#090B0D">
 <meta name="msapplication-TileImage" content="icons/icon-144.png">
 <meta name="msapplication-config" content="none">
 
@@ -65,10 +65,6 @@
     --hairline:rgba(243,237,221,.13);
     --hairline-soft:rgba(243,237,221,.07);
     --card-shadow:none;
-    --floor-bg:#000000;
-    --floor-fg:#FFFFFF;
-    --floor-dim:#C9C4B4;
-    --floor-hud-bg:rgba(14,26,29,.88);
     --display:'Fraunces', Georgia, serif;
     --body:'Atkinson Hyperlegible', 'Segoe UI', system-ui, sans-serif;
     --arabic:'Amiri', Georgia, serif;
@@ -96,10 +92,6 @@
     --hairline:rgba(15,30,34,.12);
     --hairline-soft:rgba(15,30,34,.07);
     --card-shadow:0 2px 10px rgba(15,30,34,.05);
-    --floor-bg:#FFFFFF;
-    --floor-fg:#000000;
-    --floor-dim:#2C3B3F;
-    --floor-hud-bg:rgba(251,248,241,.92);
   }
 
   *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -136,7 +128,7 @@
     border-bottom:1px solid var(--hairline);
     margin-bottom:16px;
   }
-  .brand-logo{flex:none;width:48px;height:48px;border-radius:12px;overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,.22)}
+  .brand-logo{flex:none;width:48px;height:48px;border-radius:12px;overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,.28)}
   .brand-copy{flex:1;min-width:0}
   .brand-eyebrow{color:var(--gold);font-size:11px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:3px;font-weight:700}
   .brand-title{font-family:var(--display);font-weight:600;font-size:25px;line-height:1.12}
@@ -252,36 +244,8 @@
   .rr-ar{font-family:var(--arabic);font-size:18px;color:var(--gold);opacity:.9;flex:none}
   .rr-arrow{color:var(--muted);font-size:17px;flex:none}
 
-  /* Standing tip card on Home */
-  .tip-card{
-    margin-top:16px;
-    background:var(--surface);
-    border:1px solid var(--hairline);
-    border-radius:14px;
-    overflow:hidden;
-    box-shadow:var(--card-shadow);
-  }
-  .tip-toggle{
-    width:100%;text-align:left;
-    padding:13px 15px;
-    display:flex;align-items:center;justify-content:space-between;gap:10px;
-    font-size:13.5px;font-weight:700;color:var(--ivory);
-  }
-  .tip-toggle .tip-accent{color:var(--gold)}
-  .tip-toggle .tip-chev{color:var(--gold);font-size:14px;transition:transform .15s;flex:none}
-  .tip-card.open .tip-chev{transform:rotate(180deg)}
-  .tip-body{
-    display:none;
-    padding:0 15px 14px;
-    border-top:1px solid var(--hairline);
-    font-size:13.5px;color:var(--ivory-dim);line-height:1.55;
-  }
-  .tip-card.open .tip-body{display:block}
-  .tip-list{list-style:none;display:flex;flex-direction:column;gap:9px;padding-top:12px}
-  .tip-list li strong{color:var(--ivory)}
-
   .home-foot{
-    margin-top:14px;padding:8px 4px 0;
+    margin-top:18px;padding:8px 4px 0;
     color:var(--muted);font-size:12.5px;line-height:1.5;text-align:center;
   }
 
@@ -290,7 +254,7 @@
   #reader.open{display:flex}
 
   .r-top{
-    flex:none;display:flex;align-items:center;gap:6px;
+    flex:none;display:flex;align-items:center;gap:8px;
     padding:8px 10px;border-bottom:1px solid var(--hairline);
     background:var(--bg);
   }
@@ -302,19 +266,10 @@
   }
   .r-pairname{
     flex:1;text-align:center;color:var(--muted);
-    font-size:11px;letter-spacing:.1em;text-transform:uppercase;
+    font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;
     white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
     padding:0 4px;
   }
-  .r-actions{display:flex;align-items:center;gap:6px;flex:none}
-  .r-floor-btn{
-    min-height:42px;padding:0 11px;border-radius:10px;
-    background:var(--gold-soft);border:1px solid var(--gold-border);
-    color:var(--gold);font-size:12.5px;font-weight:700;
-    display:inline-flex;align-items:center;gap:5px;white-space:nowrap;
-  }
-  .r-floor-btn:active{filter:brightness(1.08)}
-  .r-floor-btn svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
   .r-subbar{
     flex:none;display:flex;align-items:center;gap:6px;
@@ -334,7 +289,7 @@
   }
   .r-font{display:flex;gap:5px;flex:none}
   .r-font button{
-    min-width:40px;min-height:36px;border-radius:9px;
+    min-width:42px;min-height:36px;border-radius:9px;
     background:var(--surface);border:1px solid var(--hairline);color:var(--ivory);
     font-size:15px;font-weight:700;
   }
@@ -477,77 +432,6 @@
   .r-switch button:active{filter:brightness(1.06)}
   .r-switch .sw-sub{display:block;font-size:11.5px;font-weight:400;letter-spacing:.14em;text-transform:uppercase;opacity:.78;margin-bottom:2px}
   .sw-inner{text-align:center;line-height:1.25}
-
-  /* ---------- FLOOR / STANDING MODE ("NË KËMBË") ---------- */
-  .floor-progress{display:none;position:absolute;top:0;left:0;right:0;height:3px;z-index:20;background:transparent}
-  .floor-progress-bar{height:100%;width:0%;background:var(--gold);transition:width .25s linear}
-  .floor-hud{
-    display:none;flex:none;align-items:center;justify-content:space-between;gap:6px;
-    padding:6px 10px;
-    background:var(--floor-hud-bg);
-    border-bottom:1px solid var(--hairline);
-    z-index:15;
-  }
-  .fh-left{display:flex;align-items:center;gap:6px;min-width:0;flex:1}
-  .fh-label{
-    font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
-    color:var(--gold);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
-  }
-  .fh-right{display:flex;align-items:center;gap:5px;flex:none}
-  .fh-btn{
-    min-height:32px;padding:0 9px;border-radius:8px;
-    font-size:11.5px;font-weight:700;color:var(--ivory-dim);
-    background:var(--surface);border:1px solid var(--hairline);
-    white-space:nowrap;
-  }
-  .fh-btn.active{color:var(--gold);border-color:var(--gold-border);background:var(--gold-soft)}
-  .fh-btn.exit{color:var(--ivory);padding:0 10px}
-  .floor-foot{
-    display:none;flex:none;text-align:center;
-    padding:6px 12px calc(7px + env(safe-area-inset-bottom));
-    font-size:12px;font-weight:700;letter-spacing:.05em;
-    color:var(--gold);background:var(--floor-bg);
-    border-top:1px solid var(--hairline-soft);
-  }
-
-  #reader.floor-mode{background:var(--floor-bg);color:var(--floor-fg)}
-  #reader.floor-mode .r-top,
-  #reader.floor-mode .r-subbar,
-  #reader.floor-mode .r-tabs,
-  #reader.floor-mode .r-switch,
-  #reader.floor-mode #tapHint{display:none !important}
-  #reader.floor-mode .floor-progress{display:block}
-  #reader.floor-mode .floor-hud{display:flex}
-  #reader.floor-mode .floor-foot{display:block}
-  #reader.floor-mode #scroller{
-    padding:12px 16px 24px;
-    background:var(--floor-bg);
-    scroll-behavior:auto;
-  }
-  #reader.floor-mode #ayat{font-weight:700;line-height:1.34;color:var(--floor-fg)}
-  #reader.floor-mode .surah-head{margin-bottom:8px}
-  #reader.floor-mode .surah-title{font-size:18px;color:var(--gold)}
-  #reader.floor-mode .surah-sub{display:none}
-  #reader.floor-mode .bismillah{margin:4px 0 10px}
-  #reader.floor-mode .bis-tr{font-size:.54em;font-style:normal;font-weight:700}
-  #reader.floor-mode .bis-ar{font-size:.72em}
-  #reader.floor-mode .bis-sq{font-size:.42em}
-  #reader.floor-mode .ayah{margin-bottom:.42em;padding-bottom:.32em;border-bottom:1px solid var(--hairline-soft)}
-  #reader.floor-mode .ayah-tr{color:var(--floor-fg);font-weight:700;line-height:1.3}
-  #reader.floor-mode .ayah-ar{color:var(--floor-fg);font-weight:700;line-height:1.62;margin-bottom:.12em}
-  #reader.floor-mode .ayah-sq{color:var(--floor-dim);font-weight:400;line-height:1.35;margin-top:.18em}
-  #reader.floor-mode .ayah-mark{font-size:.38em;border-width:1.5px}
-  #reader.floor-mode .floor-kunut-banner{
-    margin-top:14px;padding:12px 14px;border-radius:12px;
-    border:2px solid var(--gold);color:var(--gold);
-    text-align:center;font-size:20px;font-weight:700;letter-spacing:.06em;
-  }
-  #reader.floor-mode .floor-fatiha-giant{
-    min-height:62vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:12px;
-  }
-  #reader.floor-mode .ffg-tag{font-size:18px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:700}
-  #reader.floor-mode .ffg-title{font-family:var(--display);font-size:44px;font-weight:600;color:var(--floor-fg);line-height:1.15}
-  #reader.floor-mode .ffg-sub{font-size:20px;color:var(--floor-dim)}
 </style>
 </head>
 <body>
@@ -557,18 +441,22 @@
     <div class="brand-logo" aria-hidden="true">
       <svg viewBox="0 0 512 512" width="48" height="48" fill="none">
         <defs>
-          <linearGradient id="h-bg" x1="48" y1="24" x2="464" y2="488" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stop-color="#193338"/><stop offset="50%" stop-color="#0E1A1D"/><stop offset="100%" stop-color="#050B0D"/>
+          <linearGradient id="h-ob" x1="48" y1="24" x2="464" y2="488" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#1B1E23"/><stop offset="50%" stop-color="#0D0F12"/><stop offset="100%" stop-color="#050607"/>
           </linearGradient>
-          <linearGradient id="h-gold" x1="140" y1="92" x2="372" y2="398" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stop-color="#FFF5D6"/><stop offset="40%" stop-color="#F1D38A"/><stop offset="100%" stop-color="#C89B42"/>
+          <linearGradient id="h-g1" x1="130" y1="120" x2="382" y2="392" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#F6E5BD"/><stop offset="50%" stop-color="#C8A35B"/><stop offset="100%" stop-color="#7B5C25"/>
+          </linearGradient>
+          <linearGradient id="h-g2" x1="136" y1="126" x2="376" y2="386" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#FFFDF5"/><stop offset="36%" stop-color="#F5DFAC"/><stop offset="100%" stop-color="#A88038"/>
           </linearGradient>
         </defs>
-        <rect width="512" height="512" rx="116" fill="url(#h-bg)"/>
-        <path d="M 256 92 C 300 130, 350 166, 350 232 L 350 336 L 320 336 L 320 232 C 320 184, 288 156, 256 128 C 224 156, 192 184, 192 232 L 192 336 L 162 336 L 162 232 C 162 166, 212 130, 256 92 Z" fill="url(#h-gold)"/>
-        <circle cx="256" cy="198" r="16" fill="url(#h-gold)"/><circle cx="263" cy="193" r="12.5" fill="#0E1A1D"/>
-        <path d="M 253 292 C 220 270, 166 266, 124 280 C 118 282, 114 288, 114 295 L 114 380 C 114 386, 120 390, 126 388 C 168 375, 220 379, 253 400 Z" fill="url(#h-gold)"/>
-        <path d="M 259 292 C 292 270, 346 266, 388 280 C 394 282, 398 288, 398 295 L 398 380 C 398 386, 392 390, 386 388 C 344 375, 292 379, 259 400 Z" fill="#E1B963"/>
+        <rect width="512" height="512" rx="116" fill="url(#h-ob)"/>
+        <g transform="rotate(45 256 256)">
+          <rect x="138" y="138" width="236" height="236" rx="28" fill="#13161A" stroke="url(#h-g1)" stroke-width="15"/>
+        </g>
+        <rect x="138" y="138" width="236" height="236" rx="28" fill="#181C21" stroke="url(#h-g2)" stroke-width="17"/>
+        <circle cx="256" cy="256" r="28" fill="url(#h-g2)"/>
       </svg>
     </div>
     <div class="brand-copy">
@@ -588,49 +476,14 @@
 
   <div class="parts-list" id="partsList"></div>
 
-  <div class="tip-card" id="floorGuideCard">
-    <button class="tip-toggle" type="button" id="floorGuideToggle">
-      <span><span class="tip-accent">Udhëzim</span> · Si ta lexosh telefonin nga toka në namaz?</span>
-      <span class="tip-chev">&#9662;</span>
-    </button>
-    <div class="tip-body">
-      <ul class="tip-list">
-        <li><strong>1. Prek "Në Këmbë" brenda lexuesit:</strong> Fsheh të gjitha menytë dhe rrit shkronjat në Bold me kontrast maksimal. Suret e shkurtra (3–8 ajete) përshtaten automatikisht në 1 ekran pa pasur nevojë për scroll.</li>
-        <li><strong>2. Ktheje telefonin horizontalisht (Landscape):</strong> Vendose pranë vendit të sexhdes (mundësisht pak i pjerrët mbi një libër ose buzë jastëku për ta shmangur reflektimin e dritës). Gjerësia dyfishohet dhe lexohet qartë nga këmbët.</li>
-        <li><strong>3. 1 prekje e lehtë në sexhde = Rekati tjetër:</strong> Kur zbret në sexhden e dytë, prek me një gisht kudo në ekran dhe hapet menjëherë sureja e rekatit tjetër.</li>
-        <li><strong>4. Auto-Scroll për suret e gjata (si Esh-Shems):</strong> Kur është ON, pret 12 sekonda sa të lexosh El-Fatihanë dhe pastaj zbret ngadalë vetë. Mbaj ndriçimin 80–100% dhe aktivizo <em>Mos shqetëso (DND)</em>.</li>
-      </ul>
-    </div>
-  </div>
-
-  <p class="home-foot">Prek çdo pjesë ose rekat për lexim të plotë. Ekrani mbetet ndezur gjatë namazit.</p>
+  <p class="home-foot">Prek çdo pjesë ose rekat për t'i rishikuar suret para namazit.</p>
 </main>
 
 <section id="reader">
-  <div class="floor-progress"><div class="floor-progress-bar" id="floorProgressBar"></div></div>
-
-  <div class="floor-hud" id="floorHud">
-    <div class="fh-left">
-      <button class="fh-btn" id="floorPrev" aria-label="Rekati paraprak">&#8249;</button>
-      <span class="fh-label" id="floorLabel"></span>
-    </div>
-    <div class="fh-right">
-      <button class="fh-btn" id="floorScrollToggle">Scroll: ON</button>
-      <button class="fh-btn" id="floorSpeedBtn">Mesatar</button>
-      <button class="fh-btn exit" id="floorExit" aria-label="Dil nga modaliteti Në Këmbë">&#10005;</button>
-    </div>
-  </div>
-
   <div class="r-top">
     <button class="r-back" id="btnBack">&#8592; Namazet</button>
     <div class="r-pairname" id="partLabel"></div>
-    <div class="r-actions">
-      <button class="r-floor-btn" id="btnFloorMode" title="Modaliteti për lexim nga toka në këmbë">
-        <svg viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg>
-        <span>Në Këmbë</span>
-      </button>
-      <button class="icon-btn" id="btnThemeReader" aria-label="Ndërro temën (E errët / E ndritshme)" title="Ndërro temën"></button>
-    </div>
+    <button class="icon-btn" id="btnThemeReader" aria-label="Ndërro temën (E errët / E ndritshme)" title="Ndërro temën"></button>
   </div>
 
   <div class="r-subbar">
@@ -651,8 +504,6 @@
     <div id="readerContent"></div>
     <div class="tap-hint" id="tapHint">Prek tekstin për të zbritur poshtë &#8595;</div>
   </div>
-
-  <div class="floor-foot" id="floorFoot">Prek kudo në sexhde për Rekatin tjetër</div>
 
   <div class="r-switch">
     <button id="btnSwitch"><span class="sw-inner" id="switchInner"></span></button>
@@ -780,18 +631,6 @@
     }
   } catch (e) {}
 
-  // Floor / Standing Mode preferences
-  const FLOOR_SPEEDS = [
-    { key: "slow", label: "Ngadalë", pxPerSec: 16 },
-    { key: "med",  label: "Mesatar", pxPerSec: 26 },
-    { key: "fast", label: "Shpejt",  pxPerSec: 38 }
-  ];
-  let floorMode = false;
-  let floorAutoScroll = store.get("floorScroll", "1") === "1";
-  let floorSpeedIdx = parseInt(store.get("floorSpeed", "1"), 10);
-  if (isNaN(floorSpeedIdx) || floorSpeedIdx < 0 || floorSpeedIdx >= FLOOR_SPEEDS.length) floorSpeedIdx = 1;
-  let lastFloorTap = 0;
-
   let nowInfo = kosovoNow();
   let vaktTimes = todayTimes(nowInfo);
   let activeDetect = detectActivePrayer(nowInfo, vaktTimes);
@@ -812,112 +651,6 @@
   document.addEventListener("visibilitychange", () => {
     if (document.visibilityState === "visible" && readerState !== null) requestWakeLock();
   });
-
-  /* ---- Auto-Scroll Engine for Floor Mode ---- */
-  let scrollRaf = null;
-  let scrollDelayTimer = null;
-  const FATIHA_DELAY_MS = 12000;
-
-  function stopFloorAutoScroll() {
-    if (scrollDelayTimer) { clearTimeout(scrollDelayTimer); scrollDelayTimer = null; }
-    if (scrollRaf) { cancelAnimationFrame(scrollRaf); scrollRaf = null; }
-    $("floorProgressBar").style.width = "0%";
-  }
-
-  function startFloorAutoScroll() {
-    stopFloorAutoScroll();
-    if (!floorMode || !floorAutoScroll) return;
-    const sc = $("scroller");
-    const maxScroll = sc.scrollHeight - sc.clientHeight;
-    if (maxScroll <= 18) return; // Entire Surah fits on 1 screen, zero scroll needed!
-
-    const startTime = performance.now();
-    const speed = FLOOR_SPEEDS[floorSpeedIdx].pxPerSec;
-    let lastTs = null;
-
-    function tickDelay(ts) {
-      if (!floorMode || !floorAutoScroll) { stopFloorAutoScroll(); return; }
-      const elapsed = ts - startTime;
-      if (elapsed < FATIHA_DELAY_MS) {
-        $("floorProgressBar").style.width = Math.min(100, (elapsed / FATIHA_DELAY_MS) * 100) + "%";
-        scrollRaf = requestAnimationFrame(tickDelay);
-      } else {
-        $("floorProgressBar").style.width = "100%";
-        lastTs = ts;
-        scrollRaf = requestAnimationFrame(tickScroll);
-      }
-    }
-
-    function tickScroll(ts) {
-      if (!floorMode || !floorAutoScroll) { stopFloorAutoScroll(); return; }
-      const dt = (ts - lastTs) / 1000;
-      lastTs = ts;
-      const curMax = sc.scrollHeight - sc.clientHeight;
-      if (curMax <= 0 || sc.scrollTop >= curMax - 2) {
-        $("floorProgressBar").style.width = "0%";
-        scrollRaf = null;
-        return;
-      }
-      sc.scrollTop = Math.min(curMax, sc.scrollTop + speed * dt);
-      const pct = Math.max(0, 100 - (sc.scrollTop / curMax) * 100);
-      $("floorProgressBar").style.width = pct + "%";
-      scrollRaf = requestAnimationFrame(tickScroll);
-    }
-
-    scrollRaf = requestAnimationFrame(tickDelay);
-  }
-
-  /* ---- Smart Auto-Fit Typography for Floor Mode ---- */
-  function fitFloorText() {
-    if (!floorMode || !readerState) return;
-    const el = $("ayat");
-    const sc = $("scroller");
-    if (!el || !sc) return;
-
-    const prayer = PRAYERS[readerState.prayerIdx];
-    const part = prayer.parts[readerState.partIdx];
-    const rk = part.rakahs[readerState.rakahIdx];
-    if (rk.fatihaOnly) {
-      stopFloorAutoScroll();
-      return;
-    }
-
-    const isLandscape = window.innerWidth > window.innerHeight;
-    const minPx = isLandscape ? 32 : 36;
-    const maxPx = isLandscape ? 82 : 76;
-    const availH = sc.clientHeight - 28; // inner vertical space
-
-    let lo = minPx, hi = maxPx, best = minPx;
-    while (lo <= hi) {
-      const mid = Math.floor((lo + hi) / 2);
-      el.style.fontSize = mid + "px";
-      if (el.scrollHeight <= availH) {
-        best = mid;
-        lo = mid + 1;
-      } else {
-        hi = mid - 1;
-      }
-    }
-    el.style.fontSize = best + "px";
-    sc.scrollTop = 0;
-
-    if (el.scrollHeight > availH + 16 && floorAutoScroll) {
-      startFloorAutoScroll();
-    } else {
-      stopFloorAutoScroll();
-    }
-  }
-
-  let resizeTimer = null;
-  function onViewportChange() {
-    if (!floorMode) return;
-    clearTimeout(resizeTimer);
-    resizeTimer = setTimeout(() => {
-      fitFloorText();
-    }, 120);
-  }
-  window.addEventListener("resize", onViewportChange);
-  window.addEventListener("orientationchange", onViewportChange);
 
   /* ---- Home Rendering ---- */
   function renderHome() {
@@ -1001,10 +734,6 @@
     });
   }
 
-  $("floorGuideToggle").addEventListener("click", () => {
-    $("floorGuideCard").classList.toggle("open");
-  });
-
   /* ---- Reader Rendering ---- */
   function openReader(prayerIdx, partIdx, rakahIdx) {
     readerState = {
@@ -1014,43 +743,13 @@
       fatihaOpen: false,
       kunutOpen: false
     };
-    floorMode = false;
-    $("reader").classList.remove("floor-mode");
     $("home").classList.add("hidden");
     $("reader").classList.add("open");
     requestWakeLock();
     renderReader();
   }
 
-  function exitFloorMode() {
-    stopFloorAutoScroll();
-    floorMode = false;
-    $("reader").classList.remove("floor-mode");
-    try {
-      if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
-    } catch (e) {}
-    if (readerState) renderReader();
-  }
-
-  function enterFloorMode() {
-    if (!readerState) return;
-    floorMode = true;
-    $("reader").classList.add("floor-mode");
-    try {
-      if (document.documentElement.requestFullscreen) {
-        document.documentElement.requestFullscreen().catch(() => {});
-      }
-    } catch (e) {}
-    renderReader();
-  }
-
   function closeReader() {
-    stopFloorAutoScroll();
-    floorMode = false;
-    $("reader").classList.remove("floor-mode");
-    try {
-      if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
-    } catch (e) {}
     readerState = null;
     $("reader").classList.remove("open");
     $("home").classList.remove("hidden");
@@ -1090,46 +789,12 @@
     );
   }
 
-  function getNextLabel(prayer, part) {
-    const hasNextRakah = readerState.rakahIdx < part.rakahs.length - 1;
-    const hasNextPart = readerState.partIdx < prayer.parts.length - 1;
-    if (hasNextRakah) {
-      const nextRk = part.rakahs[readerState.rakahIdx + 1];
-      const nextName = nextRk.fatihaOnly ? "Vetëm El-Fatiha" : SURAHS[String(nextRk.surah)].name;
-      return {
-        sub: "Rekati " + (readerState.rakahIdx + 2),
-        main: nextName + " &#8594;",
-        floorHint: "Prek kudo në sexhde &#8594; Rekati " + (readerState.rakahIdx + 2) + ": " + nextName
-      };
-    }
-    if (hasNextPart) {
-      const nextPart = prayer.parts[readerState.partIdx + 1];
-      return {
-        sub: "Pjesa tjetër",
-        main: "Vazhdo: " + nextPart.title + " &#8594;",
-        floorHint: "Prek kudo në sexhde &#8594; " + nextPart.title
-      };
-    }
-    return {
-      sub: "Namazi u plotësua",
-      main: "Përfundo · Kthehu te Namazet &#10003;",
-      floorHint: "Rekati i fundit · Prek për të përfunduar &#10003;"
-    };
-  }
-
   function renderReader() {
-    stopFloorAutoScroll();
     const prayer = PRAYERS[readerState.prayerIdx];
     const part = prayer.parts[readerState.partIdx];
     const rk = part.rakahs[readerState.rakahIdx];
 
     $("partLabel").textContent = prayer.shortName + " · " + part.title;
-    $("floorLabel").textContent = prayer.shortName + " · " + part.title + " · R" + (readerState.rakahIdx + 1) + "/" + part.rakahs.length;
-
-    $("floorScrollToggle").textContent = floorAutoScroll ? "Scroll: ON" : "Scroll: OFF";
-    $("floorScrollToggle").classList.toggle("active", floorAutoScroll);
-    $("floorSpeedBtn").textContent = FLOOR_SPEEDS[floorSpeedIdx].label;
-    $("floorSpeedBtn").style.display = floorAutoScroll ? "inline-flex" : "none";
 
     $("modeTr").classList.toggle("active", modes.tr);
     $("modeAr").classList.toggle("active", modes.ar);
@@ -1159,39 +824,28 @@
     let html = '<div id="ayat" style="font-size:' + fontSize + 'px">';
 
     if (rk.fatihaOnly) {
-      if (floorMode) {
-        html +=
-          '<div class="floor-fatiha-giant">' +
-            '<div class="ffg-tag">Rekati ' + (readerState.rakahIdx + 1) + '</div>' +
-            '<div class="ffg-title">Vetëm El-Fatiha</div>' +
-            '<div class="ffg-sub">Pa sure shtesë</div>' +
-          '</div>';
-      } else {
-        html +=
-          '<div class="fatiha-only-box">' +
-            '<div class="fob-eyebrow">Rekati ' + (readerState.rakahIdx + 1) + '</div>' +
-            '<div class="fob-title">Lexohet vetëm El-Fatiha</div>' +
-            '<p class="fob-desc">Në rekatet 3 dhe 4 të farzit nuk shtohet sure pas El-Fatihasë.</p>' +
-          '</div>';
-        html += renderInlineCard(
-          "fatihaCard",
-          '<span class="it-accent">El-Fatiha</span> · Prek për ta lexuar',
-          renderVersesBlock(fatiha, false),
-          readerState.fatihaOpen,
-          ""
-        );
-      }
+      html +=
+        '<div class="fatiha-only-box">' +
+          '<div class="fob-eyebrow">Rekati ' + (readerState.rakahIdx + 1) + '</div>' +
+          '<div class="fob-title">Lexohet vetëm El-Fatiha</div>' +
+          '<p class="fob-desc">Në rekatet 3 dhe 4 të farzit nuk shtohet sure pas El-Fatihasë.</p>' +
+        '</div>';
+      html += renderInlineCard(
+        "fatihaCard",
+        '<span class="it-accent">El-Fatiha</span> · Prek për ta lexuar',
+        renderVersesBlock(fatiha, false),
+        readerState.fatihaOpen,
+        ""
+      );
     } else {
       const s = SURAHS[String(rk.surah)];
-      if (!floorMode) {
-        html += renderInlineCard(
-          "fatihaCard",
-          '<span class="it-accent">El-Fatiha</span> (para sures) · Prek për tekstin',
-          renderVersesBlock(fatiha, false),
-          readerState.fatihaOpen,
-          ""
-        );
-      }
+      html += renderInlineCard(
+        "fatihaCard",
+        '<span class="it-accent">El-Fatiha</span> (para sures) · Prek për tekstin',
+        renderVersesBlock(fatiha, false),
+        readerState.fatihaOpen,
+        ""
+      );
       html +=
         '<div class="surah-head">' +
           '<div class="surah-title">' + s.name + '</div>' +
@@ -1200,17 +854,13 @@
       html += renderVersesBlock(s, true);
 
       if (rk.kunut) {
-        if (floorMode) {
-          html += '<div class="floor-kunut-banner">+ DUAJA E KUNUTIT (pas tekbirit)</div>';
-        } else {
-          html += renderInlineCard(
-            "kunutCard",
-            '<span class="it-accent">+ Duaja e Kunutit</span> (pas tekbirit, para rukusë)',
-            renderVersesBlock(KUNUT, false),
-            readerState.kunutOpen,
-            "kunut-card"
-          );
-        }
+        html += renderInlineCard(
+          "kunutCard",
+          '<span class="it-accent">+ Duaja e Kunutit</span> (pas tekbirit, para rukusë)',
+          renderVersesBlock(KUNUT, false),
+          readerState.kunutOpen,
+          "kunut-card"
+        );
       }
     }
 
@@ -1236,17 +886,27 @@
       });
     }
 
-    const nextInfo = getNextLabel(prayer, part);
-    $("switchInner").innerHTML = '<span class="sw-sub">' + nextInfo.sub + '</span>' + nextInfo.main;
-    $("floorFoot").innerHTML = nextInfo.floorHint;
+    const hasNextRakah = readerState.rakahIdx < part.rakahs.length - 1;
+    const hasNextPart = readerState.partIdx < prayer.parts.length - 1;
+    if (hasNextRakah) {
+      const nextRk = part.rakahs[readerState.rakahIdx + 1];
+      const nextLabel = nextRk.fatihaOnly ? "Vetëm El-Fatiha" : SURAHS[String(nextRk.surah)].name;
+      $("switchInner").innerHTML =
+        '<span class="sw-sub">Rekati ' + (readerState.rakahIdx + 2) + '</span>' +
+        nextLabel + ' &#8594;';
+    } else if (hasNextPart) {
+      const nextPart = prayer.parts[readerState.partIdx + 1];
+      $("switchInner").innerHTML =
+        '<span class="sw-sub">Pjesa tjetër</span>' +
+        'Vazhdo: ' + nextPart.title + ' &#8594;';
+    } else {
+      $("switchInner").innerHTML =
+        '<span class="sw-sub">Namazi u plotësua</span>' +
+        'Përfundo · Kthehu te Namazet &#10003;';
+    }
 
     $("scroller").scrollTop = 0;
-
-    if (floorMode) {
-      requestAnimationFrame(() => fitFloorText());
-    } else {
-      updateHint();
-    }
+    updateHint();
   }
 
   function advanceNext() {
@@ -1269,67 +929,18 @@
     }
   }
 
-  function stepPrev() {
-    if (!readerState) return;
-    const prayer = PRAYERS[readerState.prayerIdx];
-    if (readerState.rakahIdx > 0) {
-      readerState.rakahIdx--;
-      renderReader();
-    } else if (readerState.partIdx > 0) {
-      readerState.partIdx--;
-      readerState.rakahIdx = prayer.parts[readerState.partIdx].rakahs.length - 1;
-      renderReader();
-    }
-  }
-
   function updateHint() {
     const sc = $("scroller");
-    $("tapHint").style.display = (!floorMode && sc.scrollHeight > sc.clientHeight + 40) ? "block" : "none";
+    $("tapHint").style.display = (sc.scrollHeight > sc.clientHeight + 40) ? "block" : "none";
   }
 
   /* ---- Interactions ---- */
   $("scroller").addEventListener("click", () => {
-    if (floorMode) {
-      const now = Date.now();
-      if (now - lastFloorTap < 450) return; // avoid accidental double-tap
-      lastFloorTap = now;
-      advanceNext();
-      return;
-    }
     const sc = $("scroller");
     if (sc.scrollHeight <= sc.clientHeight + 20) return;
     const nearEnd = sc.scrollTop + sc.clientHeight >= sc.scrollHeight - 60;
     if (nearEnd) sc.scrollTop = 0;
     else sc.scrollBy({ top: sc.clientHeight * 0.8, behavior: "smooth" });
-  });
-
-  $("floorFoot").addEventListener("click", () => {
-    if (!floorMode) return;
-    const now = Date.now();
-    if (now - lastFloorTap < 450) return;
-    lastFloorTap = now;
-    advanceNext();
-  });
-
-  $("btnFloorMode").addEventListener("click", enterFloorMode);
-  $("floorExit").addEventListener("click", (e) => { e.stopPropagation(); exitFloorMode(); });
-  $("floorPrev").addEventListener("click", (e) => { e.stopPropagation(); stepPrev(); });
-  $("floorScrollToggle").addEventListener("click", (e) => {
-    e.stopPropagation();
-    floorAutoScroll = !floorAutoScroll;
-    store.set("floorScroll", floorAutoScroll ? "1" : "0");
-    $("floorScrollToggle").textContent = floorAutoScroll ? "Scroll: ON" : "Scroll: OFF";
-    $("floorScrollToggle").classList.toggle("active", floorAutoScroll);
-    $("floorSpeedBtn").style.display = floorAutoScroll ? "inline-flex" : "none";
-    if (floorAutoScroll) startFloorAutoScroll();
-    else stopFloorAutoScroll();
-  });
-  $("floorSpeedBtn").addEventListener("click", (e) => {
-    e.stopPropagation();
-    floorSpeedIdx = (floorSpeedIdx + 1) % FLOOR_SPEEDS.length;
-    store.set("floorSpeed", String(floorSpeedIdx));
-    $("floorSpeedBtn").textContent = FLOOR_SPEEDS[floorSpeedIdx].label;
-    if (floorAutoScroll) startFloorAutoScroll();
   });
 
   $("btnSwitch").addEventListener("click", advanceNext);

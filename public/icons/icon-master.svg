@@ -1,94 +1,102 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
   <defs>
-    <linearGradient id="bg-base" x1="48" y1="24" x2="464" y2="488" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#193338"/>
-      <stop offset="48%" stop-color="#0E1A1D"/>
-      <stop offset="100%" stop-color="#050B0D"/>
+    <!-- Matte Obsidian Backdrop -->
+    <linearGradient id="ob-bg" x1="56" y1="24" x2="456" y2="488" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A1D21"/>
+      <stop offset="46%" stop-color="#0D0F12"/>
+      <stop offset="100%" stop-color="#050607"/>
     </linearGradient>
-    <radialGradient id="bg-glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(160 128) rotate(42) scale(310)">
-      <stop offset="0%" stop-color="#367478" stop-opacity="0.44"/>
-      <stop offset="55%" stop-color="#17383C" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#050B0D" stop-opacity="0"/>
+    <radialGradient id="ob-glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(158 126) rotate(42) scale(310)">
+      <stop offset="0%" stop-color="#353B42" stop-opacity="0.48"/>
+      <stop offset="55%" stop-color="#1B1F24" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#050607" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="bg-vignette" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(360 396) scale(340)">
-      <stop offset="0%" stop-color="#020607" stop-opacity="0.48"/>
-      <stop offset="100%" stop-color="#020607" stop-opacity="0"/>
+    <radialGradient id="ob-gold-aura" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(256 256) scale(196)">
+      <stop offset="0%" stop-color="#E6C783" stop-opacity="0.16"/>
+      <stop offset="65%" stop-color="#C9A255" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="rim-light" x1="40" y1="16" x2="472" y2="496" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#F7E5B4" stop-opacity="0.28"/>
-      <stop offset="38%" stop-color="#5B9E9F" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#000000" stop-opacity="0.38"/>
+    <linearGradient id="ob-rim" x1="40" y1="16" x2="472" y2="496" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7E8C5" stop-opacity="0.24"/>
+      <stop offset="40%" stop-color="#7B828C" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.45"/>
     </linearGradient>
 
-    <radialGradient id="arch-aura" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(256 248) scale(180)">
-      <stop offset="0%" stop-color="#D3A94C" stop-opacity="0.22"/>
-      <stop offset="65%" stop-color="#D3A94C" stop-opacity="0.05"/>
-      <stop offset="100%" stop-color="#D3A94C" stop-opacity="0"/>
+    <!-- Back Tile (45-deg rotated square) -->
+    <linearGradient id="tile-back-fill" x1="140" y1="140" x2="372" y2="372" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22262C"/>
+      <stop offset="52%" stop-color="#121418"/>
+      <stop offset="100%" stop-color="#08090B"/>
+    </linearGradient>
+    <linearGradient id="tile-back-gold" x1="130" y1="120" x2="382" y2="392" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6E5BD"/>
+      <stop offset="35%" stop-color="#D7B772"/>
+      <stop offset="72%" stop-color="#A8843F"/>
+      <stop offset="100%" stop-color="#6F5320"/>
+    </linearGradient>
+
+    <!-- Front Tile (upright square, elevated above back tile) -->
+    <linearGradient id="tile-front-fill" x1="140" y1="132" x2="372" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#292E35"/>
+      <stop offset="46%" stop-color="#15181C"/>
+      <stop offset="100%" stop-color="#0A0C0F"/>
+    </linearGradient>
+    <linearGradient id="tile-front-sheen" x1="146" y1="146" x2="296" y2="296" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="tile-front-gold" x1="136" y1="126" x2="376" y2="386" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF5"/>
+      <stop offset="28%" stop-color="#F6E2B3"/>
+      <stop offset="64%" stop-color="#D7B267"/>
+      <stop offset="100%" stop-color="#96702D"/>
+    </linearGradient>
+    <linearGradient id="tile-front-inner-hl" x1="148" y1="148" x2="364" y2="364" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF8" stop-opacity="0.45"/>
+      <stop offset="45%" stop-color="#F3DCA6" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.35"/>
+    </linearGradient>
+
+    <!-- Center Champagne-Gold Jewel -->
+    <radialGradient id="jewel-gold" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(248 247) rotate(45) scale(34)">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="32%" stop-color="#F5DFAB"/>
+      <stop offset="72%" stop-color="#CCA252"/>
+      <stop offset="100%" stop-color="#7D5B20"/>
     </radialGradient>
 
-    <linearGradient id="gold-arch" x1="156" y1="92" x2="356" y2="390" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFF5D6"/>
-      <stop offset="34%" stop-color="#F1D38A"/>
-      <stop offset="72%" stop-color="#D3A94C"/>
-      <stop offset="100%" stop-color="#9B6E21"/>
-    </linearGradient>
-    <linearGradient id="gold-arch-inner" x1="180" y1="120" x2="332" y2="360" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#14292E"/>
-      <stop offset="100%" stop-color="#091316"/>
-    </linearGradient>
-
-    <linearGradient id="page-left" x1="142" y1="268" x2="256" y2="374" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFF7DF"/>
-      <stop offset="45%" stop-color="#F0D188"/>
-      <stop offset="100%" stop-color="#C89B42"/>
-    </linearGradient>
-    <linearGradient id="page-right" x1="256" y1="268" x2="370" y2="374" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#C89B42"/>
-      <stop offset="50%" stop-color="#E7C271"/>
-      <stop offset="100%" stop-color="#FFF3D2"/>
-    </linearGradient>
-    <linearGradient id="page-shadow" x1="256" y1="274" x2="256" y2="380" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#6B4A12" stop-opacity="0.42"/>
-      <stop offset="100%" stop-color="#6B4A12" stop-opacity="0"/>
-    </linearGradient>
-
-    <filter id="drop-depth" x="-20%" y="-20%" width="140%" height="145%">
-      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#020809" flood-opacity="0.65"/>
+    <!-- Tactile Depth Drop Shadows -->
+    <filter id="shadow-back" x="-28%" y="-28%" width="156%" height="162%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#000000" flood-opacity="0.80"/>
     </filter>
-    <filter id="book-depth" x="-20%" y="-20%" width="140%" height="150%">
-      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#020708" flood-opacity="0.62"/>
+    <filter id="shadow-front" x="-28%" y="-28%" width="156%" height="162%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#000000" flood-opacity="0.84"/>
+    </filter>
+    <filter id="shadow-jewel" x="-50%" y="-50%" width="200%" height="210%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000000" flood-opacity="0.72"/>
     </filter>
   </defs>
 
-  <!-- Rounded Squircle Surface -->
-  <rect width="512" height="512" rx="116" fill="url(#bg-base)"/>
-  <rect width="512" height="512" rx="116" fill="url(#bg-glow)"/>
-  <rect width="512" height="512" rx="116" fill="url(#bg-vignette)"/>
-  <rect x="1.5" y="1.5" width="509" height="509" rx="114.5" stroke="url(#rim-light)" stroke-width="3"/>
+  <!-- Squircle Backdrop -->
+  <rect width="512" height="512" rx="116" fill="url(#ob-bg)"/>
+  <rect width="512" height="512" rx="116" fill="url(#ob-glow)"/>
+  <circle cx="256" cy="256" r="196" fill="url(#ob-gold-aura)"/>
+  <rect x="1.5" y="1.5" width="509" height="509" rx="114.5" stroke="url(#ob-rim)" stroke-width="3"/>
 
-  <!-- Subtle warm aura behind mark -->
-  <circle cx="256" cy="248" r="176" fill="url(#arch-aura)"/>
-
-  <!-- Sculpted Mihrab Arch -->
-  <g filter="url(#drop-depth)">
-    <path d="M 256 96 C 296 132, 344 166, 344 228 L 344 334 L 318 334 L 318 228 C 318 182, 286 154, 256 128 C 226 154, 194 182, 194 228 L 194 334 L 168 334 L 168 228 C 168 166, 216 132, 256 96 Z" fill="url(#gold-arch)"/>
-    <!-- Subtle inner recessed chamber -->
-    <path d="M 256 136 C 284 160, 312 186, 312 228 L 312 326 L 200 326 L 200 228 C 200 186, 228 160, 256 136 Z" fill="url(#gold-arch-inner)" opacity="0.88"/>
-    <!-- Delicate inner crescent/star accent at arch apex -->
-    <circle cx="256" cy="196" r="14" fill="url(#gold-arch)" opacity="0.92"/>
-    <circle cx="262" cy="192" r="11" fill="#0D1A1E"/>
+  <!-- Layer 1: Back Matte-Obsidian Tile (rotated 45°) -->
+  <g filter="url(#shadow-back)" transform="rotate(45 256 256)">
+    <rect x="142" y="142" width="228" height="228" rx="28" fill="url(#tile-back-fill)" stroke="url(#tile-back-gold)" stroke-width="10"/>
   </g>
 
-  <!-- Tactile Open Quran Pages cradling the base -->
-  <g filter="url(#book-depth)">
-    <!-- Left Page -->
-    <path d="M 254 294 C 222 272, 168 268, 128 282 C 122 284, 118 289, 118 296 L 118 378 C 118 384, 124 388, 130 386 C 170 374, 222 378, 254 398 Z" fill="url(#page-left)"/>
-    <!-- Right Page -->
-    <path d="M 258 294 C 290 272, 344 268, 384 282 C 390 284, 394 289, 394 296 L 394 378 C 394 384, 388 388, 382 386 C 342 374, 290 378, 258 398 Z" fill="url(#page-right)"/>
-    <!-- Center Spine Crease -->
-    <rect x="253" y="294" width="6" height="104" rx="3" fill="url(#page-shadow)"/>
-    <!-- Top Specular Edge Highlight on Pages -->
-    <path d="M 254 294 C 222 272, 168 268, 128 282" stroke="#FFFDF5" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
-    <path d="M 258 294 C 290 272, 344 268, 384 282" stroke="#FFF8E2" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+  <!-- Layer 2: Elevated Front Matte-Obsidian Tile (upright) -->
+  <g filter="url(#shadow-front)">
+    <rect x="142" y="142" width="228" height="228" rx="28" fill="url(#tile-front-fill)" stroke="url(#tile-front-gold)" stroke-width="11"/>
+    <rect x="147.5" y="147.5" width="217" height="217" rx="22.5" fill="url(#tile-front-sheen)" stroke="url(#tile-front-inner-hl)" stroke-width="1.5"/>
+  </g>
+
+  <!-- Center Rub el Hizb Sculpted Champagne-Gold Jewel -->
+  <g filter="url(#shadow-jewel)">
+    <circle cx="256" cy="256" r="24" fill="url(#jewel-gold)"/>
+    <circle cx="249" cy="249" r="6" fill="#FFFFFF" opacity="0.55"/>
   </g>
 </svg>
