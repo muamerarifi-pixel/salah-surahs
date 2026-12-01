@@ -1,102 +1,145 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
   <defs>
-    <!-- Matte Obsidian Backdrop -->
-    <linearGradient id="ob-bg" x1="56" y1="24" x2="456" y2="488" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#1A1D21"/>
-      <stop offset="46%" stop-color="#0D0F12"/>
-      <stop offset="100%" stop-color="#050607"/>
+    <!-- Velvety Matte Obsidian Surface -->
+    <linearGradient id="bg-base" x1="48" y1="20" x2="464" y2="492" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E2327"/>
+      <stop offset="44%" stop-color="#0C0F12"/>
+      <stop offset="100%" stop-color="#040506"/>
     </linearGradient>
-    <radialGradient id="ob-glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(158 126) rotate(42) scale(310)">
-      <stop offset="0%" stop-color="#353B42" stop-opacity="0.48"/>
-      <stop offset="55%" stop-color="#1B1F24" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#050607" stop-opacity="0"/>
+    <radialGradient id="bg-glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(148 122) rotate(40) scale(320)">
+      <stop offset="0%" stop-color="#3A464B" stop-opacity="0.46"/>
+      <stop offset="52%" stop-color="#1A2125" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#040506" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="ob-gold-aura" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(256 256) scale(196)">
-      <stop offset="0%" stop-color="#E6C783" stop-opacity="0.16"/>
-      <stop offset="65%" stop-color="#C9A255" stop-opacity="0.04"/>
+    <radialGradient id="bg-warm-aura" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(256 256) scale(204)">
+      <stop offset="0%" stop-color="#E8C677" stop-opacity="0.19"/>
+      <stop offset="58%" stop-color="#C89E4A" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#040506" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bg-vignette" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(366 394) scale(340)">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.54"/>
       <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="ob-rim" x1="40" y1="16" x2="472" y2="496" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#F7E8C5" stop-opacity="0.24"/>
-      <stop offset="40%" stop-color="#7B828C" stop-opacity="0.10"/>
+    <linearGradient id="bg-rim" x1="44" y1="16" x2="468" y2="496" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF0D2" stop-opacity="0.28"/>
+      <stop offset="36%" stop-color="#76848D" stop-opacity="0.12"/>
       <stop offset="100%" stop-color="#000000" stop-opacity="0.45"/>
     </linearGradient>
 
-    <!-- Back Tile (45-deg rotated square) -->
-    <linearGradient id="tile-back-fill" x1="140" y1="140" x2="372" y2="372" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#22262C"/>
-      <stop offset="52%" stop-color="#121418"/>
-      <stop offset="100%" stop-color="#08090B"/>
-    </linearGradient>
-    <linearGradient id="tile-back-gold" x1="130" y1="120" x2="382" y2="392" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#F6E5BD"/>
-      <stop offset="35%" stop-color="#D7B772"/>
-      <stop offset="72%" stop-color="#A8843F"/>
-      <stop offset="100%" stop-color="#6F5320"/>
-    </linearGradient>
-
-    <!-- Front Tile (upright square, elevated above back tile) -->
-    <linearGradient id="tile-front-fill" x1="140" y1="132" x2="372" y2="380" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#292E35"/>
-      <stop offset="46%" stop-color="#15181C"/>
-      <stop offset="100%" stop-color="#0A0C0F"/>
-    </linearGradient>
-    <linearGradient id="tile-front-sheen" x1="146" y1="146" x2="296" y2="296" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.09"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="tile-front-gold" x1="136" y1="126" x2="376" y2="386" gradientUnits="userSpaceOnUse">
+    <!-- Sculpted Champagne-Gold Two-Plane Facets -->
+    <linearGradient id="gold-outer" x1="104" y1="96" x2="408" y2="416" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FFFDF5"/>
-      <stop offset="28%" stop-color="#F6E2B3"/>
-      <stop offset="64%" stop-color="#D7B267"/>
-      <stop offset="100%" stop-color="#96702D"/>
+      <stop offset="28%" stop-color="#F7E4B2"/>
+      <stop offset="64%" stop-color="#E1BA67"/>
+      <stop offset="100%" stop-color="#B88B36"/>
     </linearGradient>
-    <linearGradient id="tile-front-inner-hl" x1="148" y1="148" x2="364" y2="364" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFFDF8" stop-opacity="0.45"/>
-      <stop offset="45%" stop-color="#F3DCA6" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#000000" stop-opacity="0.35"/>
+    <linearGradient id="gold-inner" x1="118" y1="118" x2="394" y2="394" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C89B46"/>
+      <stop offset="40%" stop-color="#9A7024"/>
+      <stop offset="76%" stop-color="#DFB968"/>
+      <stop offset="100%" stop-color="#F4DA98"/>
+    </linearGradient>
+    <linearGradient id="gold-ridge" x1="110" y1="110" x2="402" y2="402" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="48%" stop-color="#FFF5D6" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#8A611B" stop-opacity="0.32"/>
     </linearGradient>
 
-    <!-- Center Champagne-Gold Jewel -->
-    <radialGradient id="jewel-gold" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(248 247) rotate(45) scale(34)">
-      <stop offset="0%" stop-color="#FFFDF7"/>
-      <stop offset="32%" stop-color="#F5DFAB"/>
-      <stop offset="72%" stop-color="#CCA252"/>
-      <stop offset="100%" stop-color="#7D5B20"/>
-    </radialGradient>
+    <!-- Center Radiant 4-Point Star Facets -->
+    <linearGradient id="star-bright" x1="206" y1="206" x2="262" y2="262" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="48%" stop-color="#FAF0D2"/>
+      <stop offset="100%" stop-color="#E5C06E"/>
+    </linearGradient>
+    <linearGradient id="star-mid" x1="218" y1="218" x2="298" y2="298" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2D58E"/>
+      <stop offset="100%" stop-color="#C99B42"/>
+    </linearGradient>
+    <linearGradient id="star-deep" x1="252" y1="252" x2="308" y2="308" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C89A43"/>
+      <stop offset="100%" stop-color="#8F651C"/>
+    </linearGradient>
 
-    <!-- Tactile Depth Drop Shadows -->
-    <filter id="shadow-back" x="-28%" y="-28%" width="156%" height="162%">
-      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#000000" flood-opacity="0.80"/>
+    
+    <filter id="mark-shadow" x="-22%" y="-22%" width="144%" height="148%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000000" flood-opacity="0.74"/>
     </filter>
-    <filter id="shadow-front" x="-28%" y="-28%" width="156%" height="162%">
-      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#000000" flood-opacity="0.84"/>
+    <filter id="contact-blur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.6"/>
     </filter>
-    <filter id="shadow-jewel" x="-50%" y="-50%" width="200%" height="210%">
-      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000000" flood-opacity="0.72"/>
+    <filter id="star-shadow" x="-40%" y="-40%" width="180%" height="190%">
+      <feDropShadow dx="0" dy="7" stdDeviation="7" flood-color="#000000" flood-opacity="0.65"/>
     </filter>
+
+    <!-- Reusable Carved Gold Square -->
+    <g id="carved-square">
+      <path d="M 146 122 H 366 A 24 24 0 0 1 390 146 V 366 A 24 24 0 0 1 366 390 H 146 A 24 24 0 0 1 122 366 V 146 A 24 24 0 0 1 146 122 Z M 157.5 139.5 H 354.5 A 18 18 0 0 1 372.5 157.5 V 354.5 A 18 18 0 0 1 354.5 372.5 H 157.5 A 18 18 0 0 1 139.5 354.5 V 157.5 A 18 18 0 0 1 157.5 139.5 Z" fill="url(#gold-outer)" fill-rule="evenodd"/>
+      <path d="M 157.5 139.5 H 354.5 A 18 18 0 0 1 372.5 157.5 V 354.5 A 18 18 0 0 1 354.5 372.5 H 157.5 A 18 18 0 0 1 139.5 354.5 V 157.5 A 18 18 0 0 1 157.5 139.5 Z M 169 157 H 343 A 12 12 0 0 1 355 169 V 343 A 12 12 0 0 1 343 355 H 169 A 12 12 0 0 1 157 343 V 169 A 12 12 0 0 1 169 157 Z" fill="url(#gold-inner)" fill-rule="evenodd"/>
+      <path d="M 157.5 139.5 H 354.5 A 18 18 0 0 1 372.5 157.5 V 354.5 A 18 18 0 0 1 354.5 372.5 H 157.5 A 18 18 0 0 1 139.5 354.5 V 157.5 A 18 18 0 0 1 157.5 139.5 Z" stroke="url(#gold-ridge)" stroke-width="1.8" fill="none"/>
+      <path d="M 146 122.8 H 366 A 23.2 23.2 0 0 1 389.2 146 V 366 A 23.2 23.2 0 0 1 366 389.2 H 146 A 23.2 23.2 0 0 1 122.8 366 V 146 A 23.2 23.2 0 0 1 146 122.8 Z" stroke="#FFFBF0" stroke-opacity="0.26" stroke-width="1.2" fill="none"/>
+    </g>
+
+    <!-- Exact Silhouettes for Zero-Seam Clipped Contact Shadows -->
+    <clipPath id="clip-upright-ring">
+      <path d="M 146 122 H 366 A 24 24 0 0 1 390 146 V 366 A 24 24 0 0 1 366 390 H 146 A 24 24 0 0 1 122 366 V 146 A 24 24 0 0 1 146 122 Z M 169 157 H 343 A 12 12 0 0 1 355 169 V 343 A 12 12 0 0 1 343 355 H 169 A 12 12 0 0 1 157 343 V 169 A 12 12 0 0 1 169 157 Z" clip-rule="evenodd"/>
+    </clipPath>
+    <clipPath id="clip-rot-ring">
+      <path d="M 146 122 H 366 A 24 24 0 0 1 390 146 V 366 A 24 24 0 0 1 366 390 H 146 A 24 24 0 0 1 122 366 V 146 A 24 24 0 0 1 146 122 Z M 169 157 H 343 A 12 12 0 0 1 355 169 V 343 A 12 12 0 0 1 343 355 H 169 A 12 12 0 0 1 157 343 V 169 A 12 12 0 0 1 169 157 Z" clip-rule="evenodd" transform="rotate(45 256 256)"/>
+    </clipPath>
+    <clipPath id="clip-over-wedges">
+      <path d="M 256 256 L 516.00 256.00 A 260 260 0 0 1 439.85 439.85 Z M 256 256 L 256.00 516.00 A 260 260 0 0 1 72.15 439.85 Z M 256 256 L -4.00 256.00 A 260 260 0 0 1 72.15 72.15 Z M 256 256 L 256.00 -4.00 A 260 260 0 0 1 439.85 72.15 Z"/>
+    </clipPath>
+    <clipPath id="clip-under-wedges">
+      <path d="M 256 256 L 439.85 439.85 A 260 260 0 0 1 256.00 516.00 Z M 256 256 L 72.15 439.85 A 260 260 0 0 1 -4.00 256.00 Z M 256 256 L 72.15 72.15 A 260 260 0 0 1 256.00 -4.00 Z M 256 256 L 439.85 72.15 A 260 260 0 0 1 516.00 256.00 Z"/>
+    </clipPath>
   </defs>
 
-  <!-- Squircle Backdrop -->
-  <rect width="512" height="512" rx="116" fill="url(#ob-bg)"/>
-  <rect width="512" height="512" rx="116" fill="url(#ob-glow)"/>
-  <circle cx="256" cy="256" r="196" fill="url(#ob-gold-aura)"/>
-  <rect x="1.5" y="1.5" width="509" height="509" rx="114.5" stroke="url(#ob-rim)" stroke-width="3"/>
+  <!-- Background -->
+  <rect width="512" height="512" rx="116" fill="url(#bg-base)"/>
+  <rect width="512" height="512" rx="116" fill="url(#bg-glow)"/>
+  <circle cx="256" cy="256" r="204" fill="url(#bg-warm-aura)"/>
+  <rect width="512" height="512" rx="116" fill="url(#bg-vignette)"/>
+  <rect x="1.5" y="1.5" width="509" height="509" rx="114.5" stroke="url(#bg-rim)" stroke-width="3"/>
 
-  <!-- Layer 1: Back Matte-Obsidian Tile (rotated 45°) -->
-  <g filter="url(#shadow-back)" transform="rotate(45 256 256)">
-    <rect x="142" y="142" width="228" height="228" rx="28" fill="url(#tile-back-fill)" stroke="url(#tile-back-gold)" stroke-width="10"/>
-  </g>
+  <!-- Seamless Woven Sculpted Rub el Hizb -->
+  <g transform="translate(256 256) scale(0.98) translate(-256 -256)">
+    <g filter="url(#mark-shadow)">
+      <!-- 1. Full Upright Square -->
+      <use href="#carved-square"/>
 
-  <!-- Layer 2: Elevated Front Matte-Obsidian Tile (upright) -->
-  <g filter="url(#shadow-front)">
-    <rect x="142" y="142" width="228" height="228" rx="28" fill="url(#tile-front-fill)" stroke="url(#tile-front-gold)" stroke-width="11"/>
-    <rect x="147.5" y="147.5" width="217" height="217" rx="22.5" fill="url(#tile-front-sheen)" stroke="url(#tile-front-inner-hl)" stroke-width="1.5"/>
-  </g>
+      <!-- 2. Contact Shadow cast by Rotated Square onto Upright Square -->
+      
+      <g clip-path="url(#clip-upright-ring)">
+        <g clip-path="url(#clip-under-wedges)">
+          <path d="M 146 122 H 366 A 24 24 0 0 1 390 146 V 366 A 24 24 0 0 1 366 390 H 146 A 24 24 0 0 1 122 366 V 146 A 24 24 0 0 1 146 122 Z M 169 157 H 343 A 12 12 0 0 1 355 169 V 343 A 12 12 0 0 1 343 355 H 169 A 12 12 0 0 1 157 343 V 169 A 12 12 0 0 1 169 157 Z" fill-rule="evenodd" fill="#000000" opacity="0.56" transform="rotate(45 256 256)" filter="url(#contact-blur)"/>
+        </g>
+      </g>
 
-  <!-- Center Rub el Hizb Sculpted Champagne-Gold Jewel -->
-  <g filter="url(#shadow-jewel)">
-    <circle cx="256" cy="256" r="24" fill="url(#jewel-gold)"/>
-    <circle cx="249" cy="249" r="6" fill="#FFFFFF" opacity="0.55"/>
+      <!-- 3. Full Rotated 45° Square -->
+      <g transform="rotate(45 256 256)">
+        <use href="#carved-square"/>
+      </g>
+
+      <!-- 4. Contact Shadow cast by Upright Square onto Rotated Square -->
+      
+      <g clip-path="url(#clip-rot-ring)">
+        <g clip-path="url(#clip-over-wedges)">
+          <path d="M 146 122 H 366 A 24 24 0 0 1 390 146 V 366 A 24 24 0 0 1 366 390 H 146 A 24 24 0 0 1 122 366 V 146 A 24 24 0 0 1 146 122 Z M 169 157 H 343 A 12 12 0 0 1 355 169 V 343 A 12 12 0 0 1 343 355 H 169 A 12 12 0 0 1 157 343 V 169 A 12 12 0 0 1 169 157 Z" fill-rule="evenodd" fill="#000000" opacity="0.56" filter="url(#contact-blur)"/>
+        </g>
+      </g>
+
+      <!-- 5. Upright Square Over-Passing Crossings (100% seamless) -->
+      <g clip-path="url(#clip-over-wedges)">
+        <use href="#carved-square"/>
+      </g>
+    </g>
+
+    <!-- Center Radiant Concave 4-Point Star (✦) -->
+    <g filter="url(#star-shadow)">
+      <path d="M 256 202 Q 256 250 202 256 L 256 256 Z" fill="url(#star-bright)"/>
+      <path d="M 256 202 Q 256 250 310 256 L 256 256 Z" fill="url(#star-mid)"/>
+      <path d="M 202 256 Q 256 262 256 310 L 256 256 Z" fill="url(#star-mid)"/>
+      <path d="M 310 256 Q 256 262 256 310 L 256 256 Z" fill="url(#star-deep)"/>
+    </g>
   </g>
 </svg>
